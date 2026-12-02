@@ -8,6 +8,7 @@
 
 | 题目 | 结论 | 验证范围 |
 | --- | --- | --- |
+| [OEIS A089677 与 Helms 的矩阵](problems/oeis-a089677/) | 证明 Helms 于 2007 年记录的第二逆列恒等式，并计算所有逆列 | 第二列通过题库的本地官方 Lean 检查，全矩阵有生成函数证明和有理数复算 |
 | [Elizalde 的 Dyck 路径对称度猜想 6.2](problems/arxiv-2002.12874/) | 证明非代数性，并证明五阶为最低阶，五阶方程的系数在 z 中至少须达 27 次 | [原题非代数性的 Lean 证明](problems/arxiv-2002.12874/lean-check.md)、椭圆微分与留数证书、[最低阶的区间证明](problems/arxiv-2002.12874/minimal-order.md) |
 | [MathOverflow 369515 的第二问](problems/mo-369515/) | 偶数层布尔格的对称化包含矩阵中，特征值 2 的重数恰为 Catalan 数，给出由非交叉完美匹配索引的基 | 一般证明、投影引理的 Lean 核验；原帖关于全部不可约因子数的第一问仍开放 |
 | [Elizalde 的面积与对称度问题 8.1](problems/arxiv-2002.12874/partition-area.md) | 分别给出整数分拆与[单峰组合](problems/arxiv-2002.12874/unimodal.md)的显式生成函数；固定面积分拆的缩放对称度有分布函数 $\tanh x$ | 分拆面积至 32 的完整多项式及单峰组合的有限枚举，另附[分布定理](problems/arxiv-2002.12874/partition-mean.md) |
