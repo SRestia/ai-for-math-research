@@ -1,5 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 
@@ -14,6 +16,7 @@ to Lₖ. The estimates below are unconditional.
 namespace StirlingResonances
 
 open MeasureTheory Set
+open scoped Topology
 
 noncomputable def period : ℝ := 2 * Real.pi
 noncomputable def point (k : ℕ) : ℝ := (k : ℝ) * period
@@ -150,5 +153,94 @@ theorem positive_at_higher {k : ℕ} (hk : 2 ≤ k) :
   have hmul := (lt_div_iff₀ (show 0 < 2 * mass k by positivity)).mp hlt
   rw [variation_at (by omega), correction, show Real.cos (point k) = 1 from Real.cos_nat_mul_two_pi k]
   linarith
+
+noncomputable def cosineMass (x : ℝ) : ℝ := ∫ u in (0 : ℝ)..x, integrand u
+noncomputable def sineMass (x : ℝ) : ℝ := ∫ u in (0 : ℝ)..x, Real.sinc u
+
+/-- A nonsingular description of the first variation, also away from resonances. -/
+theorem variation_formula (x : ℝ) :
+    variation x = -Real.cos x * cosineMass x + Real.sin x * sineMass x := by
+  by_cases hx : x = 0
+  · simp [hx, variation, cosineMass, sineMass]
+  let f (u : ℝ) := -Real.cos x * integrand u + Real.sin x * Real.sinc u
+  have hchange := intervalIntegral.smul_integral_comp_sub_mul (a := (0 : ℝ)) (b := 1) f x x
+  simp only [smul_eq_mul, mul_one, sub_self, mul_zero, sub_zero] at hchange
+  calc
+    variation x = ∫ v in (0 : ℝ)..1, x * f (x - x * v) := by
+      apply intervalIntegral.integral_congr_ae
+      filter_upwards [volume.ae_ne (1 : ℝ)] with v hv _
+      have hv' : 1 - v ≠ 0 := sub_ne_zero.mpr hv.symm
+      have hu : x - x * v ≠ 0 := by rw [← mul_one_sub]; exact mul_ne_zero hx hv'
+      have hcos := Real.cos_sub x (x - x * v)
+      rw [sub_sub_cancel] at hcos
+      dsimp only [f]
+      rw [integrand, Real.sinc_of_ne_zero hu, hcos, ← mul_one_sub]
+      field_simp
+      ring
+    _ = ∫ u in (0 : ℝ)..x, f u := by rw [intervalIntegral.integral_const_mul, hchange]
+    _ = _ := by
+      dsimp only [f, cosineMass, sineMass]
+      rw [intervalIntegral.integral_add, intervalIntegral.integral_const_mul,
+        intervalIntegral.integral_const_mul]
+      · exact (continuous_integrand.intervalIntegrable 0 x).const_mul _
+      · exact (Real.continuous_sinc.intervalIntegrable 0 x).const_mul _
+
+/-- At every resonance the derivative of the first variation is the sine integral. -/
+theorem variation_derivative_at (k : ℕ) :
+    HasDerivAt variation (sineMass (point k)) (point k) := by
+  let x := point k
+  have hc : Real.cos x = 1 := Real.cos_nat_mul_two_pi k
+  have hs : Real.sin x = 0 := by simpa [x, point, period] using Real.sin_nat_mul_two_pi_sub 0 k
+  have hdC : HasDerivAt cosineMass (integrand x) x :=
+    intervalIntegral.integral_hasDerivAt_right (continuous_integrand.intervalIntegrable _ _)
+      continuous_integrand.aestronglyMeasurable.stronglyMeasurableAtFilter
+      continuous_integrand.continuousAt
+  have hdS : HasDerivAt sineMass (Real.sinc x) x :=
+    intervalIntegral.integral_hasDerivAt_right (Real.continuous_sinc.intervalIntegrable _ _)
+      Real.continuous_sinc.aestronglyMeasurable.stronglyMeasurableAtFilter
+      Real.continuous_sinc.continuousAt
+  have hd := ((Real.hasDerivAt_cos x).neg.mul hdC).add ((Real.hasDerivAt_sin x).mul hdS)
+  rw [show variation = fun y => -Real.cos y * cosineMass y + Real.sin y * sineMass y from
+    funext variation_formula]
+  convert! hd using 1
+  change sineMass x = _
+  simp [hc, hs, integrand]
+
+/-- At distance at most π from a resonance the leading kernel has an explicit quadratic floor. -/
+theorem quadratic_floor {k : ℕ} {x : ℝ} (hx : |x - point k| ≤ Real.pi) :
+    2 / Real.pi ^ 2 * (x - point k) ^ 2 ≤ 1 - Real.cos x := by
+  have hb := Real.cos_le_one_sub_mul_cos_sq hx
+  rw [show Real.cos (x - point k) = Real.cos x from Real.cos_sub_nat_mul_two_pi _ k] at hb
+  linarith
+
+noncomputable def combined (x : ℝ) : ℝ := correction x + threshold 1 * variation x
+
+private theorem combined_differentiable (k : ℕ) : DifferentiableAt ℝ combined (point k) := by
+  have hb : DifferentiableAt ℝ correction (point k) := by unfold correction; fun_prop
+  exact hb.add ((variation_derivative_at k).differentiableAt.const_mul (threshold 1))
+
+/-- The three neighborhood estimates used to control the degenerate first resonance. -/
+theorem first_neighborhood :
+    ∃ K : ℝ, 0 < K ∧ ∀ᶠ x in 𝓝 (point 1),
+      2 / Real.pi ^ 2 * (x - point 1) ^ 2 ≤ 1 - Real.cos x ∧
+      |combined x| ≤ K * |x - point 1| ∧ variation x ≤ -(mass 1) / 2 := by
+  obtain ⟨K, hK, hb⟩ := (combined_differentiable 1).hasDerivAt.isBigO_sub.exists_pos
+  have hv : variation (point 1) < -(mass 1) / 2 := by
+    rw [variation_at (by decide)]
+    linarith [mass_pos (show 1 ≤ 1 by decide)]
+  have hclose : ∀ᶠ x in 𝓝 (point 1), |x - point 1| < Real.pi := by
+    filter_upwards [Metric.ball_mem_nhds (point 1) Real.pi_pos] with x hx
+    simpa only [Metric.mem_ball, Real.dist_eq] using hx
+  refine ⟨K, hK, ?_⟩
+  filter_upwards [hb.bound, hclose, (variation_derivative_at 1).continuousAt.tendsto.eventually_lt_const hv]
+    with x hxb hx hi
+  refine ⟨quadratic_floor hx.le, ?_, hi.le⟩
+  have hz : combined (point 1) = 0 := cancellation_at_first
+  simpa only [hz, sub_zero, Real.norm_eq_abs] using hxb
+
+/-- At every higher resonance the combined correction is positive on a whole neighborhood. -/
+theorem higher_neighborhood {k : ℕ} (hk : 2 ≤ k) :
+    ∀ᶠ x in 𝓝 (point k), 0 < combined x :=
+  (combined_differentiable k).continuousAt.tendsto.eventually_const_lt (positive_at_higher hk)
 
 end StirlingResonances
