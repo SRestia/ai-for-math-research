@@ -6,6 +6,7 @@ from math import comb
 
 def enumerate_separations(n):
     counts = Counter()
+    sums = Counter()
     heights = [0]
 
     def visit():
@@ -18,6 +19,11 @@ def enumerate_separations(n):
                 for i in range(n)
             )
             counts[departures] += 1
+            sums["height"] += heights[n]
+            sums["common"] += sum(
+                heights[i] == heights[-1-i] and heights[i+1] == heights[-2-i]
+                for i in range(n)
+            )
             return
         for next_height in (height-1, height+1):
             if 0 <= next_height < remaining:
@@ -26,7 +32,7 @@ def enumerate_separations(n):
                 heights.pop()
 
     visit()
-    return counts
+    return counts, sums
 
 
 def half_line_rows(t, length):
@@ -57,7 +63,15 @@ def check(n, distribution):
 
 if __name__ == "__main__":
     for n in range(1, 12):
-        law = enumerate_separations(n)
-        assert sum(law.values()) == comb(2*n, n) // (n+1)
+        law, sums = enumerate_separations(n)
+        catalan = comb(2*n, n) // (n+1)
+        assert sum(law.values()) == catalan
         check(n, law)
-    print("Exact convolution agrees with all 11 enumerated Dyck distributions.")
+        t = n//2
+        central = comb(2*t, t)
+        closed = central**2 if n % 2 == 0 else 2*central*comb(2*t+1, t)
+        departures = sum(count*e for e, count in law.items())
+        assert departures + 2*catalan == closed
+        assert sums["height"] == departures + catalan
+        assert 0 <= sums["common"] - departures <= 4*catalan
+    print("Convolution, first moments, midpoint identity and energy bound pass through semilength 11.")

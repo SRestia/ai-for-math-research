@@ -8,7 +8,7 @@
 
 | 题目 | 结论 | 验证范围 |
 | --- | --- | --- |
-| [Elizalde 的 Dyck 路径对称度猜想 6.2](problems/arxiv-2002.12874/) | 证明生成函数不代数，并验证原猜想指定的五阶方程，系数在 z 中最高 27 次 | 采用已有候选算子，在完整有理函数域中给出椭圆微分和留数的精确证书 |
+| [Elizalde 的 Dyck 路径对称度猜想 6.2](problems/arxiv-2002.12874/) | 证明生成函数不代数，并验证原猜想指定的五阶方程，系数在 z 中最高 27 次 | 已有候选算子的椭圆微分与留数证书，及针对平台原版归约的 [H3 完整 Lean 证明](problems/arxiv-2002.12874/lean-check.md) |
 | [Elizalde 的面积与对称度问题 8.1](problems/arxiv-2002.12874/partition-area.md) | 分别给出整数分拆与[单峰组合](problems/arxiv-2002.12874/unimodal.md)的显式生成函数；固定面积分拆的缩放对称度有分布函数 $\tanh x$ | 分拆面积至 32 的完整多项式及单峰组合的有限枚举，另附[分布定理](problems/arxiv-2002.12874/partition-mean.md) |
 | [Krasniqi 的 Stirling 余项问题](problems/arxiv-2610.33699/) | 固定导数阶时极限为 8.0976273568665…；两个最低阶单调度由唯一临界点刻画，并各有宽度 2×10⁻²⁰ 的严格区间 | 全局解析证明、Arb 区间证书与部分 Lean 引理 |
 | [Qi 的 Hurwitz zeta 连接系数](problems/arxiv-2502.00624/) | 求出连接系数的有限 Stirling 和与全部符号，并证明原文 Remark 8 要求的展开无法同时适用于所有实数 t>−1 | 生成函数和 Mellin 变换证明，703 个系数及多项式求值用精确算术复核 |
