@@ -74,6 +74,8 @@ Finally $\operatorname{tr}P=(N+2)/3$ by tensor traces of $I,R,R^2$. Since $PS$ i
 
 ## Odd degree and the formal platform question
 
+For every layer the characteristic polynomial has at least the proposed number of distinct rational irreducible factors. The proof uses the extremal eigenvalues in the two complementation subspaces. The same tensor operators also give exact distinguished multiplicities in Stanley's Stern matrices. [Uniform lower bound](factor-count.md) · [Stern multiplicities](stern-multiplicities.md)
+
 For odd $n$, $S^2=-I, R^3=-I$, and $M=-S(R+R^2)$. The kernel equals the $-1$-eigenspace of $R$. The projection $(I-R+R^2)/3$ therefore gives zero eigenvalue multiplicity $(2^n-2)/3$. Copies of the standard two-dimensional representation give the conjectured number of independent $3$-eigenvectors, but this leaves open exclusion of $3$ on higher odd symmetric powers.
 
 The [Left to Solve entry](https://lefttosolve.com/p/mo-369515) formalizes the count of distinct irreducible factors over the rationals. That assertion and the odd $3$-eigenvalue conjecture are open in this note. The accompanying Lean file verifies the abstract inner-product argument for the even eigenvalue. The dimension and factor calculations above are ordinary mathematical proofs.

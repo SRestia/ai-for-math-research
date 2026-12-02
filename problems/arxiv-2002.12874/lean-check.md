@@ -67,4 +67,6 @@ lake env python /path/to/open-math-notes/problems/arxiv-2002.12874/verify_h2.py 
 
 ## The remaining recurrence
 
+The official word coefficients now agree, in Lean, with iteration of the weighted quadrant operator. The conjugation identity and uniqueness theorem identify the original series with any separated resolvent satisfying the displayed pointwise equation. The one-dimensional return and constant-source resolvents satisfy their equations in every characteristic-zero field. Coefficientwise Laurent residue kills exact derivatives and commutes with differentiation in the outer generating variable. [Quadrant coefficients](CommonKernel.lean) · [conjugation and uniqueness](CommonResolvent.lean) · [one-dimensional resolvents](Resolvent.lean) · [formal residues](FormalContour.lean)
+
 H1 requires the explicit order-five recurrence for every coefficient index. The written argument has both an [elliptic certificate](elliptic.md) and a [period-equivalent kernel with one primitive](whole-kernel.md). The Lean proof of the full H1 recurrence remains in progress. The separate [minimal-order proof](minimal-order.md) uses certified analytic continuation.

@@ -25,4 +25,31 @@ theorem compression_fixed (P S : E →ₗ[ℝ] E)
   have hsame : w = u := sub_eq_zero.mp (inner_self_eq_zero.mp hnorm)
   simpa [w, hcomp] using hsame
 
+/-- The eigenspace of the symmetrized operator at two is exactly the joint
+fixed space of the involution and the projection. -/
+theorem eigen_two_iff (P S : E →ₗ[ℝ] E)
+    (hP : ∀ x, P (P x) = P x) (hS : ∀ x, S (S x) = x)
+    (hstar : ∀ x y, inner ℝ (S (P (S x))) y = inner ℝ x (P y))
+    (v : E) :
+    S ((3 : ℝ) • P v - v) = (2 : ℝ) • v ↔ P v = v ∧ S v = v := by
+  constructor
+  · intro hv
+    have h₁ : (3 : ℝ) • P v - v = (2 : ℝ) • S v := by
+      simpa only [hS, map_smul] using congrArg S hv
+    have h₂ : (3 : ℝ) • S (P v) - S v = (2 : ℝ) • v := by
+      simpa only [map_sub, map_smul] using hv
+    have hback : v = (2 : ℝ) • S (P v) - P v := by
+      linear_combination (norm := module) (1/3 : ℝ) • h₁ - (2/3 : ℝ) • h₂
+    have happ : P v = (2 : ℝ) • P (S (P v)) - P v := by
+      simpa only [map_sub, map_smul, hP] using congrArg P hback
+    have hcomp : P (S (P v)) = P v := by
+      linear_combination (norm := module) (-1/2 : ℝ) • happ
+    have hfixed := compression_fixed P S hstar (P v) (hP v) hcomp
+    rw [hfixed] at hback
+    have hvp : P v = v := by linear_combination (norm := module) -hback
+    exact ⟨hvp, by simpa only [hvp] using hfixed⟩
+  · rintro ⟨hp, hs⟩
+    rw [hp, map_sub, map_smul, hs]
+    module
+
 end BooleanCartan
