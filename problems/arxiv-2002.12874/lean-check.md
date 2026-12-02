@@ -23,7 +23,7 @@ The independent build on December 2, 2026 exited successfully with this report.
 
 The original statement contains the site's conjecture placeholder. The axiom audit shows that the new proof is independent of that placeholder.
 
-## Reproduce H3
+## Reproduce the checks
 
 Use Lean 4.33.1 with the [pinned formal-conjectures environment](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53). The mathlib revision is `0df444a360eaa60ab8c11dca51a86af692955474`. From that checkout, run `lake exe cache get` if the mathlib modules are not already built.
 
@@ -47,12 +47,24 @@ for filename, blob in {
     Path(filename).write_bytes(contents)
 ~~~
 
-Point the command below at the downloaded copy of [verify_h3.py](verify_h3.py), keeping its four sibling Lean source files in the same directory. The script builds in a fresh temporary directory, gives local proof warnings the status of errors, and checks the final axiom report.
+Keep the Lean and Python files together as they appear in this repository. Run the first command to check H3, or the second to check H2 and the full nonalgebraicity assertion. The scripts build in a fresh temporary directory, give local proof warnings the status of errors, and check the final axiom reports.
 
 ~~~sh
 lake env python /path/to/open-math-notes/problems/arxiv-2002.12874/verify_h3.py --statement DyckStatement.lean --reduction RomechenkoR1.lean
+lake env python /path/to/open-math-notes/problems/arxiv-2002.12874/verify_h2.py --statement DyckStatement.lean --reduction RomechenkoR1.lean
 ~~~
 
-## Progress on H1 and H2
+## The full hypothesis H2 and nonalgebraicity
 
-[MarkedTransfer.lean](MarkedTransfer.lean) expresses the actual marked coefficients as a finite sum over all insertion times for the folded walk and their signed difference with the separation count as a sum of squares. [ReflectionEnergy.lean](ReflectionEnergy.lean) bounds the reflected ballot kernels by their full-line difference energies. [FirstMomentBounds.lean](FirstMomentBounds.lean), [CentralBounds.lean](CentralBounds.lean), and [MarkedBounds.lean](MarkedBounds.lean) prove that the exact parity formulas and signed error estimate of the [first-moment proof](first-moment.md) imply the analytic conclusion of H2. The parity formulas for the actual walks are among the remaining formal obligations. The full H1 recurrence also awaits a Lean proof. The written solution and the exact rational-function certificates are linked from the [problem overview](README.md).
+[MarkedTransfer.lean](MarkedTransfer.lean) expresses the marked coefficients as a finite sum over insertions into the folded walk. [ReflectionEnergy.lean](ReflectionEnergy.lean) and [BallotBridge.lean](BallotBridge.lean) identify the signed difference from the separation count as a sum of squares bounded by four times the Catalan count. [WedgeKernel.lean](WedgeKernel.lean) identifies the original walks with an antisymmetric kernel. [WedgeTensor.lean](WedgeTensor.lean) separates its coordinates. [WedgeIdentity.lean](WedgeIdentity.lean) and [SeparationMoment.lean](SeparationMoment.lean) give the even and odd first-moment formulas for the actual walks. [FirstMomentBounds.lean](FirstMomentBounds.lean) and [MarkedH2.lean](MarkedH2.lean) use these bounds to prove both analytic limits of H2. The [written argument](first-moment.md) states the finite count identities and their constants.
+
+[Nonalgebraic.lean](Nonalgebraic.lean) combines H2 and H3 using the polynomial exclusion lemma from the unchanged reduction. Its conclusion is the entire second conjunct of the platform's original conjecture. The kernel audit returned:
+
+~~~text
+'OMA.R_arxiv_2002_12874_R1.verifiedH2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elizalde.Marked.nonalgebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+~~~
+
+## The remaining recurrence
+
+H1 requires the explicit order-five recurrence for every coefficient index. The written argument has both an [elliptic certificate](elliptic.md) and a [period-equivalent kernel with one primitive](whole-kernel.md). The Lean proof of the full H1 recurrence remains in progress. The separate [minimal-order proof](minimal-order.md) uses certified analytic continuation.
