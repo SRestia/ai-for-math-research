@@ -57,7 +57,23 @@ By dyadic decomposition of each discarded end, Minkowski's inequality therefore 
 
 Send $n$ to infinity and then $\epsilon$ to zero. The interior clocks increase to the full folded Brownian local time $2X$ of the [Maxwell theorem](distribution.md). The endpoint estimates transfer the interior joint limit to the full path, and $E_n=(V_n-J_n)/2$ yields the displayed joint convergence. The global moment bounds for $J_n/n^{1/4}$ and $V_n/\sqrt n$, applied at arbitrarily large even orders, yield uniform integrability of every joint monomial. Finally $\mathbb E(2X)=4/\sqrt\pi$, and the limit $X$ is almost surely positive, giving the stated second moment and studentized limit.
 
-## The midpoint height and the leading symmetry statistic
+## The unscaled mean signed count
+
+An additional endpoint effect can be computed at the unscaled level: $\mathbb E(2S_n-V_n)\to3$. To see it, set $l=n-i-1$ and put $P_l(-1,\cdot)=0$. The contribution to $\mathbb EJ_n$ from time $i$ is
+$$
+ \frac1{4Z_n}\sum_{h\ge0} B_i(h)^2
+ \|P_l(h+1,\cdot)-P_l(h-1,\cdot)\|_{\ell^2}^2 .
+$$
+Indeed the two diagonal products are the same-direction continuations and the two cross products are the opposite-direction continuations. Write $p_j(v)$ for the unrestricted simple-walk mass. By symmetry and the reflection identity the squared norm is
+$$
+ 2[p_{2l}(0)-p_{2l}(2)]
+ -[p_{2l}(2h+4)-2p_{2l}(2h+2)+p_{2l}(2h)] .
+$$
+It is $O((l+1)^{-3/2})$ uniformly in $h$. For the second difference the Fourier integral is bounded by an absolute constant times $\int_{-\pi}^{\pi}\sin^2\theta\,|\cos\theta|^{2l}\,d\theta=O((l+1)^{-3/2})$; the first difference equals $Z_l$. Since $\sum B_i(h)^2=Z_i$, the contribution at any $i$ is bounded by $C(n+1)^{3/2}/[(i+1)(l+1)]^{3/2}$. The terms with both $i,l\ge K$ thus sum to $O(K^{-1/2})$ uniformly in $n$.
+
+At fixed $i$, the elementary binomial expansion $P_{2l}(a,b)\sim (a+1)(b+1)/(\sqrt\pi l^{3/2})$ for fixed nonnegative same-parity endpoints gives a limit $Z_i$ for the contribution. At fixed $l$, the mass $B_i(h)^2/Z_i$ leaves every bounded set, by the ballot bound. Above $h>l+1$ the three translated terms of the second difference vanish exactly. The contribution then tends to $Z_l/2$, since $Z_i/Z_n\to1$. The two endpoint sums are $2$ and $1$, respectively, by $\sum_{k\ge0}Z_k=\sum_{k\ge0}\operatorname{Cat}_k/4^k=2$.
+
+## Joint density with the midpoint height
 
 The Brownian calculation also yields a joint density for symmetry and midpoint height, the statistic studied in Elizalde's section 7. Write $h_n$ for the Dyck path's height at its midpoint. In the scaling
 $$

@@ -23,6 +23,14 @@ $$
 
 两种指标在首阶完全相关，但 $2S_n-V_n$ 的波动仍然可见。除以 $n^{1/4}$ 后，它与 $S_n/\sqrt n$ 的联合极限为 $(\sqrt{2X}Z,X)$，其中 $Z$ 是独立标准正态变量。[波动定理及中点高度的联合密度](fluctuations.md)
 
+## 同一论文中的面积和 Motzkin 路径问题
+
+对于问题 8.1 中的整数分拆，将分拆与其共轭在相同位置相等的正部件数记为 $d_s(\lambda)$。我们给出 $\sum_\lambda q^{|\lambda|}s^{d_s(\lambda)}$ 的显式多重 $q$-级数，并得到全部分拆的总匹配数生成函数。对面积不超过 32 的每个完整计数多项式作了独立核验。[分拆公式与证明](partition-area.md) · [核验程序](verify_partition_area.py)
+
+对均匀的面积 $n$ 分拆，令 $\epsilon=\pi/\sqrt{6n}$。缩放后对称度 $\epsilon d_s$ 的极限分布函数是 $\tanh x$（$x\ge0$），特别是平均匹配数渐近于 $(\sqrt6\log2/\pi)\sqrt n$。[固定面积的极限律](partition-mean.md)
+
+问题 8.4 的两类 Motzkin 路径有不同的极限分布。允许降到横轴以下时，奇、偶长度都得到代数生成函数和 Rayleigh 极限。要求路径非负时，我们得到按选中对称步展开的三项式系数公式；对称步数除以总长度的平方根后趋于 $\chi_3/\sqrt{24}$，而二元生成函数非代数。[Grand Motzkin 公式](grand-motzkin.md) · [非负 Motzkin 公式](motzkin.md)
+
 ## 运行核验
 
 使用 Python、python-flint、SymPy 和 mpmath。在本目录运行下列命令。前三个程序在多项式环中检查恒等式，其余程序核对路径枚举、积分数值和分离次数的精确分布。
