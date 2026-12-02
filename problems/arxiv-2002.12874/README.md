@@ -29,6 +29,8 @@ $$
 
 对均匀的面积 $n$ 分拆，令 $\epsilon=\pi/\sqrt{6n}$。缩放后对称度 $\epsilon d_s$ 的极限分布函数是 $\tanh x$（$x\ge0$），特别是平均匹配数渐近于 $(\sqrt6\log2/\pi)\sqrt n$。[固定面积的极限律](partition-mean.md)
 
+问题 8.1 中的单峰组合也有显式公式。按最高平台及两臂的长度分类，可同时标记面积、宽度、峰高和镜像相等的柱数。它还给出问题 8.3 的全体单峰情形，以及 Elizalde 与 Deutsch 后续论文问题 7.1 的面积与不对称度生成函数。[公式、证明及特化](unimodal.md) · [穷举核验](verify_unimodal.py)
+
 问题 8.4 的两类 Motzkin 路径有不同的极限分布。允许降到横轴以下时，奇、偶长度都得到代数生成函数和 Rayleigh 极限。要求路径非负时，我们得到按选中对称步展开的三项式系数公式；对称步数除以总长度的平方根后趋于 $\chi_3/\sqrt{24}$，而二元生成函数非代数。[Grand Motzkin 公式](grand-motzkin.md) · [非负 Motzkin 公式](motzkin.md)
 
 ## 运行核验
