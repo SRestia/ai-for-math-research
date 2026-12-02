@@ -17,9 +17,15 @@ $$
 | 五阶算子消去整个积分 | 将物理闭路积分分成一个椭圆曲线周期及代数留数。算子作用后的椭圆微分有显式可重建的原函数；逐项消元的最终多项式余项恰为零。其余项用代数恒等式消去。[椭圆证书](elliptic.md) · [留数证书](residues.md) · [另一种分解与验证](elliptic-reduction.md) |
 | $D$ 不代数 | 半长 $n$ 的均匀 Dyck 路径平均有 $(2/\sqrt{\pi})\sqrt n\,(1+o(1))$ 个重合步。因此 $\partial_sD(1,z)$ 有对数奇性，与代数函数的局部 Puiseux 展开不相容。[渐近估计及非代数性证明](symmetry.md) |
 
+## 对称步数的分布
+
+把均匀 Dyck 路径的半长记作 $n$，对称步数和对称顶点数记作 $S_n,V_n$。我们还得到联合极限 $(S_n,V_n)/\sqrt n\Rightarrow(X,2X)$，其中 $X$ 的密度为 $4x^2e^{-x^2}/\sqrt\pi$，所有混合矩也收敛。一种证明对两半路径从同高分离的次数逐阶求精确矩，另一种证明计算布朗运动在两条路径同高处的局部时。[离散证明](separations.md) · [布朗运动证明](distribution.md)
+
+两种指标在首阶完全相关，但 $2S_n-V_n$ 的波动仍然可见。除以 $n^{1/4}$ 后，它与 $S_n/\sqrt n$ 的联合极限为 $(\sqrt{2X}Z,X)$，其中 $Z$ 是独立标准正态变量。[波动定理及中点高度的联合密度](fluctuations.md)
+
 ## 运行核验
 
-使用 Python、python-flint、SymPy 和 mpmath。在本目录运行下列命令。前面三个程序在多项式环中计算并检查整式恒等式；后两个程序分别通过直接枚举和独立的数值积分检查组合模型。
+使用 Python、python-flint、SymPy 和 mpmath。在本目录运行下列命令。前三个程序在多项式环中检查恒等式，其余程序核对路径枚举、积分数值和分离次数的精确分布。
 
 ~~~sh
 python verify_elliptic.py
@@ -27,6 +33,7 @@ python verify_elementary.py
 python verify_elliptic_reduction.py
 python verify.py
 python verify_period.py
+python verify_separations.py
 ~~~
 
 这里证明了指定的五阶方程及非代数性。猜想询问的是该阶数和次数的方程是否存在，本文没有给出最小微分阶数的判定。2026 年 12 月 2 日检索时，Left to Solve 已有该题的归约提交，主问题未标为解决。以上为数学证明和精确计算证书，尚无覆盖原题全链条的 Lean 证书或平台合并记录。[题库记录](https://lefttosolve.com/p/arxiv-2002.12874)
