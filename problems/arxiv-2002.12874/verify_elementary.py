@@ -31,9 +31,26 @@ def main():
     assert not test, "The rational trace term is not annihilated"
 
     # Here x parametrizes a root of w^2-c^2(1-w)^2=4z^2.
-    d = 2*x + c*(x*x+1)
+    w = c*(x*x+1)
+    v = 2*x
+    d = w+v
     t = c*(1-x*x)
     k = x*x + 1 + 2*c*x
+    # The even part of the four sheet residues, before tracing over the two
+    # roots. All expressions below use homogeneous coordinates (w,v,t)/d.
+    u = 1+c*c
+    kp = w+c*c*v
+    numerator = c*v*((t-s*w+c*d)*d*u*(w-t)
+                     + c*(d-t)*(d-2*w)*(u*d-s*c*w))
+    denominator = 4*kp*u*t*(w-t)*(v-t)
+    trace_numerator = 2*(y*d+c*t)+u*d
+    trace_denominator = 4*(c-1)*t*u
+    centered_numerator = s*d*kp
+    centered_denominator = 4*(1-c*c)*(c*c*d*d+(1-c*c)*t*t)
+    assert (numerator*trace_denominator*centered_denominator
+            == denominator*(trace_numerator*centered_denominator
+                            + centered_numerator*trace_denominator))
+
     g = 4*x*x - t*t
     h = (1-x*x)*(2*x-t)*k
     n = (1+c*x)*(2*x-c*(x*x+1))
