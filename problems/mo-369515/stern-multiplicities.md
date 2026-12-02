@@ -53,7 +53,7 @@ since each of the three reflections has trace zero in odd symmetric degree. Each
 
 ## The eigenvalue one in odd degree
 
-Stanley also conjectured that $1$ does not occur on the symmetric quotient in odd degree. In fact the entire $1$-eigenspace before quotienting is one-dimensional, spanned by $x^d-y^d$.
+Stanley also conjectured that $1$ does not occur on the symmetric quotient in odd degree. In fact the entire $1$-eigenspace before quotienting is one-dimensional, spanned by $x^d-y^d$. The symmetric-sector exclusion is also verified in [Lean](Stern.lean), using central oddness and polynomiality in each horizontal slice.
 
 Take an eigenform $f$ of eigenvalue $1$ with $f(y,x)=\delta f(x,y)$. Put $c=a+b$. The eigenvalue equation at $(a,b)$ and $(c,-b)$ gives
 
