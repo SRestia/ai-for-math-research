@@ -4,6 +4,8 @@
 
 原题的两项结论已在 Lean 4.33.1 中合为一个定理。最终公理审计只列出 `propext`、`Classical.choice` 和 `Quot.sound`。候选五阶算子及非代数性论证用到的排除引理来自 Romechenko 的归约。可从[原题的最终定理](ElizaldeSolution.lean)和[复算说明](lean-check.md)核验。
 
+SRestia 的[独立公开仓库](https://github.com/SRestia/elizalde-conjecture-6-2)也收录了题库提交版。Linux 上的官方检查脚本已接受这个 504,374 字节的单文件，运行时间为 176.33 秒。[完整单文件](https://github.com/SRestia/elizalde-conjecture-6-2/blob/ee4068b9b541a47277a713b7e7486aa9dbcc4fa1/submission/proofs/arxiv-2002.12874.lean) · [核验记录](https://github.com/SRestia/elizalde-conjecture-6-2/blob/ee4068b9b541a47277a713b7e7486aa9dbcc4fa1/submission/verification.json)
+
 **我们给出这两项结论的证明。** 具体有
 
 $$
