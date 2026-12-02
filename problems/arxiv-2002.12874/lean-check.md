@@ -1,5 +1,19 @@
 # Lean checks for Elizalde's conjecture
 
+## The complete original statement
+
+The Lean declaration `Elizalde.solution` has exactly the type of the original site conjecture. The input is the Dyck generating function defined from Boolean words in the unmodified platform statement. The fifth derivative has a nonzero coefficient, all six coefficients have degree at most 27 in the series variable, and the second conjunct excludes every nonzero algebraic relation. [Final theorem](ElizaldeSolution.lean) · [Coefficient bounds and final conjunction](FinalStatement.lean)
+
+The proof identifies the original series with a formal contour integral, computes the rational and one-radical contributions including the residue at infinity, and proves that the fifth-order operator kills the remaining elliptic period. Injectivity of the coefficient substitution transports this equation back to the original two-variable series. The candidate operator and the analytic exclusion lemma are due to Romechenko. [Physical contour](OfficialPeriod.lean) · [Integration of all four components](IntegralCharacters.lean) · [Elliptic period equation](EllipticIntegral.lean) · [Descent to the original equation](ConclusionAssembly.lean)
+
+The axiom report for `Elizalde.solution`, `Elizalde.official_operator`, `Elizalde.Marked.nonalgebraic`, and `Elizalde.IntegralCharacters.physical_decomposition` gives exactly `[propext, Classical.choice, Quot.sound]` for each declaration. The local check on December 2, 2026 used Lean 4.33.1. Upstream review and credit are recorded separately by Left to Solve.
+
+To reproduce, build the elliptic grid using the [elliptic instructions](README-elliptic.md) and obtain the two Git blobs pinned below. Run the following command inside the pinned formal-conjectures checkout. Supply absolute paths to the two source files, the completed grid build and a new empty directory.
+
+~~~sh
+lake env python /path/to/verify_original.py --statement /path/to/DyckStatement.lean --reduction /path/to/RomechenkoR1.lean --elliptic-build /path/to/grid --build-dir /path/to/original-build
+~~~
+
 The original statement uses Boolean words of length $2n$. Two reflected edges match when **both** pairs of endpoints have equal heights. The proof in [Folding.lean](Folding.lean) uses this definition from the platform's original module. It gives a weight-preserving bijection to pairs of nonnegative walks with a shared endpoint. It also proves that the coefficient derivative at weight 1 counts all marked common edges. [Platform statement](https://lefttosolve.com/p/arxiv-2002.12874)
 
 Romechenko's proposed reduction has three named hypotheses. H1 is an infinite recurrence with specified integer coefficients. H2 describes the singularity of the marked generating function as $z$ approaches $1/4$ from below. H3 says that algebraicity of the two-variable series would force the marked series to satisfy a nonzero polynomial equation on an interval ending at $1/4$. [Reduction and attribution](https://github.com/lefttosolve2/open-math-agents/pull/157354)
@@ -65,7 +79,7 @@ lake env python /path/to/open-math-notes/problems/arxiv-2002.12874/verify_h2.py 
 'Elizalde.Marked.nonalgebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
 ~~~
 
-## The remaining recurrence
+## The fifth-order equation
 
 The marked series can be embedded injectively by setting $s=1+tX$ and $z=t$. The formalized inverse map recovers each Taylor coefficient. Ordinary differential equations in the original variable can be recovered from their transformed Euler-operator identities. [Substitution](HomogeneousSubstitution.lean) · [differential operators](HomogeneousODE.lean) · [variable-weight kernel](HomogeneousKernel.lean)
 
@@ -77,4 +91,4 @@ The same six coefficient polynomials of the proposed order-five operator annihil
 
 The complete elliptic certificate is now kernel checked for all parameter values as a polynomial identity. Under the stated differential-field and nonzero denominator hypotheses, the actual fifth-order operator acting on the elliptic differential equals the derivative of its explicit primitive. All 39 slices and all 39 interpolation steps are included in the reproducible build. The three final declarations use only the standard axioms. [Rebuild instructions](README-elliptic.md) · [field-valued theorem](EllipticExact.lean) · [polynomial identities](elliptic-lean.md)
 
-H1 requires the explicit order-five recurrence for every coefficient index. The written argument has both an [elliptic certificate](elliptic.md) and a [period-equivalent kernel with one primitive](whole-kernel.md). The Lean proof of the full H1 recurrence remains in progress. The separate [minimal-order proof](minimal-order.md) uses certified analytic continuation.
+H1 requires the explicit order-five recurrence for every coefficient index. The written argument has both an [elliptic certificate](elliptic.md) and a [period-equivalent kernel with one primitive](whole-kernel.md). The proof of the series equation for all indices is complete. [Original operator](ElizaldeSolution.lean) · [Horner equation to the upstream recurrence](README-elliptic.md#the-upstream-coefficient-recurrence) The separate [minimal-order proof](minimal-order.md) uses certified analytic continuation.
