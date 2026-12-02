@@ -8,6 +8,7 @@
 
 | 题目 | 结论 | 验证范围 |
 | --- | --- | --- |
+| [Krasniqi 的 Stirling 余项问题](problems/arxiv-2610.33699/) | 固定导数阶时证明缩放超额收敛，并求出极限 8.0976273568665… 和二阶项；固定截断阶时确定准确的对数衰减指数 | 对应 Left to Solve 的原论文开放问题，书面证明与独立复核，完整 Lean 形式化待完成 |
 | [MathOverflow 518117](problems/mo-518117/) | 二阶模递推生成的系统二元码，偶模最佳距离为 2，充分大的奇模最佳距离为 4 | [完整中文证明](problems/mo-518117/parity-blocks.pdf)、[Lean 证书](problems/mo-518117/Certificates.lean)、[复算程序](problems/mo-518117/verify.py) |
 | [MathOverflow 414211](problems/mo-414211/) | 在 n 个实数中，相邻间隔单调的子集数的最坏情形满足 log₂ M(n) ∼ (log₂ n)²/4，严格与非严格两种定义均成立 | 一般证明及有限构造的两种计数核验 |
 | [MathOverflow 518234](problems/mo-518234/) | 对所有不超过 R 的素数之积 m，指数基的最优下 Riesz 界满足 log Aₘ ∼ −8√R/log R | 基于 de Branges 采样和插值的双向估计，书面证明 |

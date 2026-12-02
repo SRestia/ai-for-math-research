@@ -100,6 +100,12 @@ One has $D_r\to\pi c_k g(\pi)/2=C_k$. To check the endpoint singularity, fix $0<
 
 For $M=o(\sqrt n)$ the normalized masses $\beta_r/w_0$ have sum one and $\sum\beta_r/((r+1)w_0)=1-w_1/w_0\to0$. Their total mass on each fixed finite set tends to zero, so their average of the bounded sequence $D_r$, extended by $D_0=0$, tends to $C_k$. For the other two regimes the product bounds for $w_j$ used at $k=1$ also dominate the sums with $j^k$. This proves the claimed limits.
 
+**The endpoint $k=2$.** Differentiating (4) twice gives $B(2)=-M^2 W''(\pi)/2=-M^2b_1/2$. For $2\le M\le n/2$, filtering the Fourier series $\cos^n(u/2)=\sum_{h\in\mathbb Z}2^{-n}\binom n{n/2+h}e^{ihu}$ gives
+$$
+W(\pi)=\frac1M\sum_{\ell=0}^{M-1}\cos^n\!\left(\frac{\pi+2\pi\ell}{2M}\right)>0.
+$$
+All terms are nonnegative and the first is positive. Thus every factor $a+\cos t$ in (4) has $a>1$, whence $b_1>0$ and $B(2)<0$. For $M=1$, $W(t)=2^{-n/2}(1+\cos t)^{n/2}$ has a zero of order $n$ at $\pi$. Consequently $B(2)=0$ when $n\ge4$, and $B(2)<0$ when $n=2$. More generally, for $M=1$, $B(k)=0$ at every positive even integer $k<n$, by evaluating $W^{(k)}(\pi)$. This gives exact zeros in the general lower-bound problem.
+
 ## A uniform expansion
 
 Let $n$ be even and $M$ a positive integer. Set $\binom n\ell=0$ for integer $\ell\notin[0,n]$, and put
