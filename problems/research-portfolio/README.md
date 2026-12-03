@@ -1,13 +1,13 @@
 # 研究总览 · 2026 年 12 月 4 日
 
-本轮两个对上原题的完整证明是 **Elizalde 6.2** 和 **Chen–Lin 6.2**。前者的单文件通过了本地运行的题库官方检查器，后者是对作者也已公开的结果的独立重发现。**Boyer #4b** 已由出资人公告解决，我们的数学论证和有限计算已归档，未得到具体方阵。其他赏金线保留到各自最后一个可核验的结论。[两个证明范例](proof-examples.md) · [Boyer 七题](boyer.md)
+本轮两个对上原题的完整证明是 **Elizalde 6.2** 和 **Chen–Lin 6.2**。前者的单文件通过了本地运行的题库官方检查器，后者是对原作者较早取得、当时尚未公开的结果的独立复现，包含我们自行编写并核验的 Lean 证明。**Boyer #4b** 已由出资人公告解决，我们的数学论证和有限计算已归档，未得到具体方阵。其他赏金线保留到各自最后一个可核验的结论。[两个证明范例](proof-examples.md) · [Boyer 七题](boyer.md)
 
 ## 按题找材料
 
 | 研究线 | 本项目做到哪里 | 接手时读什么 |
 |---|---|---|
 | Elizalde 6.2 | 对原生成函数证明五阶微分方程、系数次数界和非代数性。上游解答 PR 仍开放。 | [证明链、贡献来源及核验](proof-examples.md) · [公开仓库](https://github.com/SRestia/elizalde-conjecture-6-2) |
-| Chen–Lin 6.2 | 路径翻转阈值的下极限为 $(1-4/\pi^2)/2$。本项目和原作者各有 Lean 证明。上游 PR 是建题提案。 | [独立证明及公开时间线](proof-examples.md) · [作者公开稿](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) |
+| Chen–Lin 6.2 | 路径翻转阈值的下极限为 $(1-4/\pi^2)/2$。原作者先得到此结果，之后公开了自己的 Lean 证明；本项目独立推导同一结论并完成另一份 Lean 证明。12 月 4 日已撤回上游建题提案，未合并。 | [独立复现及时间线](proof-examples.md) · [已撤回的提案](https://github.com/lefttosolve2/open-math-agents/pull/185716) · [作者公开稿](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) |
 | Erdős #470(ii)，本原怪数 | 有一个确定性验证的 18,005 位实例、一族至少含 $5.94\times10^{62}$ 个 138 位实例的有限族，以及无穷性问题的若干等价条件。笔记名中的 884 是固定因子。缺少无界构造。 | [复算路径与开放步骤](proof-examples.md) · [独立仓库](https://github.com/SRestia/erdos-470-primitive-weird) |
 | Erdős 加法题 #30、#40、#41、#66，及相关 #28 | 有有限 Sidon 标尺、受限模型定理、被排除的候选反例和可复用的局部判据。每题的全称或渐近量词各不相同。 | [逐题陈述与证书](erdos-and-other-bounties.md) |
 | Erdős 图与超图题 #19、#64、#161、#713(ii) | 覆盖部分有限阶与结构类，得到临界条件及局部排除；#64 的原始出价低于本轮门槛。 | [逐题边界、反例模型与出价出处](erdos-and-other-bounties.md) |
@@ -36,5 +36,5 @@
 | 项目 | 已推送的内容 |
 |---|---|
 | Elizalde 6.2 | 更正上游受理状态与公开来源链接；95 模块重建的 504,374 字节与已通过检查的单文件完全一致。[公开提交](https://github.com/SRestia/elizalde-conjecture-6-2/commit/f7ea4fa26c4f90e3f5e0810dd768819828b7b0d9) |
-| Chen–Lin 6.2 | README 和手稿列入原作者的公开 Lean 证明与草稿，按独立重发现署名。核对了仓库清单中的全部 26 个文件哈希。[公开提交](https://github.com/SRestia/chen-lin-flip-threshold/commit/a4bf5c13a961280b1eb8e6b2048ca7d727354de3) |
+| Chen–Lin 6.2 | 中英文 README 和手稿注明作者在先、本项目独立复现并独立完成 Lean 证明；题库入口记录提案已撤回。重编 PDF 后已核对清单中的全部 26 个文件哈希。[公开提交](https://github.com/SRestia/chen-lin-flip-threshold/commit/4f0f658e02fd7b9f7c6bf0263bef98f1aa2404ab) |
 | Erdős #470(ii) | 补入固定因子 884 的亏量链、两个仿射式同时为素数时的 Lean 判据，以及三条定理在固定环境中的成功回执。[公开提交](https://github.com/SRestia/erdos-470-primitive-weird/commit/8060aceb444accf33d2530916aad6a48cc97b238) |
