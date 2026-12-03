@@ -1,5 +1,7 @@
 # Elizalde 猜想 6.2：Dyck 路径对称度的五阶方程
 
+根据截至 2026 年 12 月 2 日的查新，已有材料支持将本项目的 Lean 证明称为 Elizalde 猜想 6.2 两项结论的首个公开记录的完整形式化证明。
+
 将一条 Dyck 路径沿中线对折，记左右两半重合的步数为 $S$。用 $s$ 标记 $S$，用 $z$ 标记半长，得到生成函数 $D(s,z)$。Elizalde 猜想它对 $z$ 满足一个五阶线性微分方程，系数在 $z$ 中最高 27 次，并且它在 $\mathbb Q(s,z)$ 上不代数。[原论文第 6 节，猜想 6.2](https://arxiv.org/html/2002.12874#S6)
 
 原题的两项结论已在 Lean 4.33.1 中合为一个定理。最终公理审计只列出 `propext`、`Classical.choice` 和 `Quot.sound`。候选五阶算子及非代数性论证用到的排除引理来自 Romechenko 的归约。可从[原题的最终定理](ElizaldeSolution.lean)和[复算说明](lean-check.md)核验。

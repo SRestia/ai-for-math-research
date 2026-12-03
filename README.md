@@ -2,14 +2,14 @@
 
 本仓库收录针对公开数学问题的 AI 辅助研究笔记。每个题目保留原始出处、证明和可以复算的检查。
 
-选题、复核和发布标准见[本周研究目标](GOAL.md)。
+2026 年 12 月 4 日的[全线研究总览](problems/research-portfolio/README.md)汇集了两个完整证明、Erdős 与 Boyer 赏金题、其他金卡及下表中的早期工作。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。此前的[阶段研究计划](GOAL.md)保留了当时的选题标准。
 
 ## 已完成的证明
 
 | 题目 | 结论 | 验证范围 |
 | --- | --- | --- |
 | [OEIS A089677 与 Helms 的矩阵](problems/oeis-a089677/) | 证明 Helms 于 2007 年记录的第二逆列恒等式，并计算所有逆列 | 第二列通过题库的本地官方 Lean 检查，全矩阵有生成函数证明和有理数复算 |
-| [Elizalde 的 Dyck 路径对称度猜想 6.2](problems/arxiv-2002.12874/) | 原题两项均成立。生成函数满足五阶、系数次数至多 27 的微分方程，并且在 ℚ(s,z) 上不代数 | [完整 Lean 定理](problems/arxiv-2002.12874/ElizaldeSolution.lean)、[内核复算说明](problems/arxiv-2002.12874/lean-check.md)、[最低阶的独立区间证明](problems/arxiv-2002.12874/minimal-order.md) |
+| [Elizalde 的 Dyck 路径对称度猜想 6.2](problems/arxiv-2002.12874/) | 据已核查的来源，这是原题两项结论的首个公开记录的完整形式化证明。生成函数满足五阶、系数次数至多 27 的微分方程，并且在 ℚ(s,z) 上不代数 | [完整 Lean 定理](problems/arxiv-2002.12874/ElizaldeSolution.lean)、[内核复算说明](problems/arxiv-2002.12874/lean-check.md)、[最低阶的独立区间证明](problems/arxiv-2002.12874/minimal-order.md) |
 | [MathOverflow 369515 的第二问](problems/mo-369515/) | 偶数层布尔格的对称化包含矩阵中，特征值 2 的重数恰为 Catalan 数，给出由非交叉完美匹配索引的基 | 一般证明、投影引理的 Lean 核验；原帖关于全部不可约因子数的第一问仍开放 |
 | [Elizalde 的面积与对称度问题 8.1](problems/arxiv-2002.12874/partition-area.md) | 分别给出整数分拆与[单峰组合](problems/arxiv-2002.12874/unimodal.md)的显式生成函数；固定面积分拆的缩放对称度有分布函数 $\tanh x$ | 分拆面积至 32 的完整多项式及单峰组合的有限枚举，另附[分布定理](problems/arxiv-2002.12874/partition-mean.md) |
 | [Krasniqi 的 Stirling 余项问题](problems/arxiv-2610.33699/) | 固定导数阶时极限为 8.0976273568665…；两个最低阶单调度由唯一临界点刻画，并各有宽度 2×10⁻²⁰ 的严格区间 | 全局解析证明、Arb 区间证书与部分 Lean 引理 |
