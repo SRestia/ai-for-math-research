@@ -1,6 +1,12 @@
 # 证明项目的研究过程与公开记录
 
-Kourovka 8.23、Kourovka 18.105、Elizalde 6.2 和 Chen–Lin 6.2 都有对应原题陈述的完整 Lean 证明。Chen 和 Lin 解出 6.2 时已完成自己的 Lean 证明。本项目在不知情时独立得到同一答案，并自行编写了另一份 Lean 证明。Erdős 470(ii) 的项目证明了一个可计数的有限数族，原题要求的无穷性仍待证明。下列平台状态核于 2026 年 12 月 4 日。
+Kourovka 9.71、Kourovka 8.23、Kourovka 18.105、Elizalde 6.2 和 Chen–Lin 6.2 都有对应原题陈述的完整 Lean 证明。Chen 和 Lin 解出 6.2 时已完成自己的 Lean 证明。本项目在不知情时独立得到同一答案，并自行编写了另一份 Lean 证明。Erdős 470(ii) 的项目证明了一个可计数的有限数族，原题要求的无穷性仍待证明。下列平台状态核于 2026 年 12 月 4 日。
+
+## Kourovka 9.71 · 双传递群的有限维表示
+
+Fomin 在 1984 年问，点稳定子局部可解的无限双传递置换群是否必有非平凡的有限维不可约表示。题目的反例作用在由有理数标记变元的有理函数域上。有限个三角自同构只用有限个变元，所以点稳定子局部可解。有理数的稠密序让每个生成元成为换位子，每个初始段又在大群里重现相应的乘法作用，从而能用表示维数归纳消去全部生成元。[中文证明](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/docs/proof.zh.md) · [英文论文](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/paper/fomin-9-71.pdf)
+
+Claude Fable 5.2 提出构造，完成初等证明和模块化形式化。Lean 核验了向量空间与矩阵两种原题表述。Windows 和 Linux 公开克隆均重建了项目模块，重组并直接编译单文件证明。[贡献与审读](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/verification/provenance.md) · [核验脚本](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/tools/verify.py)
 
 ## Kourovka 8.23 · 直积中的二面体截群
 
