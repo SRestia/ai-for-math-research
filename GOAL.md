@@ -28,7 +28,7 @@
 
 | 题目 | 论文至本项目结果的时长 | 此后发现的在先结果 | 核查日期 |
 |---|---|---|---|
-| Chen–Lin 6.2 | 约两个半月（2026 年 9 月至 12 月初） | 原作者在本项目之前已得到结果，2026 年 12 月 3 日公开了自己的 Lean 4 证明和论文草稿。本项目在其结果尚未公开时独立推导了同一结论，并自行编写、核验了 Lean 证明。[作者的公开提交](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [12 月 4 日已撤回的建题提案](https://github.com/lefttosolve2/open-math-agents/pull/185716) | 2026-12-04 |
+| Chen–Lin 6.2 | 约两个半月（2026 年 9 月至 12 月初） | Chen 和 Lin 解出本题时已完成自己的 Lean 4 证明，数学解答与形式化均由原作者在先。本项目在不知情时独立得到同一结论，自行编写并核验了另一份 Lean 证明。2026 年 12 月 3 日是原作者公开 Lean 证明与论文草稿的日期。[作者的公开提交](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [12 月 4 日已撤回的建题提案](https://github.com/lefttosolve2/open-math-agents/pull/185716) | 2026-12-04 |
 
 ## 停止条件
 

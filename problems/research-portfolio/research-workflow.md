@@ -12,7 +12,7 @@
 
 **Boyer #4b 改变了资源分配。** 旧英文题面仍给人未解的印象，9 月的第三方仓库只反映抓取当时。12 月 4 日复核首页，发现 `Init.htm` 记载了 **10 月** 已解决；新闻框的 HTTP 修改时间是 **11 月 10 日**。这三个日期各有含义。项目据此停止求点、撤下候选、保存下降和构造。公告未披露解题者或方法。今后在集中算力前，由两方从独立入口查证；若一方有公告而另一方只有旧题面，回到原网页的正文和日期复核。[出资人新闻框](http://www.multimagie.com/Init.htm) · [归档及重新审阅条件](boyer.md)
 
-**Chen–Lin 6.2 改变了署名。** 原作者较早取得结果，项目推导时该结果尚未公开。对外记录写清原作者在先，以及我们独立完成的研究、复现与 Lean 形式化。作者公开自己的 Lean 证明和论文草稿后，项目于 12 月 4 日撤回开放题提案，并在提案正文中更新署名。公开文字引用作者的公开提交，私下沟通留在本地。Elizalde 6.2 的旧系数表、候选算子和前人的归约也逐项归属。“在已核查来源中找到的最早记录”应附查新日期和范围。[作者的公开材料](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [撤回记录](https://github.com/lefttosolve2/open-math-agents/pull/185716) · [两个完整范例](proof-examples.md)
+**Chen–Lin 6.2 的归属。** Chen 和 Lin 在解出本题时已经完成自己的 Lean 证明。数学解答与形式化均由原作者在先。本项目在不知情时独立再发现同一结论，并自行编写了另一份 Lean 证明。作者公开自己的 Lean 证明和论文草稿后，项目于 12 月 4 日撤回开放题提案，并在提案正文中更新署名。公开文字引用作者的公开提交，私下沟通留在本地。Elizalde 6.2 的旧系数表、候选算子和前人的归约也逐项归属。“在已核查来源中找到的最早记录”应附查新日期和范围。[作者的公开材料](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [撤回记录](https://github.com/lefttosolve2/open-math-agents/pull/185716) · [两个完整范例](proof-examples.md)
 
 ## 多线阶段用不同办法攻击同一个缺口
 

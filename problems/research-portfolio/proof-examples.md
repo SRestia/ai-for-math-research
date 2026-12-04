@@ -1,6 +1,6 @@
 # 证明项目的研究过程与公开记录
 
-Kourovka 8.23、Kourovka 18.105、Elizalde 6.2 和 Chen–Lin 6.2 都有对应原题陈述的完整 Lean 证明。Chen 和 Lin 先得到结果，本项目在其结果尚未公开时独立得到同一答案，并自行完成 Lean 形式化。Erdős 470(ii) 的项目证明了一个可计数的有限数族，原题要求的无穷性仍待证明。下列平台状态核于 2026 年 12 月 4 日。
+Kourovka 8.23、Kourovka 18.105、Elizalde 6.2 和 Chen–Lin 6.2 都有对应原题陈述的完整 Lean 证明。Chen 和 Lin 解出 6.2 时已完成自己的 Lean 证明。本项目在不知情时独立得到同一答案，并自行编写了另一份 Lean 证明。Erdős 470(ii) 的项目证明了一个可计数的有限数族，原题要求的无穷性仍待证明。下列平台状态核于 2026 年 12 月 4 日。
 
 ## Kourovka 8.23 · 直积中的二面体截群
 
@@ -24,7 +24,7 @@ Lean 定理同时给出非代数性和次数界，并证明最高阶系数非零
 
 ## Chen–Lin 问题 6.2：有向路径的方向翻转阈值
 
-对 $n$ 条边的有向路径，内部源点或汇点各计一次方向翻转。令 $f(n)$ 为最大的 $m\in\{0,\ldots,n\}$，使每个翻转少于 $m$ 次的定向在每个非空有限竞赛图中的同态密度均不超过 $2^{-n}$。Chen 和 Lin 问 $\liminf f(n)/n$ 的精确值，答案为 $(1-4/\pi^2)/2$。Chen 和 Lin 在本项目开始之前已得到该精确值，当时尚未公开。本项目独立研究并复现了这一结果，自行编写并用 Lean 内核核验了完整证明。Hao Chen 于 2026 年 12 月 3 日公开了原作者自己的 Lean 证明和论文草稿。[原论文第 6 节](https://arxiv.org/html/2609.14655v1#S6) · [作者公开提交](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [项目的精确定理](https://github.com/SRestia/chen-lin-flip-threshold/blob/2d62dacb080a9b8930a34881539ee7a46ced34ab/FlipThreshold.lean)
+对 $n$ 条边的有向路径，内部源点或汇点各计一次方向翻转。令 $f(n)$ 为最大的 $m\in\{0,\ldots,n\}$，使每个翻转少于 $m$ 次的定向在每个非空有限竞赛图中的同态密度均不超过 $2^{-n}$。Chen 和 Lin 问 $\liminf f(n)/n$ 的精确值，答案为 $(1-4/\pi^2)/2$。Chen 和 Lin 求得该精确值时已完成自己的 Lean 证明，数学解答与形式化均由原作者在先。本项目当时不知道他们已经解出并形式化了这道题，独立推导出同一阈值，自行编写了另一份经 Lean 内核核验的完整证明。2026 年 12 月 3 日，Hao Chen 公开了原作者的 Lean 证明和论文草稿。[原论文第 6 节](https://arxiv.org/html/2609.14655v1#S6) · [作者公开提交](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [项目的精确定理](https://github.com/SRestia/chen-lin-flip-threshold/blob/2d62dacb080a9b8930a34881539ee7a46ced34ab/FlipThreshold.lean)
 
 上界通过谱扰动构造定向，再将严格违反密度界的例子实现在有限竞赛图中。下界把路径按翻转处分成若干同向段，利用矩递推控制长段，把长度 4 至 9 的剩余估计化为十棵细分树。Lean 在 69 个叶节点上用精确整数运算检验证书，再将估计应用到任意有限竞赛图。[有限反例的实现](https://github.com/SRestia/chen-lin-flip-threshold/blob/2d62dacb080a9b8930a34881539ee7a46ced34ab/FiniteHostRealization.lean) · [短段证书的推导](https://github.com/SRestia/chen-lin-flip-threshold/blob/2d62dacb080a9b8930a34881539ee7a46ced34ab/flip-finite-gram-verification.md) · [上下界的组合](https://github.com/SRestia/chen-lin-flip-threshold/blob/2d62dacb080a9b8930a34881539ee7a46ced34ab/ThresholdAssembly.lean)
 
