@@ -1,6 +1,18 @@
-# 三个证明项目的研究过程与公开记录
+# 证明项目的研究过程与公开记录
 
-Elizalde 猜想 6.2 与 Chen–Lin 问题 6.2 都有对应原题陈述的完整 Lean 证明。Chen 和 Lin 先得到结果，本项目在其结果尚未公开时独立得到同一答案，并自行完成 Lean 形式化。Erdős 470(ii) 的项目证明了一个可计数的有限数族，原题要求的无穷性仍待证明。下列平台状态核于 2026 年 12 月 4 日。
+Kourovka 8.23、Kourovka 18.105、Elizalde 6.2 和 Chen–Lin 6.2 都有对应原题陈述的完整 Lean 证明。Chen 和 Lin 先得到结果，本项目在其结果尚未公开时独立得到同一答案，并自行完成 Lean 形式化。Erdős 470(ii) 的项目证明了一个可计数的有限数族，原题要求的无穷性仍待证明。下列平台状态核于 2026 年 12 月 4 日。
+
+## Kourovka 8.23 · 直积中的二面体截群
+
+Kovács 问，如果 18 阶二面体群是两群直积的截群，它是否一定是某个因子的截群？这里的截群是子群的商。Vasil’ev 与 Skresanov 已证明两个因子都局部有限时结论成立。公开反例的两个因子都是二生成无限可解群，各含一个无限阶移位。取直积中移位和向量分别相同的元素对。两个模 9 坐标相减给出旋转，共同的单位移位给出反射，因此所得子群满射到 18 阶二面体群。第一个因子中零移位元素的阶整除 3，第二个因子中的交换子关系排除了满射。[原题与完整构造](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/docs/proof.zh.md) · [局部有限情形](https://arxiv.org/abs/1609.08322)
+
+Lean 同时核对了原题的子群满射与正规子群取商表述，也核对了同一对因子的二生成、无限和可解性质。Windows 和 Linux 各从首发提交重建 11 个模块，逐字节重建并直接编译单文件证明。[原题 Lean 定理](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/proof/KovacsFinal.lean) · [Windows 记录](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/verification/public-clone-windows.txt) · [Linux 记录](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/verification/public-clone-linux.txt)
+
+## Kourovka 18.105 · Wilson 的形式幂级数理想
+
+取任意素数 $p$，令 $I$ 为 $\mathbf F_p$ 上可数变量全系数形式幂级数环的零常数项理想。为每个 $f\in I$ 选择一次形式 $L_f$，由 $f-L_f^p$ 生成理想 $U$。这些关系保证 $U+I^p=I$，因而 $U+I^2=I$。有限代入论证使每个有限关系集生成的理想都避开 $x_1$，从而 $U\subsetneq I$。另一份证明利用 Erman、Sam 和 Snowden 的定理选取分次坐标。论文还从所得理想推出 18.104 的结论，即存在具有非平凡抽象完美商的 pro-$p$ 群。[有限代入证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/proof.zh.md) · [分次坐标证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/graded-proof.md)
+
+Lean 形式化的是有限代入证明。原题把 $J$ 定义为由 $I$ 中一切二元乘积生成的理想，复算分别以这个定义和 $I^2$ 核对最终定理。Windows 与 Linux 的公开克隆均重建 10 个模块并通过这两项检查。[原题 Lean 定理](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/proof/WilsonFinal.lean) · [Windows 记录](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/verification/public-clone-windows.txt) · [Linux 记录](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/verification/public-clone-linux.txt)
 
 ## Elizalde 猜想 6.2：Dyck 路径的对称度
 

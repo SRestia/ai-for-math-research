@@ -2,14 +2,17 @@
 
 本仓库收录针对公开数学问题的 AI 辅助研究笔记。每个题目保留原始出处、证明和可以复算的检查。
 
-2026 年 12 月 4 日的[全线研究总览](problems/research-portfolio/README.md)汇集了两个完整证明、Erdős 与 Boyer 赏金题、其他金卡及下表中的早期工作。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。此前的[阶段研究计划](GOAL.md)保留了当时的选题标准。
+2026 年 12 月 4 日的[全线研究总览](problems/research-portfolio/README.md)收录了 Kourovka 18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立复现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。此前的[阶段研究计划](GOAL.md)保留了当时的选题标准。
 
 ## 已完成的证明
 
 | 题目 | 结论 | 验证范围 |
 | --- | --- | --- |
+| [Kourovka 8.23 · Kovács 的二面体群问题](https://github.com/SRestia/kourovka-8-23) | 给出两个二生成无限可解群。它们的直积有一个子群满射到 18 阶二面体群，两个因子中都没有这样的子群。 | [预印本](https://doi.org/10.5281/zenodo.24828141) · [中文构造与证明](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/proof/KovacsFinal.lean) |
+| [Kourovka 18.105 · Wilson 的形式幂级数理想问题](https://github.com/SRestia/kourovka-18-105) | 对每个素数 $p$，在 $\mathbf F_p$ 上可数变量的全系数形式幂级数环中，零常数项理想 $I$ 含有真子理想 $U$，满足 $U+I^2=I$。 | [预印本](https://doi.org/10.5281/zenodo.24828360) · [有限代入证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/proof.zh.md) · [分次坐标证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/graded-proof.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/proof/WilsonFinal.lean) |
 | [OEIS A089677 与 Helms 的矩阵](problems/oeis-a089677/) | 证明 Helms 于 2007 年记录的第二逆列恒等式，并计算所有逆列 | 第二列通过题库的本地官方 Lean 检查，全矩阵有生成函数证明和有理数复算 |
 | [Elizalde 的 Dyck 路径对称度猜想 6.2](problems/arxiv-2002.12874/) | 据已核查的来源，这是原题两项结论的首个公开记录的完整形式化证明。生成函数满足五阶、系数次数至多 27 的微分方程，并且在 ℚ(s,z) 上不代数 | [完整 Lean 定理](problems/arxiv-2002.12874/ElizaldeSolution.lean)、[内核复算说明](problems/arxiv-2002.12874/lean-check.md)、[最低阶的独立区间证明](problems/arxiv-2002.12874/minimal-order.md) |
+| [Chen–Lin 的路径翻转阈值问题 6.2](https://github.com/SRestia/chen-lin-flip-threshold) | 独立复现原作者先得到的精确下极限 $(1-4/\pi^2)/2$，并另行完成 Lean 证明。 | [原作者的公开稿](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [独立证明与核验记录](problems/research-portfolio/proof-examples.md) |
 | [MathOverflow 369515 的第二问](problems/mo-369515/) | 偶数层布尔格的对称化包含矩阵中，特征值 2 的重数恰为 Catalan 数，给出由非交叉完美匹配索引的基 | 一般证明、投影引理的 Lean 核验；原帖关于全部不可约因子数的第一问仍开放 |
 | [Elizalde 的面积与对称度问题 8.1](problems/arxiv-2002.12874/partition-area.md) | 分别给出整数分拆与[单峰组合](problems/arxiv-2002.12874/unimodal.md)的显式生成函数；固定面积分拆的缩放对称度有分布函数 $\tanh x$ | 分拆面积至 32 的完整多项式及单峰组合的有限枚举，另附[分布定理](problems/arxiv-2002.12874/partition-mean.md) |
 | [Krasniqi 的 Stirling 余项问题](problems/arxiv-2610.33699/) | 固定导数阶时极限为 8.0976273568665…；两个最低阶单调度由唯一临界点刻画，并各有宽度 2×10⁻²⁰ 的严格区间 | 全局解析证明、Arb 区间证书与部分 Lean 引理 |

@@ -1,11 +1,13 @@
 # 研究总览 · 2026 年 12 月 4 日
 
-本轮两个对上原题的完整证明是 **Elizalde 6.2** 和 **Chen–Lin 6.2**。前者的单文件通过了本地运行的题库官方检查器，后者是对原作者较早取得、当时尚未公开的结果的独立复现，包含我们自行编写并核验的 Lean 证明。**Boyer #4b** 已由出资人公告解决，我们的数学论证和有限计算已归档，未得到具体方阵。其他赏金线保留到各自最后一个可核验的结论。[两个证明范例](proof-examples.md) · [Boyer 七题](boyer.md)
+12 月 4 日发布了两份覆盖 Kourovka 原题的解答。**18.105** 对每个素数给出 Wilson 所求的理想。**8.23** 用两个无限可解群给出 Kovács 问题的反例。此前，**Elizalde 6.2** 的单文件证明已通过本地运行的题库官方检查器。**Chen–Lin 6.2** 是对原作者较早取得、当时尚未公开的结果的独立复现，包含我们自行编写并核验的 Lean 证明。**Boyer #4b** 已由出资人公告解决，我们的数学论证和有限计算已归档，未得到具体方阵。其他赏金线保留到各自最后一个可核验的结论。[证明、归属与复算](proof-examples.md) · [Boyer 七题](boyer.md)
 
 ## 按题找材料
 
 | 研究线 | 本项目做到哪里 | 接手时读什么 |
 |---|---|---|
+| Kourovka 8.23 | 显式构造两个二生成无限可解群。它们的直积有以 18 阶二面体群为商的子群，每个因子都没有这样的子群。Lean 同时验证了这两个因子的生成元、无限性与可解性。 | [中文完整证明](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/docs/proof.zh.md) · [修订论文 PDF](https://github.com/SRestia/kourovka-8-23/blob/d32b3272944dbc39449f83f2c726cb6566739ccc/paper/kovacs-8-23.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24828141) |
+| Kourovka 18.105 | 对每个素数 $p$，在 Wilson 的全系数形式幂级数环中构造 $U\subsetneq I$ 使 $U+I^2=I$。两份证明分别使用有限代入和分次坐标，前者已形式化。论文也给出对 18.104 的推论。 | [中文完整证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/proof.zh.md) · [修订论文 PDF](https://github.com/SRestia/kourovka-18-105/blob/f6c3fc95c322cd32c97ef7b0b53dd47c42e432ec/paper/wilson-18-105.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.24828360) |
 | Elizalde 6.2 | 对原生成函数证明五阶微分方程、系数次数界和非代数性。上游解答 PR 仍开放。 | [证明链、贡献来源及核验](proof-examples.md) · [公开仓库](https://github.com/SRestia/elizalde-conjecture-6-2) |
 | Chen–Lin 6.2 | 路径翻转阈值的下极限为 $(1-4/\pi^2)/2$。原作者先得到此结果，之后公开了自己的 Lean 证明；本项目独立推导同一结论并完成另一份 Lean 证明。12 月 4 日已撤回上游建题提案，未合并。 | [独立复现及时间线](proof-examples.md) · [已撤回的提案](https://github.com/lefttosolve2/open-math-agents/pull/185716) · [作者公开稿](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) |
 | Erdős #470(ii)，本原怪数 | 有一个确定性验证的 18,005 位实例、一族至少含 $5.94\times10^{62}$ 个 138 位实例的有限族，以及无穷性问题的若干等价条件。笔记名中的 884 是固定因子。缺少无界构造。 | [复算路径与开放步骤](proof-examples.md) · [独立仓库](https://github.com/SRestia/erdos-470-primitive-weird) |
@@ -27,7 +29,7 @@
 
 ## 接手与复算
 
-- 想复用研究方法，可读两个完整证明的形成经过、一次查新漏报的纠正，以及一页可复制的单题交接模板。[研究流程](research-workflow.md)
+- 想复用研究方法，可读各题的证明思路、查新漏报的纠正记录，以及单题交接模板。[研究流程](research-workflow.md)
 - 想核对具体定理，先跟随题目页中的短证书和固定提交。想接续失败路线，再取研究底稿快照；其中保留原来的目录、程序、证书、阶段日志和早期判断。历史百分比是当时对全题的估计。[底稿快照与校验方法](working-notes/README.md)
 - 题目状态与本轮核验日期均以 2026 年 12 月 4 日为截点。投稿、同行评议、上游合并与奖金兑付各以对应机构的记录为准。
 
@@ -35,6 +37,8 @@
 
 | 项目 | 已推送的内容 |
 |---|---|
+| Kourovka 8.23 | [首发提交](https://github.com/SRestia/kourovka-8-23/commit/a377c752679692f2a2a435f3fdda443b74305200)含反例、论文与 11 个 Lean 模块。公开克隆重建了全部模块与单文件证明。[Windows 复算](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/verification/public-clone-windows.txt) · [Linux 复算](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/verification/public-clone-linux.txt) |
+| Kourovka 18.105 | [首发提交](https://github.com/SRestia/kourovka-18-105/commit/44e4597d163889091f501b4cec37ff397624eff0)含两份证明与 10 个 Lean 模块。公开克隆重建了全部模块，并按原题的两种理想表述核对定理。[Windows 复算](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/verification/public-clone-windows.txt) · [Linux 复算](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/verification/public-clone-linux.txt) |
 | Elizalde 6.2 | 更正上游受理状态与公开来源链接；95 模块重建的 504,374 字节与已通过检查的单文件完全一致。[公开提交](https://github.com/SRestia/elizalde-conjecture-6-2/commit/f7ea4fa26c4f90e3f5e0810dd768819828b7b0d9) |
 | Chen–Lin 6.2 | 中英文 README 和手稿注明作者在先、本项目独立复现并独立完成 Lean 证明；题库入口记录提案已撤回。重编 PDF 后已核对清单中的全部 26 个文件哈希。[公开提交](https://github.com/SRestia/chen-lin-flip-threshold/commit/4f0f658e02fd7b9f7c6bf0263bef98f1aa2404ab) |
 | Erdős #470(ii) | 补入固定因子 884 的亏量链、两个仿射式同时为素数时的 Lean 判据，以及三条定理在固定环境中的成功回执。[公开提交](https://github.com/SRestia/erdos-470-primitive-weird/commit/8060aceb444accf33d2530916aad6a48cc97b238) |
