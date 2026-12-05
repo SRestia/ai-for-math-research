@@ -2,7 +2,7 @@
 
 本仓库收录针对公开数学问题的 AI 辅助研究笔记。每个题目保留原始出处、证明和可以复算的检查。
 
-2026 年 12 月 5 日更新的[全线研究总览](problems/research-portfolio/README.md)收录了 Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。此前的[阶段研究计划](GOAL.md)保留了当时的选题标准。
+2026 年 12 月 5 日更新的[全线研究总览](problems/research-portfolio/README.md)收录了孙智伟错排积和猜想 4.8(i)、Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。此前的[阶段研究计划](GOAL.md)保留了当时的选题标准。
 
 要接手尚未解决的题目，可以从 [Codex 与 Claude 的未完成研究](problems/research-portfolio/unfinished-problems.md) 找到每题的证明草稿、有限证书、核验范围和余下步骤。
 
@@ -10,6 +10,7 @@
 
 | 题目 | 结论 | 验证范围 |
 | --- | --- | --- |
+| [孙智伟猜想 4.8(i) · 错排积和同余](https://github.com/SRestia/sun-permanent-4-8-i) | 对每个奇素数，无符号错排积和模 p 等于 $1-2(-1)^{(p-1)/2}$；并给出带不动点权的多项式公式。 | [英文论文](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/paper/sun-4-8-i.pdf) · [中文证明](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/docs/proof.zh.md) · [Lean 推导（两条显式文献前提）](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/Sun48.lean) |
 | [Kourovka 11.63 · Moldavanskiĭ 的单关系群问题](https://github.com/SRestia/kourovka-11-63) | 带挠单关系群中，与全体挠元生成的子群交平凡的任意子群都是自由群。 | [Zenodo 预印本](https://doi.org/10.5281/zenodo.24855517) · [英文论文](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/paper/moldavanskii-11-63.pdf) · [中文证明](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/docs/proof.zh.md) · [Lean 推导（五项经典前提）](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/proof/Moldavanskii1163/Final.lean) |
 | [Kourovka 9.71 · Fomin 的双传递群问题](https://github.com/SRestia/kourovka-9-71) | 构造可数无限双传递群，其点稳定子局部可解，而该群在任意域上的有限维表示都平凡。 | [英文论文](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/paper/fomin-9-71.pdf) · [中文证明](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/proof/Fomin971/Final.lean) |
 | [Kourovka 8.23 · Kovács 的二面体群问题](https://github.com/SRestia/kourovka-8-23) | 给出两个二生成无限可解群。它们的直积有一个子群满射到 18 阶二面体群，两个因子中都没有这样的子群。 | [预印本](https://doi.org/10.5281/zenodo.24828141) · [中文构造与证明](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/proof/KovacsFinal.lean) |
