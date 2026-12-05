@@ -1,0 +1,21 @@
+Read("e1_subgroups_in_PQ.g");
+# positive control first: A5 with (3,5) must show involutions (Delta(3,5,2) generation)
+TestGroup(AlternatingGroup(5), "A5", true);
+TestGroup(AlternatingGroup(6), "A6", true);
+TestGroup(PSL(2,7), "L2(7)", true);
+TestGroup(PSL(2,8), "L2(8)", true);
+TestGroup(PSL(2,11), "L2(11)", true);
+TestGroup(PSL(2,13), "L2(13)", true);
+TestGroup(PSL(2,17), "L2(17)", true);
+TestGroup(AlternatingGroup(7), "A7", true);
+TestGroup(PSL(2,19), "L2(19)", true);
+TestGroup(PSL(2,16), "L2(16)", true);
+TestGroup(PSL(3,3), "L3(3)", true);
+TestGroup(PSU(3,3), "U3(3)", true);
+TestGroup(PSL(2,23), "L2(23)", true);
+TestGroup(PSL(2,25), "L2(25)", true);
+TestGroup(MathieuGroup(11), "M11", true);
+TestGroup(PSL(2,27), "L2(27)", true);
+TestGroup(PSL(2,29), "L2(29)", true);
+TestGroup(PSL(2,31), "L2(31)", true);
+QUIT;

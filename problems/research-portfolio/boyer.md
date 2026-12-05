@@ -40,4 +40,6 @@ python evidence/boyer/4b/sixth_cube_weighted_constructor.py
 gp -q -f evidence/boyer/4b/verify_local_factors.gp
 ```
 
+12 月 5 日补记：Claude 对五阶和积幻方另做了固定乘积的搜索。该次试跑留下的 350 个半幻方已逐个验算，完整解为 0 个。[试跑范围、整数方阵及验方器](unfinished-problems.md)
+
 将来如有公开的整数根数组，可将六行六列的 JSON 文件交给独立验证器。它逐一检查严格正整数、36 个互异根以及 14 个立方和。其他六题的 Python 证书可直接运行；五阶收缩证书和六阶和积子式验证使用 SymPy。六阶子式验证另需按原文顺序提供 Wróblewski 矩阵的 JSON 文件。[整数根验证器](evidence/boyer/4b/verify_six_cube_square.py) · [Wróblewski 矩阵出处](https://plus.maths.org/comment/8496)

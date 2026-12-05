@@ -1,0 +1,246 @@
+A5 |T|=60 p=2 q=3 pairs=2 |D|=12 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+A5 |T|=60 p=2 q=5 pairs=1 |D|=20 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+A5 |T|=60 p=3 q=5 pairs=2 |D|=15 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 4 )
+A6 |T|=360 p=2 q=3 pairs=3 |D|=72 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+A6 |T|=360 p=2 q=5 pairs=7 |D|=40 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+A6 |T|=360 p=3 q=5 pairs=2 |D|=45 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 8 )
+L2(7) |T|=168 p=2 q=3 pairs=6 |D|=24 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+L2(7) |T|=168 p=2 q=7 pairs=1 |D|=56 closed-prime-order-nonpq-elts(by r)=rec(
+  3 := 6 )
+L2(7) |T|=168 p=3 q=7 pairs=2 |D|=21 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 2 )
+L2(8) |T|=504 p=2 q=3 pairs=1 |D|=72 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+L2(8) |T|=504 p=2 q=7 pairs=2 |D|=56 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+L2(8) |T|=504 p=3 q=7 pairs=4 |D|=63 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 24 )
+L2(11) |T|=660 p=2 q=3 pairs=7 |D|=12 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+L2(11) |T|=660 p=2 q=5 pairs=7 |D|=20 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+L2(11) |T|=660 p=2 q=11 pairs=1 |D|=44 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(11) |T|=660 p=3 q=5 pairs=9 |D|=15 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 8 )
+L2(11) |T|=660 p=3 q=11 pairs=1 |D|=33 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 2 )
+L2(11) |T|=660 p=5 q=11 pairs=2 |D|=55 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 4 )
+L2(13) |T|=1092 p=2 q=3 pairs=10 |D|=12 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(13) |T|=1092 p=2 q=7 pairs=8 |D|=28 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(13) |T|=1092 p=2 q=13 pairs=3 |D|=52 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(13) |T|=1092 p=3 q=7 pairs=10 |D|=21 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 8 )
+L2(13) |T|=1092 p=3 q=13 pairs=3 |D|=39 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 4 )
+L2(13) |T|=1092 p=7 q=13 pairs=2 |D|=91 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 12 )
+L2(17) |T|=2448 p=2 q=3 pairs=13 |D|=144 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(17) |T|=2448 p=2 q=17 pairs=3 |D|=272 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(17) |T|=2448 p=3 q=17 pairs=2 |D|=153 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 16 )
+A7 |T|=2520 p=2 q=3 pairs=13 |D|=72 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+A7 |T|=2520 p=2 q=5 pairs=20 |D|=40 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+A7 |T|=2520 p=2 q=7 pairs=15 |D|=56 closed-prime-order-nonpq-elts(by r)=rec(
+  3 := 12 )
+A7 |T|=2520 p=3 q=5 pairs=6 |D|=45 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 10 )
+A7 |T|=2520 p=3 q=7 pairs=4 |D|=63 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 4 )
+A7 |T|=2520 p=5 q=7 pairs=6 |D|=35 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 4 )
+L2(19) |T|=3420 p=2 q=3 pairs=19 |D|=36 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(19) |T|=3420 p=2 q=5 pairs=17 |D|=20 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(19) |T|=3420 p=2 q=19 pairs=3 |D|=76 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(19) |T|=3420 p=3 q=5 pairs=15 |D|=45 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 24 )
+L2(19) |T|=3420 p=3 q=19 pairs=2 |D|=171 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 8 )
+L2(19) |T|=3420 p=5 q=19 pairs=1 |D|=95 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 4 )
+L2(16) |T|=4080 p=2 q=3 pairs=2 |D|=48 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(16) |T|=4080 p=2 q=5 pairs=2 |D|=80 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(16) |T|=4080 p=2 q=17 pairs=1 |D|=272 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(16) |T|=4080 p=3 q=5 pairs=9 |D|=15 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 4 )
+L2(16) |T|=4080 p=3 q=17 pairs=8 |D|=51 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 16 )
+L2(16) |T|=4080 p=5 q=17 pairs=8 |D|=85 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 32 )
+L3(3) |T|=5616 p=2 q=3 pairs=7 |D|=432 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L3(3) |T|=5616 p=2 q=13 pairs=9 |D|=208 closed-prime-order-nonpq-elts(by r)=
+rec(
+  3 := 6 )
+L3(3) |T|=5616 p=3 q=13 pairs=2 |D|=351 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 4 )
+U3(3) |T|=6048 p=2 q=3 pairs=3 |D|=864 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+U3(3) |T|=6048 p=2 q=7 pairs=9 |D|=224 closed-prime-order-nonpq-elts(by r)=
+rec(
+  3 := 18 )
+U3(3) |T|=6048 p=3 q=7 pairs=2 |D|=189 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 2 )
+L2(23) |T|=6072 p=2 q=3 pairs=40 |D|=24 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(23) |T|=6072 p=2 q=11 pairs=42 |D|=88 closed-prime-order-nonpq-elts(by r)=
+rec(
+  3 := 6 )
+L2(23) |T|=6072 p=2 q=23 pairs=3 |D|=184 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(23) |T|=6072 p=3 q=11 pairs=18 |D|=33 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 14 )
+L2(23) |T|=6072 p=3 q=23 pairs=1 |D|=69 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 2 )
+L2(23) |T|=6072 p=11 q=23 pairs=2 |D|=253 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 10 )
+L2(25) |T|=7800 p=2 q=3 pairs=49 |D|=24 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(25) |T|=7800 p=2 q=5 pairs=5 |D|=200 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(25) |T|=7800 p=2 q=13 pairs=45 |D|=104 closed-prime-order-nonpq-elts(by r)=
+rec(
+  3 := 12 )
+L2(25) |T|=7800 p=3 q=5 pairs=3 |D|=75 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 4 )
+L2(25) |T|=7800 p=3 q=13 pairs=19 |D|=39 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 16 )
+L2(25) |T|=7800 p=5 q=13 pairs=2 |D|=325 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 24 )
+M11 |T|=7920 p=2 q=3 pairs=7 |D|=144 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+M11 |T|=7920 p=2 q=5 pairs=30 |D|=80 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+M11 |T|=7920 p=2 q=11 pairs=9 |D|=176 closed-prime-order-nonpq-elts(by r)=rec(
+   )
+M11 |T|=7920 p=3 q=5 pairs=6 |D|=45 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 10 )
+M11 |T|=7920 p=3 q=11 pairs=1 |D|=99 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 2 )
+M11 |T|=7920 p=5 q=11 pairs=8 |D|=55 closed-prime-order-nonpq-elts(by r)=rec(
+  2 := 6 )
+L2(27) |T|=9828 p=2 q=3 pairs=3 |D|=108 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(27) |T|=9828 p=2 q=7 pairs=33 |D|=28 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(27) |T|=9828 p=2 q=13 pairs=35 |D|=52 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(27) |T|=9828 p=3 q=7 pairs=1 |D|=189 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 6 )
+L2(27) |T|=9828 p=3 q=13 pairs=2 |D|=351 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 12 )
+L2(27) |T|=9828 p=7 q=13 pairs=21 |D|=91 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 60 )
+L2(29) |T|=12180 p=2 q=3 pairs=38 |D|=12 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(29) |T|=12180 p=2 q=5 pairs=38 |D|=20 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(29) |T|=12180 p=2 q=7 pairs=40 |D|=28 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(29) |T|=12180 p=2 q=29 pairs=3 |D|=116 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(29) |T|=12180 p=3 q=5 pairs=21 |D|=15 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 8 )
+L2(29) |T|=12180 p=3 q=7 pairs=22 |D|=21 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 8 )
+L2(29) |T|=12180 p=3 q=29 pairs=2 |D|=87 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 4 )
+L2(29) |T|=12180 p=5 q=7 pairs=22 |D|=35 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 16 )
+L2(29) |T|=12180 p=5 q=29 pairs=2 |D|=145 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 8 )
+L2(29) |T|=12180 p=7 q=29 pairs=3 |D|=203 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 12 )
+L2(31) |T|=14880 p=2 q=3 pairs=24 |D|=96 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(31) |T|=14880 p=2 q=5 pairs=24 |D|=160 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(31) |T|=14880 p=2 q=31 pairs=1 |D|=992 closed-prime-order-nonpq-elts(by r)=
+rec(
+   )
+L2(31) |T|=14880 p=3 q=5 pairs=25 |D|=15 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 8 )
+L2(31) |T|=14880 p=3 q=31 pairs=2 |D|=93 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 2 )
+L2(31) |T|=14880 p=5 q=31 pairs=2 |D|=155 closed-prime-order-nonpq-elts(by r)=
+rec(
+  2 := 4 )

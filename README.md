@@ -4,6 +4,8 @@
 
 2026 年 12 月 5 日更新的[全线研究总览](problems/research-portfolio/README.md)收录了 Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。此前的[阶段研究计划](GOAL.md)保留了当时的选题标准。
 
+要接手尚未解决的题目，可以从 [Codex 与 Claude 的未完成研究](problems/research-portfolio/unfinished-problems.md) 找到每题的证明草稿、有限证书、核验范围和余下步骤。
+
 ## 已完成的证明
 
 | 题目 | 结论 | 验证范围 |
