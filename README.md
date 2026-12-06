@@ -6,7 +6,7 @@
 
 要接手尚未解决的题目，可以从 [Codex 与 Claude 的未完成研究](problems/research-portfolio/unfinished-problems.md) 找到每题的证明草稿、有限证书、核验范围和余下步骤。
 
-Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览与交接](problems/claude-round10/README.md)：Ball 弧界表 m_9(2,11) = 89 的证明（GPT 终审接受，尚无 Lean），m_10(2,11) ≤ 101 的部分结果，22 阶极大正交拉丁方对（90%），五元码 [103,4,81]_5（50%），以及题表范围、难度门槛、开题审查规范和 100% 的判定标准。
+Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览与交接](problems/claude-round10/README.md)：Ball 弧界表 m_9(2,11) = 89 的证明（GPT 终审接受，尚无 Lean），m_10(2,11) ≤ 101 的部分结果，22 阶极大正交拉丁方对（90%），五元码 [103,4,81]_5（50%），以及题表范围、难度门槛、开题审查规范和 100% 的判定标准。全部已完成题目与难度尺子的分档另见[已完成题目总表](problems/claude-round10/solved-table.md)。
 
 ## 已完成的证明
 
