@@ -4,12 +4,14 @@
 
 ## 尚未完成的研究
 
-[Codex 与 Claude 的八条研究记录](unfinished-problems.md)收录 Kourovka 18.20、Croot–Lev 7.17、Alspach–Rosenfeld 棱柱、Newman 有符号分拆，以及 Kourovka 5.59、16.33、Boyer 五阶和积幻方和 OEIS A299322。每题都注明了当前证据及剩余问题。Claude 第十轮新增的 m_10(2,11)、五元码 [103,4,81]_5、22 阶极大正交拉丁方对和 Kourovka 17.78 列在同页末尾，材料在[第十轮目录](../claude-round10/README.md)。
+[Codex 与 Claude 的八条研究记录](unfinished-problems.md)收录 Kourovka 18.20、Croot–Lev 7.17、Alspach–Rosenfeld 棱柱、Newman 有符号分拆，以及 Kourovka 5.59、16.33、Boyer 五阶和积幻方和 OEIS A299322。每题都注明了当前证据及剩余问题。Claude 第十轮新增的 m_10(2,11)和五元码 [103,4,81]_5 列在同页末尾，材料在[第十轮目录](../claude-round10/README.md)。
 
 ## 按题找材料
 
 | 研究线 | 本项目做到哪里 | 接手时读什么 |
 |---|---|---|
+| [Kourovka 17.78](https://github.com/SRestia/kourovka-17-78) | 对每个素数 p，用 17.79 的已知群构造所求的有限生成周期群。 | [英文论文](https://github.com/SRestia/kourovka-17-78/blob/6c29997b20cfccf98ac1de85e62aaa95fb2060a2/paper/macedonska-17-78.pdf) · [经典输入核验](https://github.com/SRestia/kourovka-17-78/blob/main/verification/review.md) |
+| [22 阶极大正交拉丁方对](https://github.com/SRestia/maximal-mols-22) | 给出一对不能添第三方的显式方阵。两段证书均已从空目录复算。 | [英文论文](https://github.com/SRestia/maximal-mols-22/blob/543ca2a0f8036f30a63227554eaf0dfba552e115/paper/maximal-mols-22.pdf) · [复算说明](https://github.com/SRestia/maximal-mols-22/blob/main/BUILD.md) |
 | [Ball 弧界表 · 十一阶射影平面的最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11) | 89 点构造已知。本文排除 90 点，将最大值确定为 89，等价地确定三重阻塞集的最小基数为 44。 | [英文论文](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/paper/ball-m9.pdf) · [中文证明](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/docs/proof.zh.md) · [有限算术复算](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/BUILD.md) · [既有文献](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/verification/literature.md) |
 | [孙智伟猜想 5.1(ii)、(iii) · 截断 Jacobi 符号行列式](https://github.com/SRestia/sun-jacobi-determinant-5-1) | 当 n ≡ 3 (mod 4) 时，φ(n)/2 整除行列式；当 n ≡ 3 (mod 8) 时，商是整数平方。第 (i) 问由 Li–Yan 证明。 | [英文论文](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/paper/sun-5-1.pdf) · [中文证明](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/docs/proof.zh.md) · [原题两问的 Lean 定理](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/Sun51.lean) |
 | [孙智伟猜想 4.8(i) · 错排积和同余](https://github.com/SRestia/sun-permanent-4-8-i) | 对每个奇素数，无符号错排积和模 p 等于 $1-2(-1)^{(p-1)/2}$；并给出带不动点权的多项式公式。 | [英文论文](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/paper/sun-4-8-i.pdf) · [中文证明](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/docs/proof.zh.md) · [Lean 推导（两条显式文献前提）](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/Sun48.lean) |
