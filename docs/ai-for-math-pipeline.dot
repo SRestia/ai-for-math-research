@@ -34,7 +34,7 @@ digraph AIForMath {
   recheck [label="⑥ 终审前重查\n再做一次完整开题核验", fillcolor="#FFF4D6", color="#D9A400", penwidth=1.6];
   final   [label="⑦ 终审  →  项目 100%\nGPT 终审：接受 / 有条件接受 / 不接受", fillcolor="#E3F2E1", color="#4E9A55", penwidth=2];
   lean    [label="⑧ Lean 4 形式化  →  严格 100%\n原题陈述 + 公理审计 + 回执\n文献定理不在 mathlib 时作显式假设，写明", fillcolor="#E3F2E1", color="#4E9A55"];
-  publish [label="⑨ 对外（由用户决定）\n泄露检查 · 发布当日再查新\n独立 GitHub 仓库 · Zenodo · open-math-notes 索引", fillcolor="#EDE7F6", color="#8A75C9"];
+  publish [label="⑨ 对外（由用户决定）\n泄露检查 · 发布当日再查新\n独立 GitHub 仓库 · Zenodo · ai-for-math-research 索引", fillcolor="#EDE7F6", color="#8A75C9"];
   rediscovery [label="若别人已在先\n记为独立再发现，如实署名", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555"];
 
   filter  -> gate    [label="写申请：原题、量词、方向、交付物"];

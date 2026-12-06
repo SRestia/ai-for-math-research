@@ -255,10 +255,10 @@
 <!-- publish -->
 <g id="node15" class="node">
 <title>publish</title>
-<path fill="#ede7f6" stroke="#8a75c9" d="M439.59,-322.52C439.59,-322.52 138.41,-322.52 138.41,-322.52 132.41,-322.52 126.41,-316.52 126.41,-310.52 126.41,-310.52 126.41,-269 126.41,-269 126.41,-263 132.41,-257 138.41,-257 138.41,-257 439.59,-257 439.59,-257 445.59,-257 451.59,-263 451.59,-269 451.59,-269 451.59,-310.52 451.59,-310.52 451.59,-316.52 445.59,-322.52 439.59,-322.52"/>
+<path fill="#ede7f6" stroke="#8a75c9" d="M448.59,-322.52C448.59,-322.52 129.41,-322.52 129.41,-322.52 123.41,-322.52 117.41,-316.52 117.41,-310.52 117.41,-310.52 117.41,-269 117.41,-269 117.41,-263 123.41,-257 129.41,-257 129.41,-257 448.59,-257 448.59,-257 454.59,-257 460.59,-263 460.59,-269 460.59,-269 460.59,-310.52 460.59,-310.52 460.59,-316.52 454.59,-322.52 448.59,-322.52"/>
 <text xml:space="preserve" text-anchor="middle" x="289" y="-305.36" font-family="Noto Sans CJK SC" font-size="12.00">⑨ 对外（由用户决定）</text>
 <text xml:space="preserve" text-anchor="middle" x="289" y="-287.36" font-family="Noto Sans CJK SC" font-size="12.00">泄露检查 · 发布当日再查新</text>
-<text xml:space="preserve" text-anchor="middle" x="289" y="-269.36" font-family="Noto Sans CJK SC" font-size="12.00">独立 GitHub 仓库 · Zenodo · open&#45;math&#45;notes 索引</text>
+<text xml:space="preserve" text-anchor="middle" x="289" y="-269.36" font-family="Noto Sans CJK SC" font-size="12.00">独立 GitHub 仓库 · Zenodo · ai&#45;for&#45;math&#45;research 索引</text>
 </g>
 <!-- lean&#45;&gt;publish -->
 <g id="edge18" class="edge">

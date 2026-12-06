@@ -1,4 +1,4 @@
-# Open Math Notes
+# AI for Math Research
 
 本仓库收录针对公开数学问题的 AI 辅助研究笔记。每个题目保留原始出处、证明和可以复算的检查。
 

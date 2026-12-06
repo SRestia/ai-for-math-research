@@ -64,8 +64,8 @@ for filename, blob in {
 Keep the Lean and Python files together as they appear in this repository. Run the first command to check H3, or the second to check H2 and the full nonalgebraicity assertion. The scripts build in a fresh temporary directory, give local proof warnings the status of errors, and check the final axiom reports.
 
 ~~~sh
-lake env python /path/to/open-math-notes/problems/arxiv-2002.12874/verify_h3.py --statement DyckStatement.lean --reduction RomechenkoR1.lean
-lake env python /path/to/open-math-notes/problems/arxiv-2002.12874/verify_h2.py --statement DyckStatement.lean --reduction RomechenkoR1.lean
+lake env python /path/to/ai-for-math-research/problems/arxiv-2002.12874/verify_h3.py --statement DyckStatement.lean --reduction RomechenkoR1.lean
+lake env python /path/to/ai-for-math-research/problems/arxiv-2002.12874/verify_h2.py --statement DyckStatement.lean --reduction RomechenkoR1.lean
 ~~~
 
 ## The full hypothesis H2 and nonalgebraicity
