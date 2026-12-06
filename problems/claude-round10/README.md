@@ -9,10 +9,10 @@
 | 题 | 进度 | 结论或现状 | 本目录 |
 |---|---|---|---|
 | Ball 弧界表 m_9(2,11) | 项目 100%（GPT 终审接受；**无 Lean**） | PG(2,11) 中不存在 (90,9)-弧，等价于不存在 43 点三重阻塞集，所以 m_9(2,11) = 89。唯一外部输入是 Ball 1996 的 43 点下界。已发布为独立公开仓库 [ball-m9-pg2-11](https://github.com/SRestia/ball-m9-pg2-11)。 | [ball-m9-pg2-11/](ball-m9-pg2-11/)：`proof.md`（正式稿）、`verify/`、`review90/`、`final/` |
-| 22 阶极大正交拉丁方对 2-maxMOLS(22) | 90%（GPT 90% 复核通过） | 给出一对 22 阶正交拉丁方，没有拉丁方与两者都正交（Danziger–Wanless–Webb 2011 的例外阶）。精确覆盖不存在有 drat-trim 检查过的 DRUP 证明；清单完备性证书 968 个立方体中已过 386 个。 | [mols22-maxpair/](mols22-maxpair/)：`proof.md`、`FOUND_*.txt`、`cert/`、`verify2/`、`complete/` |
+| 22 阶极大正交拉丁方对 2-maxMOLS(22) | 90%（GPT 90% 复核通过） | 给出一对 22 阶正交拉丁方，没有拉丁方与两者都正交（Danziger–Wanless–Webb 2011 的例外阶）。精确覆盖不存在有 drat-trim 检查过的 DRUP 证明；清单完备性证书 968 个立方体全部经 drat-trim 检查通过（见 `complete/report.md`），等终审前重查与 GPT 终审。 | [mols22-maxpair/](mols22-maxpair/)：`proof.md`、`FOUND_*.txt`、`cert/`、`verify2/`、`complete/` |
 | Ball 弧界表 m_10(2,11) | 50% | **31 点二重阻塞集不存在**（经对抗式核查），所以 m_10(2,11) ≤ 101，表中原为 100…102。32 点归约为 210 个 SAT 分支，已判 78 支不可行，没有可行解。 | [ball-m10-pg2-11/](ball-m10-pg2-11/)：`gpt_theory_1.md`、`核查_工作流摘要.md`、`verify/`、`sat/` |
 | 五元码 [103,4,81]_5（n_5(4,81) = 103 还是 104） | 50% | PG(3,5) 中 (103,22)-弧的 3、8、13 点平面情形全部排除；18 点情形 264 类中 179 类不可行、0 类可行。伪布尔证书（RoundingSat + VeriPB）已覆盖 364 类。 | [code-103-4-81/](code-103-4-81/)：两份阶段报告、模型、`logs/`、`cert/`、`proof/` |
-| Kourovka 17.78 | 90%（GPT 90% 复核通过） | 肯定答案：C_p wr H，H 取 17.79 的群。待做 Lean 与终审。 | [kourovka-17-78/](kourovka-17-78/) |
+| Kourovka 17.78 | **100%**（GPT 终审接受，2026-12-06；无 Lean） | 肯定答案：C_p wr H，H 取 17.79 的群。终审前重查"开放"。对外前要据 1985 年原文核准 Ashmanov–Olshanskii 定理编号。 | [kourovka-17-78/](kourovka-17-78/) |
 | Gasarch–Gezalyan–Parker 6.16(1)：R³ 单色单位正方形 | 10%，暂缓 | 候选模被周期 7 的代数染色否定；没有证书。 | [unit-square-d2/](unit-square-d2/) |
 
 ## 核查与复算的口径

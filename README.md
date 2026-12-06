@@ -4,17 +4,18 @@
 
 从选题到 100% 的完整流程见[研究流水线框架图](docs/ai-for-math-pipeline.png)（[SVG](docs/ai-for-math-pipeline.svg) · [GraphViz 源码](docs/ai-for-math-pipeline.dot)）：每一关对应的进度刻度、把关的模型或工具，以及分工与红线。
 
-2026 年 12 月 6 日更新的[全线研究总览](problems/research-portfolio/README.md)收录了 Ball 弧界表中最大 9-弧的精确值、孙智伟的 Jacobi 符号行列式猜想 5.1(ii)、(iii) 与错排积和猜想 4.8(i)、Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。[当前研究目标](GOAL.md)写明了选题标准、下一步和目标的演变。
+2026 年 12 月 6 日更新的[全线研究总览](problems/research-portfolio/README.md)收录了 Ball 弧界表中最大 9-弧的精确值、Kourovka 17.78 的肯定解答、孙智伟的 Jacobi 符号行列式猜想 5.1(ii)、(iii) 与错排积和猜想 4.8(i)、Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。[当前研究目标](GOAL.md)写明了选题标准、下一步和目标的演变。
 
 要接手尚未解决的题目，可以从 [Codex 与 Claude 的未完成研究](problems/research-portfolio/unfinished-problems.md) 找到每题的证明草稿、有限证书、核验范围和余下步骤。
 
-Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览与交接](problems/claude-round10/README.md)：Ball 弧界表 m_9(2,11) = 89 的证明（GPT 终审接受，尚无 Lean），m_10(2,11) ≤ 101 的部分结果，22 阶极大正交拉丁方对（90%），五元码 [103,4,81]_5（50%），以及题表范围、难度门槛、开题审查规范和 100% 的判定标准。全部已完成题目与难度尺子的分档另见[已完成题目总表](problems/claude-round10/solved-table.md)。
+Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览与交接](problems/claude-round10/README.md)：Ball 弧界表 m_9(2,11) = 89 与 Kourovka 17.78 的证明（都经 GPT 终审接受，尚无 Lean），m_10(2,11) ≤ 101 的部分结果，22 阶极大正交拉丁方对（90%），五元码 [103,4,81]_5（50%），以及题表范围、难度门槛、开题审查规范和 100% 的判定标准。全部已完成题目与难度尺子的分档另见[已完成题目总表](problems/claude-round10/solved-table.md)。
 
 ## 已完成的证明
 
 | 题目 | [难度](#难度尺子与进度刻度) | 进度 | 结论 | 验证范围 |
 | --- | --- | --- | --- | --- |
 | [Ball 弧界表 · 十一阶射影平面的最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11) | 76 · 4-high | 100%，无 Lean | 89 点构造已知。本文排除 90 点，将最大值确定为 89，等价地确定三重阻塞集的最小基数为 44。 | [英文论文](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/paper/ball-m9.pdf) · [中文证明](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/docs/proof.zh.md) · [有限算术复算](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/BUILD.md) · [既有文献](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/verification/literature.md) |
+| [Kourovka 17.78 · Macedońska 的群簇问题](problems/claude-round10/kourovka-17-78/) | 72 · 4-medium | 100%，无 Lean | 肯定：对每个素数 p，存在有限生成的周期群 W_p（因而没有自由子半群），它生成的簇是真簇且包含 𝔄_p𝔄。取 17.79 已知答案给出的群 H，W_p = C_p wr H。 | [证明](problems/claude-round10/kourovka-17-78/proof.md) · [GPT 90% 复核](problems/claude-round10/kourovka-17-78/GPT回答_Kourovka-17.78_90复核.md) · [GPT 终审](problems/claude-round10/kourovka-17-78/GPT回答_Kourovka-17.78_终审.md) · [终审前重查](problems/claude-round10/kourovka-17-78/终审前重查-2026-12-06.md) |
 | [孙智伟猜想 5.1(ii)、(iii) · 截断 Jacobi 符号行列式](https://github.com/SRestia/sun-jacobi-determinant-5-1) | 55 · 3-high | 100% | 当 n ≡ 3 (mod 4) 时，φ(n)/2 整除行列式；当 n ≡ 3 (mod 8) 时，商是整数平方。第 (i) 问由 Li–Yan 证明。 | [英文论文](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/paper/sun-5-1.pdf) · [中文证明](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/docs/proof.zh.md) · [原题两问的 Lean 定理](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/Sun51.lean) |
 | [孙智伟猜想 4.8(i) · 错排积和同余](https://github.com/SRestia/sun-permanent-4-8-i) | 60 · 3-high（GPT 另评 48 与 74） | 100%，带文献前提 | 对每个奇素数，无符号错排积和模 p 等于 $1-2(-1)^{(p-1)/2}$；并给出带不动点权的多项式公式。 | [英文论文](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/paper/sun-4-8-i.pdf) · [中文证明](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/docs/proof.zh.md) · [Lean 推导（两条显式文献前提）](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/Sun48.lean) |
 | [Kourovka 11.63 · Moldavanskiĭ 的单关系群问题](https://github.com/SRestia/kourovka-11-63) | 66 · 4-low | 100%，带经典前提 | 带挠单关系群中，与全体挠元生成的子群交平凡的任意子群都是自由群。 | [Zenodo 预印本](https://doi.org/10.5281/zenodo.24855517) · [英文论文](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/paper/moldavanskii-11-63.pdf) · [中文证明](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/docs/proof.zh.md) · [Lean 推导（五项经典前提）](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/proof/Moldavanskii1163/Final.lean) |
@@ -34,14 +35,13 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 | [OEIS A399659](problems/oeis-a399659/) | 未评（早期） | 完成 | 避免 4321 和 4231 的对合数满足带指数余项的两项渐近，确定两个振幅；给出所有正实极点的二项计数律 | 复圆绕数、实极点留数和谱计数均有 Arb 区间证书；非 D-finite 性此前已由 Soni 证明 |
 | [MathOverflow 372353](problems/mo-372353/) | 未评（早期） | 完成 | 交错高斯矩在所有充分大整数阶的符号和最优下界，二项式矩的截断展开及符号反转 | 格点鞍点证明、精确二项式反转样例 |
 
-"未评（早期）"的题做于难度尺子建立之前，按当时的标准列为完成。"带前提"指 Lean 把列出的经典定理或文献结果作为显式假设；m_9 的数学证明经 GPT 终审接受，形式化尚未做。
+"未评（早期）"的题做于难度尺子建立之前，按当时的标准列为完成。"带前提"指 Lean 把列出的经典定理或文献结果作为显式假设；m_9 和 Kourovka 17.78 的数学证明经 GPT 终审接受，形式化尚未做。
 
 ## 推进中的题目
 
 | 题目 | [难度](#难度尺子与进度刻度) | 进度 | 现状 | 材料 |
 | --- | --- | --- | --- | --- |
-| 22 阶极大正交拉丁方对 2-maxMOLS(22) | 64 · 4-low | 90% | 显式的一对，精确覆盖不存在有 drat-trim 检查过的证明，GPT 90% 复核通过；清单完备性证书 968 个立方体已过 386 个 | [第十轮](problems/claude-round10/mols22-maxpair/) |
-| Kourovka 17.78 | 72 · 4-medium | 90% | 肯定答案：取 17.79 的群 H，C_p wr H 即为所求；GPT 90% 复核判证明成立 | [第十轮](problems/claude-round10/kourovka-17-78/) |
+| 22 阶极大正交拉丁方对 2-maxMOLS(22) | 64 · 4-low | 90% | 显式的一对，精确覆盖不存在有 drat-trim 检查过的证明，GPT 90% 复核通过；清单完备性证书 968 个立方体全部经 drat-trim 检查通过；等终审前重查和 GPT 终审 | [第十轮](problems/claude-round10/mols22-maxpair/) |
 | Ball 弧界表 m_10(2,11) · 最小二重阻塞集 | 74 · 4-high | 50% | 31 点二重阻塞集不存在，故 m_10(2,11) ≤ 101；32 点归约为 210 个 SAT 分支，已判 78 支不可行 | [第十轮](problems/claude-round10/ball-m10-pg2-11/) |
 | 五元线性码 [103,4,81]_5 | 72 · 4-medium | 50% | 等价于 PG(3,5) 中 (103,22)-弧；3、8、13 点平面情形排除，18 点情形 264 类中 179 类不可行 | [第十轮](problems/claude-round10/code-103-4-81/) |
 | Kourovka 18.20 · 半比例特征标 | 55 · 3-high | 50% | 亚阿贝尔群已证，余下异核分支；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
