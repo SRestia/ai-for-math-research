@@ -1,0 +1,69 @@
+digraph AIForMath {
+  graph [rankdir=TB, fontname="Noto Sans CJK SC", fontsize=20, labelloc=t, nodesep=0.35, ranksep=0.42, newrank=true,
+         label="AI for Math 研究流水线（2026 年 12 月）\n从选题到 100%：每一关由不同的模型或工具把关", pad=0.3];
+  node  [shape=box, style="rounded,filled", fontname="Noto Sans CJK SC", fontsize=12, fillcolor="#FFFFFF", color="#555555", margin="0.18,0.08"];
+  edge  [fontname="Noto Sans CJK SC", fontsize=10.5, color="#555555", fontcolor="#333333"];
+
+  /* ---------- 1 选题 ---------- */
+  subgraph cluster_pick {
+    label="① 选题"; fontsize=14; style="rounded,filled"; fillcolor="#EEF3FB"; color="#8EA9D8";
+    sources [label="题源\nKourovka 817 · OPG 373 · Erdős 412 · 冷门 60\nBall 弧界表 · 码表 · 组合设计 · 孙智伟猜想集"];
+    scout   [label="侦察工作流\n多路侦察 → 质疑方调分（难度尺子 1–120）"];
+    filter  [label="筛选条件\n难度 ≥ 68（下周看 81–100）· 终局形式（是/否、存在性、精确值）\n结论能被计算机或 Lean 核验 · 出处有辨识度 · 不拥挤"];
+    sources -> scout -> filter;
+  }
+
+  /* ---------- 2 开题核验 ---------- */
+  gate [label="② 开题核验  →  10%\n独立 Claude Opus 会话 + Gemini neon 背靠背检索\n结论只有三档；有效 7 天；只有「开放，可开工」才放行", shape=box, fillcolor="#FFF4D6", color="#D9A400", penwidth=1.6];
+  drop [label="换题\n已解决 / 有人声称 / 太拥挤", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555"];
+
+  /* ---------- 3 解题 ---------- */
+  subgraph cluster_solve {
+    label="③ 解题  →  25% / 50%"; fontsize=14; style="rounded,filled"; fillcolor="#EAF6EE"; color="#7FBF95";
+    theory  [label="理论路线\nGPT（API，max 思考）写草稿或证明"];
+    compute [label="计算路线\n无头 Claude 会话 / 本机 WSL\nSAT · CP-SAT · 穷举；每个任务配阳性、阴性对照"];
+    cert    [label="可机检证书\nDRAT/DRUP → drat-trim · 伪布尔 → VeriPB\n浮点求解器的结论只作参考"];
+    theory -> compute [label="把问题缩成有限情形", style=dashed];
+    compute -> cert;
+  }
+
+  /* ---------- 4–8 验证链 ---------- */
+  redteam [label="④ 对抗式找错  →  75%\nClaude 工作流：5–6 位核查人分节 + 裁判\n其中一人自写程序复算全部有限计算", fillcolor="#FDECEC", color="#D46A6A", penwidth=1.6];
+  writeup [label="正式稿 proof.md\n无头 Fable 会话按裁判的补写清单成稿"];
+  review  [label="⑤ 独立复核  →  90%\nGPT（codex 命令行，只读、不联网）审正式稿", fillcolor="#FDECEC", color="#D46A6A", penwidth=1.6];
+  recheck [label="⑥ 终审前重查\n再做一次完整开题核验", fillcolor="#FFF4D6", color="#D9A400", penwidth=1.6];
+  final   [label="⑦ 终审  →  项目 100%\nGPT 终审：接受 / 有条件接受 / 不接受", fillcolor="#E3F2E1", color="#4E9A55", penwidth=2];
+  lean    [label="⑧ Lean 4 形式化  →  严格 100%\n原题陈述 + 公理审计 + 回执\n文献定理不在 mathlib 时作显式假设，写明", fillcolor="#E3F2E1", color="#4E9A55"];
+  publish [label="⑨ 对外（由用户决定）\n泄露检查 · 发布当日再查新\n独立 GitHub 仓库 · Zenodo · open-math-notes 索引", fillcolor="#EDE7F6", color="#8A75C9"];
+  rediscovery [label="若别人已在先\n记为独立再发现，如实署名", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555"];
+
+  filter  -> gate    [label="写申请：原题、量词、方向、交付物"];
+  gate    -> drop    [label="不放行", style=dashed, color="#999999"];
+  drop    -> sources [label="回到题表", style=dashed, color="#999999", constraint=false];
+  gate    -> theory  [label="开放，可开工"];
+  cert    -> redteam [label="完整草稿 + 证书"];
+  redteam -> theory  [label="找到漏洞：补证明或改路线", style=dashed, color="#D46A6A", constraint=false];
+  redteam -> writeup [label="判成立"];
+  writeup -> review;
+  review  -> writeup [label="要求修改", style=dashed, color="#D46A6A", constraint=false];
+  review  -> recheck [label="通过"];
+  recheck -> final   [label="仍开放"];
+  recheck -> rediscovery [label="有人在先", style=dashed, color="#999999"];
+  final   -> lean;
+  lean    -> publish;
+
+  /* ---------- 分工与红线 ---------- */
+  subgraph cluster_roles {
+    label="分工与红线"; fontsize=14; style="rounded,filled"; fillcolor="#F7F7F7"; color="#BBBBBB";
+    roles [shape=plain, fillcolor="none", label=<
+      <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF">
+        <TR><TD BGCOLOR="#E8E8E8"><B>角色</B></TD><TD BGCOLOR="#E8E8E8"><B>负责</B></TD></TR>
+        <TR><TD>用户</TD><TD ALIGN="LEFT">方向与门槛、花钱、对外发布、联系作者、账号与凭据</TD></TR>
+        <TR><TD>主会话 Claude</TD><TD ALIGN="LEFT">调度；攻题总表与交接文件的唯一写入者</TD></TR>
+        <TR><TD>GPT</TD><TD ALIGN="LEFT">理论草稿；90% 复核与终审（自己写的不自己审）</TD></TR>
+        <TR><TD>Gemini</TD><TD ALIGN="LEFT">开题核验与重查的背靠背检索</TD></TR>
+        <TR><TD>无头会话 / 本机</TD><TD ALIGN="LEFT">长计算、写稿、证书生成与检查</TD></TR>
+      </TABLE>>];
+  }
+  publish -> roles [style=invis];
+}
