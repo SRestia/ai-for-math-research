@@ -10,27 +10,76 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 
 ## 已完成的证明
 
-| 题目 | 结论 | 验证范围 |
-| --- | --- | --- |
-| [Ball 弧界表 · 十一阶射影平面的最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11) | 89 点构造已知。本文排除 90 点，将最大值确定为 89，等价地确定三重阻塞集的最小基数为 44。 | [英文论文](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/paper/ball-m9.pdf) · [中文证明](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/docs/proof.zh.md) · [有限算术复算](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/BUILD.md) · [既有文献](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/verification/literature.md) |
-| [孙智伟猜想 5.1(ii)、(iii) · 截断 Jacobi 符号行列式](https://github.com/SRestia/sun-jacobi-determinant-5-1) | 当 n ≡ 3 (mod 4) 时，φ(n)/2 整除行列式；当 n ≡ 3 (mod 8) 时，商是整数平方。第 (i) 问由 Li–Yan 证明。 | [英文论文](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/paper/sun-5-1.pdf) · [中文证明](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/docs/proof.zh.md) · [原题两问的 Lean 定理](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/Sun51.lean) |
-| [孙智伟猜想 4.8(i) · 错排积和同余](https://github.com/SRestia/sun-permanent-4-8-i) | 对每个奇素数，无符号错排积和模 p 等于 $1-2(-1)^{(p-1)/2}$；并给出带不动点权的多项式公式。 | [英文论文](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/paper/sun-4-8-i.pdf) · [中文证明](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/docs/proof.zh.md) · [Lean 推导（两条显式文献前提）](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/Sun48.lean) |
-| [Kourovka 11.63 · Moldavanskiĭ 的单关系群问题](https://github.com/SRestia/kourovka-11-63) | 带挠单关系群中，与全体挠元生成的子群交平凡的任意子群都是自由群。 | [Zenodo 预印本](https://doi.org/10.5281/zenodo.24855517) · [英文论文](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/paper/moldavanskii-11-63.pdf) · [中文证明](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/docs/proof.zh.md) · [Lean 推导（五项经典前提）](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/proof/Moldavanskii1163/Final.lean) |
-| [Kourovka 9.71 · Fomin 的双传递群问题](https://github.com/SRestia/kourovka-9-71) | 构造可数无限双传递群，其点稳定子局部可解，而该群在任意域上的有限维表示都平凡。 | [英文论文](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/paper/fomin-9-71.pdf) · [中文证明](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/proof/Fomin971/Final.lean) |
-| [Kourovka 8.23 · Kovács 的二面体群问题](https://github.com/SRestia/kourovka-8-23) | 给出两个二生成无限可解群。它们的直积有一个子群满射到 18 阶二面体群，两个因子中都没有这样的子群。 | [预印本](https://doi.org/10.5281/zenodo.24828141) · [中文构造与证明](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/proof/KovacsFinal.lean) |
-| [Kourovka 18.105 · Wilson 的形式幂级数理想问题](https://github.com/SRestia/kourovka-18-105) | 对每个素数 $p$，在 $\mathbf F_p$ 上可数变量的全系数形式幂级数环中，零常数项理想 $I$ 含有真子理想 $U$，满足 $U+I^2=I$。 | [预印本](https://doi.org/10.5281/zenodo.24828360) · [有限代入证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/proof.zh.md) · [分次坐标证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/graded-proof.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/proof/WilsonFinal.lean) |
-| [OEIS A089677 与 Helms 的矩阵](problems/oeis-a089677/) | 证明 Helms 于 2007 年记录的第二逆列恒等式，并计算所有逆列 | 第二列通过题库的本地官方 Lean 检查，全矩阵有生成函数证明和有理数复算 |
-| [Elizalde 的 Dyck 路径对称度猜想 6.2](problems/arxiv-2002.12874/) | 据已核查的来源，这是原题两项结论的首个公开记录的完整形式化证明。生成函数满足五阶、系数次数至多 27 的微分方程，并且在 ℚ(s,z) 上不代数 | [完整 Lean 定理](problems/arxiv-2002.12874/ElizaldeSolution.lean)、[内核复算说明](problems/arxiv-2002.12874/lean-check.md)、[最低阶的独立区间证明](problems/arxiv-2002.12874/minimal-order.md) |
-| [Chen–Lin 的路径翻转阈值问题 6.2](https://github.com/SRestia/chen-lin-flip-threshold) | Chen 和 Lin 求得精确下极限 $(1-4/\pi^2)/2$ 时已完成自己的 Lean 证明。本项目在不知情时独立得到同一结论，并自行编写了另一份 Lean 证明。 | [原作者的公开稿](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [独立证明与核验记录](problems/research-portfolio/proof-examples.md) |
-| [MathOverflow 369515 的第二问](problems/mo-369515/) | 偶数层布尔格的对称化包含矩阵中，特征值 2 的重数恰为 Catalan 数，给出由非交叉完美匹配索引的基 | 一般证明、投影引理的 Lean 核验；原帖关于全部不可约因子数的第一问仍开放 |
-| [Elizalde 的面积与对称度问题 8.1](problems/arxiv-2002.12874/partition-area.md) | 分别给出整数分拆与[单峰组合](problems/arxiv-2002.12874/unimodal.md)的显式生成函数；固定面积分拆的缩放对称度有分布函数 $\tanh x$ | 分拆面积至 32 的完整多项式及单峰组合的有限枚举，另附[分布定理](problems/arxiv-2002.12874/partition-mean.md) |
-| [Krasniqi 的 Stirling 余项问题](problems/arxiv-2610.33699/) | 固定导数阶时极限为 8.0976273568665…；两个最低阶单调度由唯一临界点刻画，并各有宽度 2×10⁻²⁰ 的严格区间 | 全局解析证明、Arb 区间证书与部分 Lean 引理 |
-| [Qi 的 Hurwitz zeta 连接系数](problems/arxiv-2502.00624/) | 求出连接系数的有限 Stirling 和与全部符号，并证明原文 Remark 8 要求的展开无法同时适用于所有实数 t>−1 | 生成函数和 Mellin 变换证明，703 个系数及多项式求值用精确算术复核 |
-| [MathOverflow 518117](problems/mo-518117/) | 二阶模递推生成的系统二元码，偶模最佳距离为 2，充分大的奇模最佳距离为 4 | [完整中文证明](problems/mo-518117/parity-blocks.pdf)、[Lean 证书](problems/mo-518117/Certificates.lean)、[复算程序](problems/mo-518117/verify.py) |
-| [MathOverflow 414211](problems/mo-414211/) | 在 n 个实数中，相邻间隔单调的子集数的最坏情形满足 log₂ M(n) ∼ (log₂ n)²/4，严格与非严格两种定义均成立 | 一般证明及有限构造的两种计数核验 |
-| [MathOverflow 518234](problems/mo-518234/) | 对所有不超过 R 的素数之积 m，指数基的最优下 Riesz 界满足 log Aₘ ∼ −8√R/log R | 基于 de Branges 采样和插值的双向估计，书面证明 |
-| [OEIS A399659](problems/oeis-a399659/) | 避免 4321 和 4231 的对合数满足带指数余项的两项渐近，确定两个振幅；给出所有正实极点的二项计数律 | 复圆绕数、实极点留数和谱计数均有 Arb 区间证书；非 D-finite 性此前已由 Soni 证明 |
-| [MathOverflow 372353](problems/mo-372353/) | 交错高斯矩在所有充分大整数阶的符号和最优下界，二项式矩的截断展开及符号反转 | 格点鞍点证明、精确二项式反转样例 |
+| 题目 | [难度](#难度尺子与进度刻度) | 进度 | 结论 | 验证范围 |
+| --- | --- | --- | --- | --- |
+| [Ball 弧界表 · 十一阶射影平面的最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11) | 76 · 4-high | 100%，无 Lean | 89 点构造已知。本文排除 90 点，将最大值确定为 89，等价地确定三重阻塞集的最小基数为 44。 | [英文论文](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/paper/ball-m9.pdf) · [中文证明](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/docs/proof.zh.md) · [有限算术复算](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/BUILD.md) · [既有文献](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/verification/literature.md) |
+| [孙智伟猜想 5.1(ii)、(iii) · 截断 Jacobi 符号行列式](https://github.com/SRestia/sun-jacobi-determinant-5-1) | 55 · 3-high | 100% | 当 n ≡ 3 (mod 4) 时，φ(n)/2 整除行列式；当 n ≡ 3 (mod 8) 时，商是整数平方。第 (i) 问由 Li–Yan 证明。 | [英文论文](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/paper/sun-5-1.pdf) · [中文证明](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/docs/proof.zh.md) · [原题两问的 Lean 定理](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/Sun51.lean) |
+| [孙智伟猜想 4.8(i) · 错排积和同余](https://github.com/SRestia/sun-permanent-4-8-i) | 60 · 3-high（GPT 另评 48 与 74） | 100%，带文献前提 | 对每个奇素数，无符号错排积和模 p 等于 $1-2(-1)^{(p-1)/2}$；并给出带不动点权的多项式公式。 | [英文论文](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/paper/sun-4-8-i.pdf) · [中文证明](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/docs/proof.zh.md) · [Lean 推导（两条显式文献前提）](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/Sun48.lean) |
+| [Kourovka 11.63 · Moldavanskiĭ 的单关系群问题](https://github.com/SRestia/kourovka-11-63) | 66 · 4-low | 100%，带经典前提 | 带挠单关系群中，与全体挠元生成的子群交平凡的任意子群都是自由群。 | [Zenodo 预印本](https://doi.org/10.5281/zenodo.24855517) · [英文论文](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/paper/moldavanskii-11-63.pdf) · [中文证明](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/docs/proof.zh.md) · [Lean 推导（五项经典前提）](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/proof/Moldavanskii1163/Final.lean) |
+| [Kourovka 9.71 · Fomin 的双传递群问题](https://github.com/SRestia/kourovka-9-71) | 66 · 4-low | 100% | 构造可数无限双传递群，其点稳定子局部可解，而该群在任意域上的有限维表示都平凡。 | [英文论文](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/paper/fomin-9-71.pdf) · [中文证明](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/proof/Fomin971/Final.lean) |
+| [Kourovka 8.23 · Kovács 的二面体群问题](https://github.com/SRestia/kourovka-8-23) | 58 · 3-high | 100% | 给出两个二生成无限可解群。它们的直积有一个子群满射到 18 阶二面体群，两个因子中都没有这样的子群。 | [预印本](https://doi.org/10.5281/zenodo.24828141) · [中文构造与证明](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/proof/KovacsFinal.lean) |
+| [Kourovka 18.105 · Wilson 的形式幂级数理想问题](https://github.com/SRestia/kourovka-18-105) | 55 · 3-high | 100% | 对每个素数 $p$，在 $\mathbf F_p$ 上可数变量的全系数形式幂级数环中，零常数项理想 $I$ 含有真子理想 $U$，满足 $U+I^2=I$。 | [预印本](https://doi.org/10.5281/zenodo.24828360) · [有限代入证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/proof.zh.md) · [分次坐标证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/graded-proof.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/proof/WilsonFinal.lean) |
+| [OEIS A089677 与 Helms 的矩阵](problems/oeis-a089677/) | 未评（早期） | 完成 | 证明 Helms 于 2007 年记录的第二逆列恒等式，并计算所有逆列 | 第二列通过题库的本地官方 Lean 检查，全矩阵有生成函数证明和有理数复算 |
+| [Elizalde 的 Dyck 路径对称度猜想 6.2](problems/arxiv-2002.12874/) | 52 · 3-medium（校准点） | 100% | 据已核查的来源，这是原题两项结论的首个公开记录的完整形式化证明。生成函数满足五阶、系数次数至多 27 的微分方程，并且在 ℚ(s,z) 上不代数 | [完整 Lean 定理](problems/arxiv-2002.12874/ElizaldeSolution.lean)、[内核复算说明](problems/arxiv-2002.12874/lean-check.md)、[最低阶的独立区间证明](problems/arxiv-2002.12874/minimal-order.md) |
+| [Chen–Lin 的路径翻转阈值问题 6.2](https://github.com/SRestia/chen-lin-flip-threshold) | 58 · 3-high（校准点） | 100%，原作者在先 | Chen 和 Lin 求得精确下极限 $(1-4/\pi^2)/2$ 时已完成自己的 Lean 证明。本项目在不知情时独立得到同一结论，并自行编写了另一份 Lean 证明。 | [原作者的公开稿](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [独立证明与核验记录](problems/research-portfolio/proof-examples.md) |
+| [MathOverflow 369515 的第二问](problems/mo-369515/) | 未评（早期） | 完成 | 偶数层布尔格的对称化包含矩阵中，特征值 2 的重数恰为 Catalan 数，给出由非交叉完美匹配索引的基 | 一般证明、投影引理的 Lean 核验；原帖关于全部不可约因子数的第一问仍开放 |
+| [Elizalde 的面积与对称度问题 8.1](problems/arxiv-2002.12874/partition-area.md) | 未评（早期） | 完成 | 分别给出整数分拆与[单峰组合](problems/arxiv-2002.12874/unimodal.md)的显式生成函数；固定面积分拆的缩放对称度有分布函数 $\tanh x$ | 分拆面积至 32 的完整多项式及单峰组合的有限枚举，另附[分布定理](problems/arxiv-2002.12874/partition-mean.md) |
+| [Krasniqi 的 Stirling 余项问题](problems/arxiv-2610.33699/) | 未评（早期） | 完成 | 固定导数阶时极限为 8.0976273568665…；两个最低阶单调度由唯一临界点刻画，并各有宽度 2×10⁻²⁰ 的严格区间 | 全局解析证明、Arb 区间证书与部分 Lean 引理 |
+| [Qi 的 Hurwitz zeta 连接系数](problems/arxiv-2502.00624/) | 未评（早期） | 完成 | 求出连接系数的有限 Stirling 和与全部符号，并证明原文 Remark 8 要求的展开无法同时适用于所有实数 t>−1 | 生成函数和 Mellin 变换证明，703 个系数及多项式求值用精确算术复核 |
+| [MathOverflow 518117](problems/mo-518117/) | 未评（早期） | 完成 | 二阶模递推生成的系统二元码，偶模最佳距离为 2，充分大的奇模最佳距离为 4 | [完整中文证明](problems/mo-518117/parity-blocks.pdf)、[Lean 证书](problems/mo-518117/Certificates.lean)、[复算程序](problems/mo-518117/verify.py) |
+| [MathOverflow 414211](problems/mo-414211/) | 未评（早期） | 完成 | 在 n 个实数中，相邻间隔单调的子集数的最坏情形满足 log₂ M(n) ∼ (log₂ n)²/4，严格与非严格两种定义均成立 | 一般证明及有限构造的两种计数核验 |
+| [MathOverflow 518234](problems/mo-518234/) | 未评（早期） | 完成 | 对所有不超过 R 的素数之积 m，指数基的最优下 Riesz 界满足 log Aₘ ∼ −8√R/log R | 基于 de Branges 采样和插值的双向估计，书面证明 |
+| [OEIS A399659](problems/oeis-a399659/) | 未评（早期） | 完成 | 避免 4321 和 4231 的对合数满足带指数余项的两项渐近，确定两个振幅；给出所有正实极点的二项计数律 | 复圆绕数、实极点留数和谱计数均有 Arb 区间证书；非 D-finite 性此前已由 Soni 证明 |
+| [MathOverflow 372353](problems/mo-372353/) | 未评（早期） | 完成 | 交错高斯矩在所有充分大整数阶的符号和最优下界，二项式矩的截断展开及符号反转 | 格点鞍点证明、精确二项式反转样例 |
+
+"未评（早期）"的题做于难度尺子建立之前，按当时的标准列为完成。"带前提"指 Lean 把列出的经典定理或文献结果作为显式假设；m_9 的数学证明经 GPT 终审接受，形式化尚未做。
+
+## 推进中的题目
+
+| 题目 | [难度](#难度尺子与进度刻度) | 进度 | 现状 | 材料 |
+| --- | --- | --- | --- | --- |
+| 22 阶极大正交拉丁方对 2-maxMOLS(22) | 64 · 4-low | 90% | 显式的一对，精确覆盖不存在有 drat-trim 检查过的证明，GPT 90% 复核通过；清单完备性证书 968 个立方体已过 386 个 | [第十轮](problems/claude-round10/mols22-maxpair/) |
+| Kourovka 17.78 | 72 · 4-medium | 90% | 肯定答案：取 17.79 的群 H，C_p wr H 即为所求；GPT 90% 复核判证明成立 | [第十轮](problems/claude-round10/kourovka-17-78/) |
+| Ball 弧界表 m_10(2,11) · 最小二重阻塞集 | 74 · 4-high | 50% | 31 点二重阻塞集不存在，故 m_10(2,11) ≤ 101；32 点归约为 210 个 SAT 分支，已判 78 支不可行 | [第十轮](problems/claude-round10/ball-m10-pg2-11/) |
+| 五元线性码 [103,4,81]_5 | 72 · 4-medium | 50% | 等价于 PG(3,5) 中 (103,22)-弧；3、8、13 点平面情形排除，18 点情形 264 类中 179 类不可行 | [第十轮](problems/claude-round10/code-103-4-81/) |
+| Kourovka 18.20 · 半比例特征标 | 55 · 3-high | 50% | 亚阿贝尔群已证，余下异核分支；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
+| Croot–Lev 7.17 · 循环群上的 Hamilton 圈 | 58 · 3-high | 50% | 模 4–24 全部有证书，{0,1,3,4} 全族构造；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
+| Alspach–Rosenfeld · 平面立方图的棱柱 | 66 · 4-low | 50% | 至多 16 顶点的 306 个底图有证书，小面约化待证；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
+| Newman · 有符号分拆 | 62 · 4-low | 50% | 截断到 120 次有见证，另有增长估计；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
+| Kourovka 5.59 · 两个素数子群的乘积 | 70 · 4-medium | 25% | 归约到无限局部有限单群，数据倾向肯定；未复核，暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
+| Kourovka 16.33 · 有限 p-群中的阿贝尔子群 | 72 · 4-medium | 25% | (b) 的 2-群反例若存在至少 2¹¹ 阶（计算机辅助，未复核）；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
+| R³ 单色单位正方形 d(2)（Gasarch–Gezalyan–Parker 6.16(1)） | 76 · 4-high | 10% | 候选模被代数染色否定，没有证书；暂缓 | [第十轮](problems/claude-round10/unit-square-d2/) |
+
+## 难度尺子与进度刻度
+
+**难度**是"从公开起点独立做完整题"的相对难度，1–100，主观估计，误差约 ±10。分数由侦察方估、质疑方调整。第 3 层 41–60 为研究级，第 4 层 61–80，第 5 层 81–100；两个校准点是 Elizalde 6.2 ≈ 52、Chen–Lin 6.2 ≈ 58。每层按三分位再分 low / medium / high。下表"经典参照"把名题放到尺子上只为直观，没有经过评分流程；已解决的名题按解决之前的难度放。
+
+| 档 | 分数 | 本仓库的题 | 经典参照（示意） |
+| --- | --- | --- | --- |
+| 1 | 1–20 | — | 教科书习题 |
+| 2 | 21–40 | — | 奥数难题，例如 IMO 第 6 题 |
+| 3-low | 41–47 | — | 论文末尾提出、强博士生几周可以做完的问题 |
+| 3-medium | 48–53 | Elizalde 6.2（52） | — |
+| 3-high | 54–60 | Chen–Lin 6.2（58）、Kourovka 8.23（58）、18.105（55）、孙智伟 5.1（55）、4.8(i)（60） | — |
+| 4-low | 61–67 | Kourovka 9.71（66）、11.63（66）、MOLS-22（64） | 欧拉 36 军官问题（Tarry 1900 年穷举） |
+| 4-medium | 68–73 | Kourovka 17.78（72）、[103,4,81]_5（72） | Ramsey 数 R(4,5) = 25（1995）；布尔毕达哥拉斯三元组（2016） |
+| 4-high | 74–80 | Ball 表 m_9(2,11)（76）、m_10(2,11)（74） | 不存在 10 阶射影平面（Lam 等 1989）；Keller 猜想 7 维（2020） |
+| 5-low | 81–87 | — | Ringel 猜想（2020）；Kahn–Kalai 猜想（2022） |
+| 5-medium | 88–93 | — | 四色定理；开普勒猜想 |
+| 5-high | 94–100 | — | 费马大定理、庞加莱猜想；黎曼猜想、哥德巴赫猜想 |
+
+**进度**按完整原题计：
+
+| 进度 | 达到了什么 |
+| --- | --- |
+| 10% | 开题核验通过，题面、量词、方向和交付物对齐 |
+| 25% | 有说得清的路线：已知结果梳理清楚、找到归约、缺的命题写明 |
+| 50% | 关键引理证出，或问题缩到有边界的有限剩余情形 |
+| 75% | 数学上闭合的完整草稿或完整反例，附可复算的计算证书，并经过一轮对抗式找错 |
+| 90% | 独立复核通过 |
+| 100% | 数学闭合、独立复核与终审通过、归属准确；能形式化的部分在 Lean 4 原题陈述下通过。缺 Lean 或带显式前提的在进度栏注明 |
+
+更细的口径与全部已完成题目的分档见[已完成题目总表](problems/claude-round10/solved-table.md)。
 
 ## 开放猜想上的部分结论
 
