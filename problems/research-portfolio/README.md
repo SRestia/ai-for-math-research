@@ -4,7 +4,7 @@
 
 ## 尚未完成的研究
 
-[Codex 与 Claude 的八条研究记录](unfinished-problems.md)收录 Kourovka 18.20、Croot–Lev 7.17、Alspach–Rosenfeld 棱柱、Newman 有符号分拆，以及 Kourovka 5.59、16.33、Boyer 五阶和积幻方和 OEIS A299322。每题都注明了当前证据及剩余问题。
+[Codex 与 Claude 的八条研究记录](unfinished-problems.md)收录 Kourovka 18.20、Croot–Lev 7.17、Alspach–Rosenfeld 棱柱、Newman 有符号分拆，以及 Kourovka 5.59、16.33、Boyer 五阶和积幻方和 OEIS A299322。每题都注明了当前证据及剩余问题。Claude 第十轮新增的 m_10(2,11)、五元码 [103,4,81]_5、22 阶极大正交拉丁方对和 Kourovka 17.78 列在同页末尾，材料在[第十轮目录](../claude-round10/README.md)。
 
 ## 按题找材料
 
