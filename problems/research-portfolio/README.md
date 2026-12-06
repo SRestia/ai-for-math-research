@@ -1,6 +1,6 @@
 # 研究总览 · 2026 年 12 月 6 日
 
-12 月 5 日发布了 **11.63** 的肯定证明，Lean 验证从列明的经典定理到原题的推导。12 月 4 日发布了三份覆盖 Kourovka 原题的解答。**9.71** 给出 Fomin 双传递群问题的反例。**18.105** 对每个素数给出 Wilson 所求的理想。**8.23** 用两个无限可解群给出 Kovács 问题的反例。此前，**Elizalde 6.2** 的单文件证明已通过本地运行的题库官方检查器。**Chen–Lin 6.2** 的原作者解出问题时已完成自己的 Lean 证明。本项目在不知情时独立得到同一结果，并自行编写、核验了另一份 Lean 证明。**Boyer #4b** 已由出资人公告解决，我们的数学论证和有限计算已归档，未得到具体方阵。其他赏金线保留到各自最后一个可核验的结论。[证明、归属与复算](proof-examples.md) · [Boyer 七题](boyer.md)
+12 月 6 日发布了 Ball 弧界表中 $m_9(2,11)=89$ 的证明及有限算术复算程序。12 月 5 日发布了 **11.63** 的肯定证明，Lean 验证从列明的经典定理到原题的推导。12 月 4 日发布了三份覆盖 Kourovka 原题的解答。**9.71** 给出 Fomin 双传递群问题的反例。**18.105** 对每个素数给出 Wilson 所求的理想。**8.23** 用两个无限可解群给出 Kovács 问题的反例。此前，**Elizalde 6.2** 的单文件证明已通过本地运行的题库官方检查器。**Chen–Lin 6.2** 的原作者解出问题时已完成自己的 Lean 证明。本项目在不知情时独立得到同一结果，并自行编写、核验了另一份 Lean 证明。**Boyer #4b** 已由出资人公告解决，我们的数学论证和有限计算已归档，未得到具体方阵。其他赏金线保留到各自最后一个可核验的结论。[证明、归属与复算](proof-examples.md) · [Boyer 七题](boyer.md)
 
 ## 尚未完成的研究
 
@@ -10,6 +10,7 @@
 
 | 研究线 | 本项目做到哪里 | 接手时读什么 |
 |---|---|---|
+| [Ball 弧界表 · 十一阶射影平面的最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11) | 89 点构造已知。本文排除 90 点，将最大值确定为 89，等价地确定三重阻塞集的最小基数为 44。 | [英文论文](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/paper/ball-m9.pdf) · [中文证明](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/docs/proof.zh.md) · [有限算术复算](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/BUILD.md) · [既有文献](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/verification/literature.md) |
 | [孙智伟猜想 5.1(ii)、(iii) · 截断 Jacobi 符号行列式](https://github.com/SRestia/sun-jacobi-determinant-5-1) | 当 n ≡ 3 (mod 4) 时，φ(n)/2 整除行列式；当 n ≡ 3 (mod 8) 时，商是整数平方。第 (i) 问由 Li–Yan 证明。 | [英文论文](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/paper/sun-5-1.pdf) · [中文证明](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/docs/proof.zh.md) · [原题两问的 Lean 定理](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/Sun51.lean) |
 | [孙智伟猜想 4.8(i) · 错排积和同余](https://github.com/SRestia/sun-permanent-4-8-i) | 对每个奇素数，无符号错排积和模 p 等于 $1-2(-1)^{(p-1)/2}$；并给出带不动点权的多项式公式。 | [英文论文](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/paper/sun-4-8-i.pdf) · [中文证明](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/docs/proof.zh.md) · [Lean 推导（两条显式文献前提）](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/Sun48.lean) |
 | Kourovka 11.63 | 在带挠单关系群中刻画与挠元生成子群交平凡的子群：它们都是自由群。 | [Zenodo 预印本](https://doi.org/10.5281/zenodo.24855517) · [英文稿](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/paper/moldavanskii-11-63.pdf) · [显式前提与核查](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/verification/review.md) |
