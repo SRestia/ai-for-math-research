@@ -160,7 +160,7 @@ Landman–Robertson 素数差（Quester 已证）；圆染色混合阈值（已�
 **模型调用**（见 `G:\Projects\Ai For Math\本机模型调用指南.md`；key 只在脚本里从 `.env` 读，绝不打印）：
 - GPT：`ops/gpt_api.py --prompt-file P --out O --job J --model gpt-6.2-astra --effort high|max [--web]`；独立复核或终审用 codex：`codex exec -s read-only --skip-git-repo-check -C <目录> -o <目录>/answer.md - < <目录>/request.md`。注意：codex 日志会回显请求原文，判断是否结束要匹配整行 `exit=N`。
 - Claude 无头会话：`ops/claude_api_session.py --prompt-file P --job J --out O --model claude-opus-5-5|claude-fable-5-2 --effort high --timeout-min N`。
-- **计费疑点（未解决）**：这个脚本确实用 `.env` 的 `ANTHROPIC_API_KEY`（实测 `apiKeySource: ANTHROPIC_API_KEY`），记账估算累计约 148 美元，但用户 Console 的 Shuo's Individual Org 只用了约 2 美元。这把 key 的组织 ID 是 `0e259442-56a6-4a9c-aa28-9583cd540566`，大概率是另一个组织。`ops/api_ledger.jsonl` 里的美元数是 Claude Code 按标价的估算，不是账单实扣。换 key 由用户做。
+- **计费疑点（未解决）**：这个脚本确实用 `.env` 的 `ANTHROPIC_API_KEY`（实测 `apiKeySource: ANTHROPIC_API_KEY`），记账估算累计约 148 美元，但用户 Console 的 Shuo's Individual Org 只用了约 2 美元。这把 key 的组织 ID 是 `0e259442-56a6-4a9c-aa28-9583cd540566`。12-06 用户截图核对：正是用户自己的组织，"另一个组织"的猜测作废；差额原因仍未查明（Console 统计延迟，或记账估算与实扣不符）。`ops/api_ledger.jsonl` 里的美元数是 Claude Code 按标价的估算，不是账单实扣。换 key 由用户做。
 
 ---
 
