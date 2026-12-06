@@ -1,0 +1,9 @@
+== conjugate invariance test (rows<->L symbols, cols<->M symbols)
+n=22 common_transversals=361 nodes=1259837065 time=73.8s cell_min=0 cell_max=361 zero_cells=84
+n=22 common_transversals=135 nodes=1253777582 time=71.9s cell_min=0 cell_max=135 zero_cells=84
+through(inf,inf)=361 through(inf,0)=135 total=3196
+n=22 options=3196
+root cell (0,8) with 119 options
+nodes=124699 time=4.5s
+NO_EXACT_COVER
+original list: 3196   conjugate list mapped back: 3196   equal: True

@@ -1,0 +1,76 @@
+=== t=10: nE=11, cap=7, enumerated u (pos-count 5..7) = 282744, valid (Z^10,Z^9,Z^8 = 0) = 264
+   type (6, 1, 1, 1, 1, 1)  K=30  count(ordered placements)=22
+   type (5, 2, 2, 1, 1)  K=24  count(ordered placements)=55
+   type (3, 3, 2, 2, 1)  K=16  count(ordered placements)=55
+   type (3, 3, 1, 1, 1, 1, 1)  K=12  count(ordered placements)=55
+   type (2, 2, 2, 2, 2, 1)  K=10  count(ordered placements)=22
+   type (3, 2, 2, 1, 1, 1, 1)  K=10  count(ordered placements)=55
+=== t=9: nE=12, cap=6, enumerated u (pos-count 5..7) = 504042, valid (Z^10,Z^9,Z^8 = 0) = 572
+   type (6, 2, 1, 1, 1, 1)  K=31  count(ordered placements)=110
+   type (6, 1, 1, 1, 1, 1, 1)  K=29  count(ordered placements)=110
+   type (4, 3, 2, 2, 1)  K=21  count(ordered placements)=110
+   type (3, 2, 2, 2, 2, 1)  K=13  count(ordered placements)=110
+   type (2, 2, 2, 2, 2, 2)  K=11  count(ordered placements)=22
+   type (2, 2, 2, 2, 2, 1, 1)  K=9  count(ordered placements)=110
+=== t=8: nE=13, cap=5, enumerated u (pos-count 5..7) = 744282, valid (Z^10,Z^9,Z^8 = 0) = 605
+   type (5, 5, 1, 1, 1)  K=38  count(ordered placements)=55
+   type (4, 4, 3, 1, 1)  K=28  count(ordered placements)=55
+   type (5, 2, 2, 2, 2)  K=26  count(ordered placements)=55
+   type (5, 3, 1, 1, 1, 1, 1)  K=24  count(ordered placements)=110
+   type (4, 3, 2, 2, 1, 1)  K=20  count(ordered placements)=110
+   type (3, 3, 3, 1, 1, 1, 1)  K=16  count(ordered placements)=55
+   type (3, 3, 2, 2, 1, 1, 1)  K=14  count(ordered placements)=110
+   type (3, 2, 2, 2, 2, 1, 1)  K=12  count(ordered placements)=55
+Newton vs full-poly cross-check on samples: OK
+
+##### t=10 claims
+part 7 present in some valid u: False
+heavy (part 6) types: Counter({(6, 1, 1, 1, 1, 1): 22})
+all heavy u have E=(Z-c)^11 - eps(Z-c)^6: True  #heavy ordered: 22
+heavy energies: [30]
+heavy: C4 (Z^7 coeff) values: [0]  C5 (Z^6 coeff) values: [1, 10]
+non-heavy energies achievable: [10, 12, 16, 24]  max: 24
+(5,3,1,1,1) present: False
+with C4=0 (Z^7 coeff 0): #valid 44  types: {(6, 1, 1, 1, 1, 1): 22, (2, 2, 2, 2, 2, 1): 22}
+  distinct-root counts: [6]
+  non-heavy contain 4 or 5: False
+  non-heavy energies: [10]  max: 10
+  h range from 264 <= 30h + maxNH(10-h), no C4: [4, 5, 6, 7, 8, 9, 10]
+  h range with C4 (h>=4 needed for C4==0): []
+  exact: h with 264 reachable (C4=0 energies): []
+
+##### t=9 claims
+heavy types (no barycenter): {(6, 2, 1, 1, 1, 1): 110, (6, 1, 1, 1, 1, 1, 1): 110}
+heavy energies: [29, 31]
+all heavy have form (8): True
+heavy with C1=0: count 20  all have u_0>=1: True  types: {(6, 1, 1, 1, 1, 1, 1): 10, (6, 2, 1, 1, 1, 1): 10}  u_0 values: [1, 2]
+non-heavy energies (no barycenter): [9, 11, 13, 21]  max: 21
+non-heavy types with K>=27: {}
+(5,4,1,1,1) present: False
+non-heavy with C1=0 energies: [9, 11, 13, 21]  u_0 values: [0, 1, 2, 3]
+  h with 267 <= 31h+27(9-h): [6, 7, 8, 9]
+  exact: h with 267 reachable (barycentric energies): [8, 9]
+  min N_0 heavy: 3  min N_0 non-heavy: 2  => min sum N_0 with h=6: 36 (needs 34 if O not in A)
+
+##### t=8 claims
+heavy (two 5s) types: {(5, 5, 1, 1, 1): 55}  energies: [38]
+singles after sending 5s to 0,1 (both orders): [(2, 6, 10)]
+heavy with C1=0: count 5  all of form 5 at +-w, 1 at 0,+-3w: True
+heavy with C1=0 E odd (all even-degree coeffs 0): True
+heavy M2 = sum u_s s^2 values (28w^2): [2, 6, 7, 8, 10]  w^2*6 values: [2, 6, 7, 8, 10]
+5 and 4 coexist in some valid u: False
+non-heavy energies (no barycenter): [12, 14, 16, 20, 24, 26, 28]  max: 28
+non-heavy types with K>=28: {(4, 4, 3, 1, 1): 55}
+non-heavy with C1=0 energies: [12, 14, 16, 20, 24, 26, 28]
+with C1=0 and C7=0: #valid 35  all symmetric u_s=u_-s: True
+  types: {(5, 5, 1, 1, 1): 5, (3, 3, 2, 2, 1, 1, 1): 10, (3, 3, 3, 1, 1, 1, 1): 5, (4, 4, 3, 1, 1): 5, (3, 2, 2, 2, 2, 1, 1): 5, (5, 2, 2, 2, 2): 5}
+  non-heavy u_0=1: #=10 energies [14] max 14
+  non-heavy u_0=3: #=15 energies [12, 16, 28] max 28
+  non-heavy u_0=5: #=5 energies [26] max 26
+  u_0 values present: [1, 3, 5]
+  u_0=3 and Z^11 coeff (=-Q) zero: count 0 []
+  u_0=3 and p_2=0: count 0
+  u_0=3: (pairs, energy) set: [(2, 28), (3, 12), (3, 16)]
+  u_0=5: max nonzero-position part: 2
+  u_0=3: max nonzero-position part: 4
+  exact (j,p,h) with inner energy 270 reachable [no h>=4 assumption]: [(2, 1, 5)]

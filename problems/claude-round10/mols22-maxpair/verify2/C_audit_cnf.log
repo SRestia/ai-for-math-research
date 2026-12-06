@@ -1,0 +1,17 @@
+L,M Latin: True  orthogonal: True
+transversal list sha256: a0e4c16ac7b0bf5e8b6d2b0a9138a002d2ceaae1023e23c89114a42c55e20ed9
+transversal lines: 3196
+interp rc: valid common transversals = 3196 / 3196
+interp cr: valid common transversals = 23 / 3196
+distinct: 3196  sorted lexicographically: False
+cells: 484  per-cell count min/max: 119 361
+expected: cover clauses 484  binary exclusions 3144378  total 3144862
+header: ['p', 'cnf', '3196', '3144862']
+parsed clauses: 3144862  cover-like(all positive): 484  neg-binary: 3144378  other: 0
+vars used min/max/count: 1 3196 3196  header vars: 3196
+dup cover clauses: 0  dup binary: 0
+repeated literal in a cover clause: 0  tautology/self binary: 0
+cover: missing 0  extra 0
+binary: missing 0  extra 0
+cover clause k == cell (k//22, k%22) row-major: True
+AUDIT RESULT: PASS

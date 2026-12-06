@@ -1,0 +1,29 @@
+r=0: 264 placements, 6 types
+    (6, 1, 1, 1, 1, 1) K= 30 placements= 22
+    (5, 2, 2, 1, 1) K= 24 placements= 55
+    (3, 3, 2, 2, 1) K= 16 placements= 55
+    (3, 3, 1, 1, 1, 1, 1) K= 12 placements= 55
+    (2, 2, 2, 2, 2, 1) K= 10 placements= 22
+    (3, 2, 2, 1, 1, 1, 1) K= 10 placements= 55
+   matches claimed table: True
+r=1: 572 placements, 6 types
+    (6, 2, 1, 1, 1, 1) K= 31 placements= 110
+    (6, 1, 1, 1, 1, 1, 1) K= 29 placements= 110
+    (4, 3, 2, 2, 1) K= 21 placements= 110
+    (3, 2, 2, 2, 2, 1) K= 13 placements= 110
+    (2, 2, 2, 2, 2, 2) K= 11 placements= 22
+    (2, 2, 2, 2, 2, 1, 1) K= 9 placements= 110
+   matches claimed table: True
+r=2: 605 placements, 8 types
+    (5, 5, 1, 1, 1) K= 38 placements= 55
+    (4, 4, 3, 1, 1) K= 28 placements= 55
+    (5, 2, 2, 2, 2) K= 26 placements= 55
+    (5, 3, 1, 1, 1, 1, 1) K= 24 placements= 110
+    (4, 3, 2, 2, 1, 1) K= 20 placements= 110
+    (3, 3, 3, 1, 1, 1, 1) K= 16 placements= 55
+    (3, 3, 2, 2, 1, 1, 1) K= 14 placements= 110
+    (3, 2, 2, 2, 2, 1, 1) K= 12 placements= 55
+   matches claimed table: True
+r=0 unrestricted (parts<=10, any #parts): [(6, 1, 1, 1, 1, 1), (5, 2, 2, 1, 1), (3, 2, 2, 1, 1, 1, 1), (3, 3, 1, 1, 1, 1, 1), (3, 3, 2, 2, 1), (2, 2, 2, 2, 2, 1), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)]
+r=1 unrestricted (parts<=10, any #parts): [(7, 1, 1, 1, 1, 1), (6, 1, 1, 1, 1, 1, 1), (6, 2, 1, 1, 1, 1), (4, 3, 2, 2, 1), (3, 2, 2, 2, 2, 1), (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (2, 2, 2, 2, 2, 1, 1), (2, 2, 2, 2, 2, 2)]
+r=2 unrestricted (parts<=10, any #parts): [(7, 2, 2, 1, 1), (5, 2, 2, 2, 2), (5, 3, 1, 1, 1, 1, 1), (5, 5, 1, 1, 1), (4, 3, 2, 2, 1, 1), (4, 4, 3, 1, 1), (3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), (3, 2, 2, 2, 2, 1, 1), (3, 3, 2, 2, 1, 1, 1), (3, 3, 3, 1, 1, 1, 1), (2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1)]

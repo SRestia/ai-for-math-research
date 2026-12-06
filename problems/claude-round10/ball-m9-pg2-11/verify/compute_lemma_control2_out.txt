@@ -1,0 +1,4 @@
+N=42: tries 31, coverings found 25, condition holds in 25; (maxcov,maxmult,#distinct) sample [(14, 2, 39), (15, 2, 38), (15, 2, 38), (16, 2, 37)]
+N=46: tries 25, coverings found 25, condition holds in 25; (maxcov,maxmult,#distinct) sample [(13, 2, 45), (13, 2, 45), (13, 2, 45), (14, 2, 44)]
+N=50: tries 25, coverings found 25, condition holds in 25; (maxcov,maxmult,#distinct) sample [(9, 2, 49), (10, 2, 49), (12, 2, 47), (13, 2, 49)]
+N=60: tries 25, coverings found 25, condition holds in 25; (maxcov,maxmult,#distinct) sample [(12, 2, 55), (12, 3, 55), (11, 2, 55), (12, 2, 53)]

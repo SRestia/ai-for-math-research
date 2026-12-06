@@ -1,0 +1,2 @@
+ctrans2: n=22 common_transversals=3196 nodes=9463479672 time=1174.1s
+CTRANS2 LIST == CTRANS LIST

@@ -1,0 +1,968 @@
+21 0 0 | trivial | listed=0 | cnf_sha256=4d42ad5c911b510e89eec4ffdea061ae3e1675bd3ddff2d5a639a76a87a838e5 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 0 1 | nontrivial | listed=2 | cnf_sha256=22e17fadba7b8059b45689b59eaf4948dc378fd4183638d3c9435928bd8acb30 | nodes=1380399 lemmas=685839 full=2 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 488354 of 685840 lemmas in core ; 0 RAT lemmas in core; 101512 redundant literals in core lemmas | gen=2.2s check=64.2s
+21 0 2 | nontrivial | listed=1 | cnf_sha256=78aba425af64902ab36627f63db434c3fbd6027441b4d14fefa1195620d2e1ff | nodes=1230570 lemmas=611438 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 435644 of 611439 lemmas in core ; 0 RAT lemmas in core; 86217 redundant literals in core lemmas | gen=1.8s check=42.1s
+21 0 3 | trivial | listed=0 | cnf_sha256=03d839d194504a3ff8d16a1d4f04860b3091b61c267fb5b8380f6c1ebf65cc78 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 0 4 | nontrivial | listed=1 | cnf_sha256=bafa0d3afda71b4162a13a73ed497cf28ccada5ed18e89185bc03093a8c445d0 | nodes=1359041 lemmas=675814 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 482510 of 675815 lemmas in core ; 0 RAT lemmas in core; 101062 redundant literals in core lemmas | gen=2.3s check=63.7s
+21 0 5 | trivial | listed=0 | cnf_sha256=bc66e6d69da1d8aa4885182c5f70bb35acee68ad8c9290b343a5f0f2f2a64608 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 0 6 | nontrivial | listed=2 | cnf_sha256=f44944db6d5e39763b88beba8b1726b19c984b348e2f6cb32e05ed6f16c635cf | nodes=1400092 lemmas=697566 full=2 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 496717 of 697567 lemmas in core ; 0 RAT lemmas in core; 100957 redundant literals in core lemmas | gen=2.3s check=56.0s
+21 0 7 | nontrivial | listed=0 | cnf_sha256=5f7ced0cac0f6907596ed62400de3b09c2bbda0b0f86c3f187002323cae211e4 | nodes=1440867 lemmas=717092 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 510999 of 717093 lemmas in core ; 0 RAT lemmas in core; 108404 redundant literals in core lemmas | gen=2.3s check=58.0s
+21 0 8 | nontrivial | listed=1 | cnf_sha256=4847add4798c524fd744c58175a1ff4210122d9b0da5dd238069737fb979b9b1 | nodes=1392824 lemmas=693691 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 495492 of 693692 lemmas in core ; 0 RAT lemmas in core; 101360 redundant literals in core lemmas | gen=2.3s check=77.7s
+21 0 9 | nontrivial | listed=3 | cnf_sha256=b7c18be3406e46d6960b2d9203d7c2736a90956927d6fd23735757f2553ed148 | nodes=1367540 lemmas=680148 full=3 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 484757 of 680149 lemmas in core ; 0 RAT lemmas in core; 104890 redundant literals in core lemmas | gen=2.2s check=36.9s
+21 0 10 | nontrivial | listed=1 | cnf_sha256=59bae2cf2a08728ecf2bae8869a77934b2972551fd9ecf4e6d7b010c81ec0153 | nodes=1367923 lemmas=680300 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 484563 of 680301 lemmas in core ; 0 RAT lemmas in core; 98081 redundant literals in core lemmas | gen=2.4s check=46.9s
+21 0 11 | nontrivial | listed=3 | cnf_sha256=af04c467511f9c71d3630d1dfbd6cd1fe8829578148bd94346392f271068cd5f | nodes=1430219 lemmas=711513 full=3 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 506985 of 711514 lemmas in core ; 0 RAT lemmas in core; 107652 redundant literals in core lemmas | gen=3.8s check=42.3s
+21 0 12 | trivial | listed=0 | cnf_sha256=7814ff708550e1345c47fa738e83bc288f41211818e38bd863f6df9eacc6ec48 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 0 13 | nontrivial | listed=2 | cnf_sha256=81e9d62c402eb8ca37a60546510533179524d6d416cdccf0c11a6f8fa6fe52ae | nodes=1360909 lemmas=677119 full=2 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 482189 of 677120 lemmas in core ; 0 RAT lemmas in core; 97465 redundant literals in core lemmas | gen=2.3s check=38.4s
+21 0 14 | nontrivial | listed=0 | cnf_sha256=409b6fec689eaab8f6d9d238623fca6f7eeb88191b39f7f3f8c298b8a0dd060a | nodes=1340925 lemmas=666763 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 475177 of 666764 lemmas in core ; 0 RAT lemmas in core; 102197 redundant literals in core lemmas | gen=2.0s check=83.6s
+21 0 15 | nontrivial | listed=0 | cnf_sha256=af2ea04be43bfbb53406503034f4237ab1e229f843278af6799bdaa68819b2c3 | nodes=1450326 lemmas=721678 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 513697 of 721679 lemmas in core ; 0 RAT lemmas in core; 104119 redundant literals in core lemmas | gen=2.0s check=57.7s
+21 0 16 | nontrivial | listed=0 | cnf_sha256=7161e85ac9fdcfa0c68b1172904d8c219a050466a54b98daad5a911644ee5559 | nodes=1343783 lemmas=667924 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 474981 of 667925 lemmas in core ; 0 RAT lemmas in core; 97192 redundant literals in core lemmas | gen=2.7s check=97.0s
+21 0 17 | nontrivial | listed=4 | cnf_sha256=97034d36890b4d80f4784773d91719df33e74a3ce5ad6356a4b7b4a2e34d25f4 | nodes=1324045 lemmas=659164 full=4 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 469696 of 659165 lemmas in core ; 0 RAT lemmas in core; 95092 redundant literals in core lemmas | gen=2.2s check=48.0s
+21 0 18 | nontrivial | listed=0 | cnf_sha256=db3b9457e4f79155baabe2cd95c693c4ea95dab1b8c70804da60f6803c2b5b66 | nodes=1316962 lemmas=654977 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 466197 of 654978 lemmas in core ; 0 RAT lemmas in core; 93046 redundant literals in core lemmas | gen=1.9s check=91.7s
+21 0 19 | nontrivial | listed=0 | cnf_sha256=f523a9788c3a02be048000f8d8d2d6bd086d5ed087f1a1697acd9a9f22275d1d | nodes=1381206 lemmas=687046 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 489239 of 687047 lemmas in core ; 0 RAT lemmas in core; 97211 redundant literals in core lemmas | gen=4.7s check=80.4s
+21 0 20 | nontrivial | listed=0 | cnf_sha256=8e76f345a0c6cef6d08162cdfa0c0cc9b07a8958cb2d9b0d23d61f247f05e4ca | nodes=1375492 lemmas=683982 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 487301 of 683983 lemmas in core ; 0 RAT lemmas in core; 94518 redundant literals in core lemmas | gen=5.3s check=81.8s
+21 0 21 | trivial | listed=0 | cnf_sha256=b6f69f1c8c8bc176dfb7ccafa943be652573cf7b62584d769ae5c7686f0e28ab | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 1 0 | trivial | listed=0 | cnf_sha256=3414255f9f9a6b810a9f3cf960b04e657586f6b80ab14599b3e5b91b5a439d6a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 1 1 | trivial | listed=0 | cnf_sha256=bde4ccf90af1ffe17ba530efb17a8abcc447d5cbae465cdcaa74c9730984afe0 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 1 2 | nontrivial | listed=4 | cnf_sha256=c831953808c600a2d97dc1f21fb2b12b4ef0922a5cca289cc2e8f6a1117f714d | nodes=1424216 lemmas=708263 full=4 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 505370 of 708264 lemmas in core ; 0 RAT lemmas in core; 102036 redundant literals in core lemmas | gen=3.0s check=57.3s
+21 1 3 | trivial | listed=0 | cnf_sha256=5ac414ee1354c15fd2d158e05f0dd0180a27514a0bbaab2d27c029f419115529 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 1 4 | nontrivial | listed=1 | cnf_sha256=1260275c355a463f911afe171d0b78350ed0782cf62c112567e1b2ad1d9c5d85 | nodes=1501052 lemmas=747386 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 532416 of 747387 lemmas in core ; 0 RAT lemmas in core; 105148 redundant literals in core lemmas | gen=2.5s check=64.4s
+21 1 5 | nontrivial | listed=1 | cnf_sha256=ac6133a739b2e7a34cd3c9602cb10320d32be1a52481c3a1562221cb9128cc1d | nodes=1479056 lemmas=736284 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 524801 of 736285 lemmas in core ; 0 RAT lemmas in core; 105000 redundant literals in core lemmas | gen=4.2s check=53.1s
+21 1 6 | nontrivial | listed=1 | cnf_sha256=cf36b4b9383a4e0cdc4ccc0d824ebdf0342b3bbc9e2dc01cf8fe55cc8d4b83c6 | nodes=1430051 lemmas=711212 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 506798 of 711213 lemmas in core ; 0 RAT lemmas in core; 100728 redundant literals in core lemmas | gen=2.7s check=54.4s
+21 1 7 | trivial | listed=0 | cnf_sha256=e93980b703e3dbfa66a6f927c6a5d354f6bfb1fb0a56837a5949839d12ff4364 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 1 8 | nontrivial | listed=0 | cnf_sha256=c8cf8792d920dfef38659d33ee5f5a1677e771275e0571a214f288705f474720 | nodes=1338743 lemmas=666233 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 474679 of 666234 lemmas in core ; 0 RAT lemmas in core; 96795 redundant literals in core lemmas | gen=1.8s check=76.5s
+21 1 9 | nontrivial | listed=1 | cnf_sha256=11597a25b5e5bd582fdcdc198724b9c44ba0698803d70450c9815af3a1327345 | nodes=1491947 lemmas=742738 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 529109 of 742739 lemmas in core ; 0 RAT lemmas in core; 109437 redundant literals in core lemmas | gen=2.7s check=56.9s
+21 1 10 | nontrivial | listed=4 | cnf_sha256=04f1b12c0f2e361016242e1468e1646a80794377eff56b0475bd279318287934 | nodes=1452793 lemmas=723490 full=4 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 515768 of 723491 lemmas in core ; 0 RAT lemmas in core; 101019 redundant literals in core lemmas | gen=3.6s check=73.7s
+21 1 11 | nontrivial | listed=1 | cnf_sha256=411a54b74eda62f4021993bb322dc33f91fe25f51d0aa988be76e2ca348754bf | nodes=1420387 lemmas=706868 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 503858 of 706869 lemmas in core ; 0 RAT lemmas in core; 103184 redundant literals in core lemmas | gen=2.9s check=55.3s
+21 1 12 | nontrivial | listed=3 | cnf_sha256=1678d432afd154724238a61e32be6395e3e49af031f25ef4c32211050e9ecc6f | nodes=1385686 lemmas=689102 full=3 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 490913 of 689103 lemmas in core ; 0 RAT lemmas in core; 95277 redundant literals in core lemmas | gen=4.1s check=52.2s
+21 1 13 | nontrivial | listed=0 | cnf_sha256=8c7e8a7d725cd33e09bed39c4c68a48a47a0cf72603d1601d7147a59a190a7ab | nodes=1449951 lemmas=722280 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 515477 of 722281 lemmas in core ; 0 RAT lemmas in core; 106327 redundant literals in core lemmas | gen=0.8s check=43.7s
+21 1 14 | nontrivial | listed=2 | cnf_sha256=2dce4b30ca3ebaa62b730670fb61ff5021ac54ce1479d6a759f31a11feae22ed | nodes=1489249 lemmas=741919 full=2 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 528694 of 741920 lemmas in core ; 0 RAT lemmas in core; 110185 redundant literals in core lemmas | gen=2.9s check=56.6s
+21 1 15 | nontrivial | listed=1 | cnf_sha256=a5231279ffe6f22a13a8aad8156125376e04f17ad89c02eb3c30ccf266054104 | nodes=1401104 lemmas=697021 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 496710 of 697022 lemmas in core ; 0 RAT lemmas in core; 98115 redundant literals in core lemmas | gen=2.7s check=48.5s
+21 1 16 | nontrivial | listed=1 | cnf_sha256=e2bf19c8be9da07cb957d4cd3b6d30132a73f61f4dda98b5205d559cb0202c33 | nodes=1351437 lemmas=672132 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 478773 of 672133 lemmas in core ; 0 RAT lemmas in core; 96908 redundant literals in core lemmas | gen=2.2s check=43.8s
+21 1 17 | nontrivial | listed=1 | cnf_sha256=57cedcb60bb878d2f599e5037269e9afb8a33221868d579789bdabaec7b4b3fa | nodes=1352323 lemmas=672946 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 479379 of 672947 lemmas in core ; 0 RAT lemmas in core; 94639 redundant literals in core lemmas | gen=2.3s check=46.8s
+21 1 18 | nontrivial | listed=1 | cnf_sha256=556b7f0e8332a292ef0ae4b35f52affc97190c63bea1ae819e12ccf265074eec | nodes=1423962 lemmas=708149 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 504613 of 708150 lemmas in core ; 0 RAT lemmas in core; 104356 redundant literals in core lemmas | gen=2.1s check=53.7s
+21 1 19 | trivial | listed=0 | cnf_sha256=082aa89839b4421c81433a0cc7df75426730810b91847b43221531bd76ce38e0 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 1 20 | nontrivial | listed=0 | cnf_sha256=bbb6329a00c7e16e7b89658927b89d2ba162fb86a3dfb917f04d5122ede25b68 | nodes=1349515 lemmas=671234 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 478632 of 671235 lemmas in core ; 0 RAT lemmas in core; 96359 redundant literals in core lemmas | gen=1.8s check=73.1s
+21 1 21 | trivial | listed=0 | cnf_sha256=58fbb44335399816813da42137e8511ee5ad15022dfa7b5183ce821ea8c61b14 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 0 | trivial | listed=0 | cnf_sha256=ca8ca59918978d30f1591c4285acc41191d1c5b5c61d5b80ac5b369a76338661 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 1 | trivial | listed=0 | cnf_sha256=3c1141e0c7a2fde6f0dcd00bdcab25599c97d4414d2f45b6c4070099fb727c70 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 2 | trivial | listed=0 | cnf_sha256=d8757921d7241ad62b89d1952d5eafe778c2a5f32021287e22eecd78fac809c8 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 3 | trivial | listed=0 | cnf_sha256=70034b00d81f98e14e4a8d85f8acd7453425f7bdff34df03bb62145debe2bb5f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 4 | trivial | listed=0 | cnf_sha256=1836db18f7cfb380d25e02de1d13e9dbfc9145348f91906ee5eaa204d08c3770 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 5 | trivial | listed=0 | cnf_sha256=c7736050dc98e5c74a7c52db9d0ab891da30aa16b2ead98764e3cdd6d83c4626 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 6 | trivial | listed=0 | cnf_sha256=ed68836134258b08b35fad659fabb117f3b36c1bf72284f8ab12975844cc9ea0 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 7 | trivial | listed=0 | cnf_sha256=4c9cc387308591142d73b74cc3ab33ece1a8b2072636eecee9132f5ab1bae013 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 8 | trivial | listed=0 | cnf_sha256=becade0539f5e4eb887d3c5d1f797d5ba2d50cb9a1205d62ee01b2e7b36b2c62 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 9 | trivial | listed=0 | cnf_sha256=76c287f8281391856662bb60f6814d4037d2c306eb2774064bd0b0d8662aaa90 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+21 2 10 | trivial | listed=0 | cnf_sha256=c8466177e32d64497fac97d9c7cfb08b24b5ec74b4f6f5dea279b7ff73a38ca0 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 11 | trivial | listed=0 | cnf_sha256=b7858759f0e548764423c4fa17a5a717f2e0ea4e2ee1192488f8fd0bf814e51e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 12 | trivial | listed=0 | cnf_sha256=61a62be186514b2d6240807cfcdd5cab5c189e968c00687cf977af423acb30b3 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 13 | trivial | listed=0 | cnf_sha256=47988d1a503035386fe38ab4b0730025d15872080b8b9e66cb53eb08ff4356f3 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 14 | trivial | listed=0 | cnf_sha256=02f57a184ea7debeaf44dc529497feaa1eb66ff42382234d1f316d902d15575a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 15 | trivial | listed=0 | cnf_sha256=df6ff5a07d174c0458387e3c5faa1bc44a9d8c270bdf4112ffff477fde5d5003 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+21 2 16 | trivial | listed=0 | cnf_sha256=a4b184d5d6c25206d69a53db2cf12bf8f53bfbf853ba53d8153ad4c1114a3a57 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 17 | trivial | listed=0 | cnf_sha256=0d4d7ab5f54175c8dae1de6f70f03c025632d6ac1cad3fe6a9e507277963e8d2 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 18 | trivial | listed=0 | cnf_sha256=1a2e385323b800a06dfbc7717299c95ac91938fc7e7a3a56e848e764d4ad55b3 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 19 | trivial | listed=0 | cnf_sha256=156f5e515e6fe643a3817a27516f3fa02f6904d1c54e0e735324067bca9d5c97 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 2 20 | trivial | listed=0 | cnf_sha256=f24367df46dd1b4bac216f5d1c088fb3fc6b62b6736c331f077d0ace11508bd7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 2 21 | trivial | listed=0 | cnf_sha256=3f38bc05017e4f91b9b036d61aea17b05431f6ac69c2a0ca3cd813db2de815f1 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 3 0 | trivial | listed=0 | cnf_sha256=d97b611f7aeda39d63de8f4198bcbea128d0888c0ef6f09ff44cd1049edd90f6 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 3 1 | nontrivial | listed=0 | cnf_sha256=8bd027cfab135fe3f3a19a72781b803b5cb6311c6d6bccada27b80d5705386ec | nodes=1438501 lemmas=715681 full=0 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 510013 of 715682 lemmas in core ; 0 RAT lemmas in core; 104601 redundant literals in core lemmas | gen=1.9s check=76.3s
+21 3 2 | nontrivial | listed=1 | cnf_sha256=61245c2f7a82487abdaadf66f0d49c6c7ed7a0888e318549808a98095a400967 | nodes=1273037 lemmas=633105 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 450881 of 633106 lemmas in core ; 0 RAT lemmas in core; 94757 redundant literals in core lemmas | gen=1.8s check=73.8s
+21 3 3 | trivial | listed=0 | cnf_sha256=89e596edecf7b77ae8d861b4c22903889515c314ab2ce68f53f1ccb33cb0807e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 3 4 | nontrivial | listed=5 | cnf_sha256=8a6c37e4d16113dd9ffb1907201ddeaa6df161c90febf765ae8030d6e94186a0 | nodes=1270041 lemmas=631710 full=5 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 450244 of 631711 lemmas in core ; 0 RAT lemmas in core; 94148 redundant literals in core lemmas | gen=1.7s check=71.5s
+21 3 5 | nontrivial | listed=2 | cnf_sha256=ff7c2390d5ff2b3dac64498b06142ead93844e01621499debe101df1e797a21b | nodes=1350674 lemmas=671608 full=2 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 478736 of 671609 lemmas in core ; 0 RAT lemmas in core; 97068 redundant literals in core lemmas | gen=3.8s check=85.8s
+21 3 6 | nontrivial | listed=1 | PENDING
+21 3 7 | nontrivial | listed=1 | cnf_sha256=81555e280385a6fef6e8962557b99784d2befe87b194c651a67e7e8e8b3e2bf1 | nodes=1401692 lemmas=697392 full=1 trivial=0 | drat-trim: s VERIFIED exit=0 | core: 497721 of 697393 lemmas in core ; 0 RAT lemmas in core; 95498 redundant literals in core lemmas | gen=2.7s check=78.4s
+21 3 8 | nontrivial | listed=0 | PENDING
+21 3 9 | nontrivial | listed=2 | PENDING
+21 3 10 | nontrivial | listed=2 | PENDING
+21 3 11 | nontrivial | listed=4 | PENDING
+21 3 12 | nontrivial | listed=0 | PENDING
+21 3 13 | trivial | listed=0 | cnf_sha256=fb462dfd569fe29dd014f86eed0fffa0d6a9067c3c12ec4eb8d32bbe9538ac9f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 3 14 | nontrivial | listed=0 | PENDING
+21 3 15 | nontrivial | listed=0 | PENDING
+21 3 16 | nontrivial | listed=2 | PENDING
+21 3 17 | trivial | listed=0 | cnf_sha256=9b6188fac825d91452c13f4c178fd5b576870fc610172500484a0ef3ec89b000 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 3 18 | nontrivial | listed=0 | PENDING
+21 3 19 | nontrivial | listed=1 | PENDING
+21 3 20 | nontrivial | listed=0 | PENDING
+21 3 21 | trivial | listed=0 | cnf_sha256=8c1c7c7377698a82cda20e1440c615963f7e5073d61d33785de4babab0fb0f91 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 4 0 | trivial | listed=0 | cnf_sha256=0efc9772c86d08bd239d1c071fa954e1f7a955f746a871190485d21b0c740a3b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 4 1 | nontrivial | listed=1 | PENDING
+21 4 2 | nontrivial | listed=3 | PENDING
+21 4 3 | trivial | listed=0 | cnf_sha256=a76438e82d6fc3febec95238d2569ca9fc95a3d98ee31ee76970a83ef7f72ec3 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+21 4 4 | trivial | listed=0 | cnf_sha256=708d35e2f2b6c863a1830b3b274e4ae800ed04d283b1f795b41bfa04ac63a820 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 4 5 | nontrivial | listed=8 | PENDING
+21 4 6 | nontrivial | listed=0 | PENDING
+21 4 7 | nontrivial | listed=2 | PENDING
+21 4 8 | nontrivial | listed=3 | PENDING
+21 4 9 | nontrivial | listed=1 | PENDING
+21 4 10 | nontrivial | listed=0 | PENDING
+21 4 11 | trivial | listed=0 | cnf_sha256=7006ac10ad0d8416a73b57725242de4ced532ac66869cd68d004f7a04415d2cf | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+21 4 12 | nontrivial | listed=2 | PENDING
+21 4 13 | nontrivial | listed=1 | PENDING
+21 4 14 | nontrivial | listed=4 | PENDING
+21 4 15 | nontrivial | listed=1 | PENDING
+21 4 16 | trivial | listed=0 | cnf_sha256=7988cf4fb6eda2377ffca535507d6fd864e3546e218e9652b4621796c5301f5c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 4 17 | nontrivial | listed=2 | PENDING
+21 4 18 | nontrivial | listed=1 | PENDING
+21 4 19 | nontrivial | listed=1 | PENDING
+21 4 20 | nontrivial | listed=3 | PENDING
+21 4 21 | trivial | listed=0 | cnf_sha256=903c6cd784144cfeea3754a66c13a33f4d1b206d5ff9a80923126b332a7a8d13 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 5 0 | trivial | listed=0 | cnf_sha256=d70599bfab28007529e6e01f30360ffa7718794566c52551c89e04daa017b46d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 5 1 | nontrivial | listed=1 | PENDING
+21 5 2 | nontrivial | listed=1 | PENDING
+21 5 3 | trivial | listed=0 | cnf_sha256=258550100e46dbfaaa33be13ec8c62b42c3ecd8996d0a6f063fd39cec35cc849 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 5 4 | nontrivial | listed=0 | PENDING
+21 5 5 | trivial | listed=0 | cnf_sha256=16cda6a4ec5f7fc968ddea6bdd81c63f9fbde511015c342bbb4950b030d1b072 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 5 6 | nontrivial | listed=1 | PENDING
+21 5 7 | nontrivial | listed=0 | PENDING
+21 5 8 | nontrivial | listed=1 | PENDING
+21 5 9 | nontrivial | listed=3 | PENDING
+21 5 10 | nontrivial | listed=0 | PENDING
+21 5 11 | nontrivial | listed=2 | PENDING
+21 5 12 | nontrivial | listed=0 | PENDING
+21 5 13 | nontrivial | listed=1 | PENDING
+21 5 14 | trivial | listed=0 | cnf_sha256=4a56f72654435bca87f6ed9d45a89e3a92e68c28b4e1909921bc48a141a3be08 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=-1.3s
+21 5 15 | nontrivial | listed=1 | PENDING
+21 5 16 | nontrivial | listed=1 | PENDING
+21 5 17 | nontrivial | listed=0 | PENDING
+21 5 18 | nontrivial | listed=1 | PENDING
+21 5 19 | trivial | listed=0 | cnf_sha256=0b7d7a90616beffacfea92bdf1a3131644c79046c389f4ff3c1a6e58d7d9a236 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 5 20 | nontrivial | listed=1 | PENDING
+21 5 21 | trivial | listed=0 | cnf_sha256=fd00f73fe3662029c5ee2871d690103b9ae754cac80b9013ae2bb402dfc9d4c4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 6 0 | trivial | listed=0 | cnf_sha256=1449509c42e358e7dff8965061dd5a30e407d6503e427555ca49bb838f74e77d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 6 1 | nontrivial | listed=2 | PENDING
+21 6 2 | nontrivial | listed=1 | PENDING
+21 6 3 | trivial | listed=0 | cnf_sha256=3f84b74b15946c645a4dbe098a3ed2997bcdbb61861f3aa4f5180198c1357231 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 6 4 | nontrivial | listed=3 | PENDING
+21 6 5 | nontrivial | listed=0 | PENDING
+21 6 6 | trivial | listed=0 | cnf_sha256=f5a980c88d1a5a61fec9fd24d692b922eeef86ce6e3e809a1adcb2e3404b9db7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 6 7 | nontrivial | listed=2 | PENDING
+21 6 8 | nontrivial | listed=0 | PENDING
+21 6 9 | nontrivial | listed=1 | PENDING
+21 6 10 | nontrivial | listed=2 | PENDING
+21 6 11 | nontrivial | listed=3 | PENDING
+21 6 12 | nontrivial | listed=0 | PENDING
+21 6 13 | nontrivial | listed=0 | PENDING
+21 6 14 | trivial | listed=0 | cnf_sha256=2faa2aa505fb45357b45bc0a714e54991988ec708439b8107d213dff9072cbca | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 6 15 | nontrivial | listed=1 | PENDING
+21 6 16 | nontrivial | listed=1 | PENDING
+21 6 17 | nontrivial | listed=1 | PENDING
+21 6 18 | nontrivial | listed=3 | PENDING
+21 6 19 | nontrivial | listed=1 | PENDING
+21 6 20 | nontrivial | listed=0 | PENDING
+21 6 21 | trivial | listed=0 | cnf_sha256=f433dbe4ef8b6669e20a59cb902c676b166fac5d1fb559624c9af07c798baf7e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 7 0 | trivial | listed=0 | cnf_sha256=0395f792e20fba3eba6bcbaccc5cb21594191d5f4e6d686979980fad3e107565 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.3s
+21 7 1 | nontrivial | listed=0 | PENDING
+21 7 2 | nontrivial | listed=2 | PENDING
+21 7 3 | trivial | listed=0 | cnf_sha256=2a2b373e258f9c974e835d6ace20de0c7b548498072acbe50ef00a51a66a76fb | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+21 7 4 | nontrivial | listed=0 | PENDING
+21 7 5 | nontrivial | listed=4 | PENDING
+21 7 6 | trivial | listed=0 | cnf_sha256=7f1ab2f58d4cb40beb6614122ece73f9926f0c039c7e90ab11be38e77e4b2b6e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+21 7 7 | trivial | listed=0 | cnf_sha256=e1fecdbc3c84961c1e62ce1468a4ba9cf6bebd6307d5b549ec23a9485c608eeb | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 7 8 | nontrivial | listed=3 | PENDING
+21 7 9 | nontrivial | listed=1 | PENDING
+21 7 10 | nontrivial | listed=1 | PENDING
+21 7 11 | nontrivial | listed=1 | PENDING
+21 7 12 | nontrivial | listed=0 | PENDING
+21 7 13 | nontrivial | listed=0 | PENDING
+21 7 14 | nontrivial | listed=0 | PENDING
+21 7 15 | nontrivial | listed=0 | PENDING
+21 7 16 | nontrivial | listed=1 | PENDING
+21 7 17 | nontrivial | listed=1 | PENDING
+21 7 18 | trivial | listed=0 | cnf_sha256=fe96e235d533550bc4d06101eb7288b529642715277b13be27073a3a98cbad65 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 7 19 | nontrivial | listed=1 | PENDING
+21 7 20 | nontrivial | listed=3 | PENDING
+21 7 21 | trivial | listed=0 | cnf_sha256=4ae51113a7cd38725998431a9d7bbbfc6659e287ed96916b25ab36f64dc75695 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.2s
+21 8 0 | trivial | listed=0 | cnf_sha256=d3280ac30b0d55613083ef03af53faa418ad1bf23f7a81fa8d2f7bf23041780e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.3s
+21 8 1 | nontrivial | listed=1 | PENDING
+21 8 2 | nontrivial | listed=1 | PENDING
+21 8 3 | trivial | listed=0 | cnf_sha256=a1d4583c08aeb9d5600a7389b447bac7ff73561d61e75b2bf335364dde35f744 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 8 4 | nontrivial | listed=2 | PENDING
+21 8 5 | nontrivial | listed=1 | PENDING
+21 8 6 | nontrivial | listed=0 | PENDING
+21 8 7 | nontrivial | listed=0 | PENDING
+21 8 8 | trivial | listed=0 | cnf_sha256=9048f0ed9f005baefa5210ba64ae11d43c8c55fedd16816458b94fb700675020 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.3s
+21 8 9 | nontrivial | listed=2 | PENDING
+21 8 10 | trivial | listed=0 | cnf_sha256=69c2f2c0f01bed099613d7e8acb9dbe6549a461894fe9ad8a685f98eb922e179 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 8 11 | nontrivial | listed=0 | PENDING
+21 8 12 | nontrivial | listed=6 | PENDING
+21 8 13 | nontrivial | listed=3 | PENDING
+21 8 14 | nontrivial | listed=1 | PENDING
+21 8 15 | nontrivial | listed=1 | PENDING
+21 8 16 | nontrivial | listed=0 | PENDING
+21 8 17 | nontrivial | listed=1 | PENDING
+21 8 18 | nontrivial | listed=1 | PENDING
+21 8 19 | nontrivial | listed=4 | PENDING
+21 8 20 | trivial | listed=0 | cnf_sha256=21b88804b48559220154e3bc48c600d7dbc608d35722b9162efffb228e45c1ec | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 8 21 | trivial | listed=0 | cnf_sha256=ff9bb1d795b7bb5f0fd8f6c22ca1900766c62e5e50dca0ce62b0aecfe7a8c750 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 9 0 | trivial | listed=0 | cnf_sha256=38c351c4dbead12bb84fee2240f1746115d5c0aa4809dc1ebd4b322e05d373ae | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 9 1 | nontrivial | listed=1 | PENDING
+21 9 2 | nontrivial | listed=0 | PENDING
+21 9 3 | trivial | listed=0 | cnf_sha256=fbb42efdafa54718321479e901e7604e5f739cfab6a2f1ac0323ead970bd3d1e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 9 4 | nontrivial | listed=2 | PENDING
+21 9 5 | nontrivial | listed=1 | PENDING
+21 9 6 | nontrivial | listed=2 | PENDING
+21 9 7 | nontrivial | listed=1 | PENDING
+21 9 8 | nontrivial | listed=0 | PENDING
+21 9 9 | trivial | listed=0 | cnf_sha256=4e6f4632c8555e2ad3fb0478c14aab23eb73423d2272c16a239a5ab400a8e297 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 9 10 | nontrivial | listed=3 | PENDING
+21 9 11 | nontrivial | listed=2 | PENDING
+21 9 12 | nontrivial | listed=1 | PENDING
+21 9 13 | trivial | listed=0 | cnf_sha256=9c3b7f8942c91d2dcd39c484f6caff78c2a2bd253a12576db96ea73d269ecf10 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 9 14 | nontrivial | listed=1 | PENDING
+21 9 15 | trivial | listed=0 | cnf_sha256=efd0922ec4120cf5866ca53d3486cbfdca6705e1768ec51ea4b5b6a63b6e3754 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 9 16 | nontrivial | listed=2 | PENDING
+21 9 17 | nontrivial | listed=0 | PENDING
+21 9 18 | nontrivial | listed=0 | PENDING
+21 9 19 | nontrivial | listed=2 | PENDING
+21 9 20 | nontrivial | listed=2 | PENDING
+21 9 21 | trivial | listed=0 | cnf_sha256=2254907485bc41f859449d967792027cf95cebedaf02cc40e37877c5bbb5497a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 10 0 | trivial | listed=0 | cnf_sha256=37a3a9581131721312c61df7e3cd470f7a883aca2743e9c5480af71aa0b246eb | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 10 1 | nontrivial | listed=1 | PENDING
+21 10 2 | nontrivial | listed=0 | PENDING
+21 10 3 | trivial | listed=0 | cnf_sha256=5ec78c553478183271fe6a5ac8c42d4dc71d2ef15af8b912c2792286c01f6ffc | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 10 4 | nontrivial | listed=3 | PENDING
+21 10 5 | nontrivial | listed=5 | PENDING
+21 10 6 | nontrivial | listed=0 | PENDING
+21 10 7 | nontrivial | listed=1 | PENDING
+21 10 8 | nontrivial | listed=1 | PENDING
+21 10 9 | trivial | listed=0 | cnf_sha256=7d95fab5719702314522f491d865347d960bd6de8821b7299a8fdb455b987d9c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 10 10 | trivial | listed=0 | cnf_sha256=e80f6cca4ce094f6f6d1f0d44c2a93a866b2d3df029654a8abf91e40f45af4d4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 10 11 | nontrivial | listed=1 | PENDING
+21 10 12 | nontrivial | listed=0 | PENDING
+21 10 13 | nontrivial | listed=2 | PENDING
+21 10 14 | nontrivial | listed=0 | PENDING
+21 10 15 | nontrivial | listed=2 | PENDING
+21 10 16 | nontrivial | listed=0 | PENDING
+21 10 17 | nontrivial | listed=2 | PENDING
+21 10 18 | nontrivial | listed=2 | PENDING
+21 10 19 | nontrivial | listed=2 | PENDING
+21 10 20 | nontrivial | listed=3 | PENDING
+21 10 21 | trivial | listed=0 | cnf_sha256=9ae94a10145d2a8a1d7e4909ac4ad3164edbb1776c4ca2df10e87441d94d371e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.2s
+21 11 0 | trivial | listed=0 | cnf_sha256=5012e0ef2440668abe6e669761e9584965a50d947cb97ab4c36bfccb1c22af95 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 11 1 | nontrivial | listed=1 | PENDING
+21 11 2 | trivial | listed=0 | cnf_sha256=c69d74cb8c71607d13c590318819dc511fa4a5e434f454b95c74386e5ce213e7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 11 3 | trivial | listed=0 | cnf_sha256=534c4dc392fa2337a52f48b08bcaa3858dd28a43b2b3794b62d6c6f831ec6e1e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 11 4 | nontrivial | listed=0 | PENDING
+21 11 5 | nontrivial | listed=1 | PENDING
+21 11 6 | nontrivial | listed=4 | PENDING
+21 11 7 | nontrivial | listed=4 | PENDING
+21 11 8 | nontrivial | listed=1 | PENDING
+21 11 9 | nontrivial | listed=0 | PENDING
+21 11 10 | nontrivial | listed=0 | PENDING
+21 11 11 | trivial | listed=0 | cnf_sha256=242dbd30287dd0785f7544e65453b3586cedb0ee99001b489f8c77bdb476f755 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 11 12 | nontrivial | listed=3 | PENDING
+21 11 13 | nontrivial | listed=0 | PENDING
+21 11 14 | nontrivial | listed=0 | PENDING
+21 11 15 | nontrivial | listed=1 | PENDING
+21 11 16 | nontrivial | listed=3 | PENDING
+21 11 17 | nontrivial | listed=1 | PENDING
+21 11 18 | trivial | listed=0 | cnf_sha256=5350b7edc2ac6d3c657c99ca6f6109f99a8c0ce7fba60ca02d8403531d140fb7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 11 19 | nontrivial | listed=2 | PENDING
+21 11 20 | nontrivial | listed=0 | PENDING
+21 11 21 | trivial | listed=0 | cnf_sha256=53d70523539e1c18b47d28977716b0f29577bea3d5a2625911008b6b17b5f1fd | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 12 0 | trivial | listed=0 | cnf_sha256=b76d7074228147fad1e7bc977dbf8d59bed4340487a92749818bc9ff14d59e56 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 12 1 | nontrivial | listed=3 | PENDING
+21 12 2 | nontrivial | listed=1 | PENDING
+21 12 3 | trivial | listed=0 | cnf_sha256=f460c0e21a3796316fc563b413314224251f8b33b3dd292e5e94986e26219496 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 12 4 | nontrivial | listed=2 | PENDING
+21 12 5 | nontrivial | listed=1 | PENDING
+21 12 6 | trivial | listed=0 | cnf_sha256=697229f8aa42e54bd5ab89b50acc084c8dc8ab078d2bf436f220c202e8634ecd | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 12 7 | nontrivial | listed=0 | PENDING
+21 12 8 | nontrivial | listed=2 | PENDING
+21 12 9 | trivial | listed=0 | cnf_sha256=1625445ccfff454cbf905b45e622a51a648a923704dbaf2af344150fc258c0d5 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 12 10 | nontrivial | listed=2 | PENDING
+21 12 11 | nontrivial | listed=1 | PENDING
+21 12 12 | trivial | listed=0 | cnf_sha256=5a9e72ce9229d7f909d258324894976a96d7f29618ed6d1c8fad4ecfc8b32f1d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 12 13 | nontrivial | listed=2 | PENDING
+21 12 14 | nontrivial | listed=0 | PENDING
+21 12 15 | nontrivial | listed=0 | PENDING
+21 12 16 | nontrivial | listed=0 | PENDING
+21 12 17 | nontrivial | listed=1 | PENDING
+21 12 18 | nontrivial | listed=0 | PENDING
+21 12 19 | nontrivial | listed=0 | PENDING
+21 12 20 | nontrivial | listed=1 | PENDING
+21 12 21 | trivial | listed=0 | cnf_sha256=f07d6d5960181d08f0acba50c40f6ad99e8ca2264ffd4272db2a0787e084b818 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 13 0 | trivial | listed=0 | cnf_sha256=d98da48cf6688c3ba946239a10a808856ce827ad5a08b21b051712a37f9ab58d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 13 1 | nontrivial | listed=2 | PENDING
+21 13 2 | nontrivial | listed=1 | PENDING
+21 13 3 | trivial | listed=0 | cnf_sha256=adc8407e7479929fc073bffe53aa111a080065af083d347c1754ca017aed90ee | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 13 4 | nontrivial | listed=0 | PENDING
+21 13 5 | nontrivial | listed=0 | PENDING
+21 13 6 | nontrivial | listed=1 | PENDING
+21 13 7 | nontrivial | listed=3 | PENDING
+21 13 8 | nontrivial | listed=0 | PENDING
+21 13 9 | nontrivial | listed=1 | PENDING
+21 13 10 | nontrivial | listed=1 | PENDING
+21 13 11 | trivial | listed=0 | cnf_sha256=d4d6fada0403adb4e7a2d7c264ff48ceb36a5b959d9603da649681679fe6ff4e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 13 12 | nontrivial | listed=1 | PENDING
+21 13 13 | trivial | listed=0 | cnf_sha256=86378a108da98f2209eaece3741906b49b7d106ce05f82a7b8513deeae231953 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 13 14 | nontrivial | listed=2 | PENDING
+21 13 15 | nontrivial | listed=0 | PENDING
+21 13 16 | nontrivial | listed=1 | PENDING
+21 13 17 | nontrivial | listed=0 | PENDING
+21 13 18 | nontrivial | listed=0 | PENDING
+21 13 19 | nontrivial | listed=1 | PENDING
+21 13 20 | nontrivial | listed=0 | PENDING
+21 13 21 | trivial | listed=0 | cnf_sha256=dd7f1688a7bb9bb6faf683cb007a6370be88fb00a35213d38cfa1458f07c18ec | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 14 0 | trivial | listed=0 | cnf_sha256=35e8f1327a54115b2a67f3262e101c3be65a287d10a8f900a4667c9500eb5efe | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 14 1 | trivial | listed=0 | cnf_sha256=76fd11d8956d1a483e2d570fd659db0821d47f96166c9188fa111054f386a50f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 14 2 | nontrivial | listed=0 | PENDING
+21 14 3 | trivial | listed=0 | cnf_sha256=a1ba985f593d6c89ac38547e8fd62fa8725e52b65516f76e89944ff2a55871a8 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 14 4 | nontrivial | listed=1 | PENDING
+21 14 5 | nontrivial | listed=0 | PENDING
+21 14 6 | nontrivial | listed=0 | PENDING
+21 14 7 | nontrivial | listed=2 | PENDING
+21 14 8 | nontrivial | listed=0 | PENDING
+21 14 9 | nontrivial | listed=0 | PENDING
+21 14 10 | nontrivial | listed=1 | PENDING
+21 14 11 | nontrivial | listed=0 | PENDING
+21 14 12 | nontrivial | listed=0 | PENDING
+21 14 13 | nontrivial | listed=2 | PENDING
+21 14 14 | trivial | listed=0 | cnf_sha256=3e6b3dfe6f784f5583910c264324b5952a22aa4752231c42bdb63a809c9ca577 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 14 15 | nontrivial | listed=1 | PENDING
+21 14 16 | nontrivial | listed=0 | PENDING
+21 14 17 | nontrivial | listed=0 | PENDING
+21 14 18 | nontrivial | listed=1 | PENDING
+21 14 19 | nontrivial | listed=1 | PENDING
+21 14 20 | nontrivial | listed=0 | PENDING
+21 14 21 | trivial | listed=0 | cnf_sha256=63c25108e6feaa614d5c61907cf6e3ee1a627af310390f29d9b46d713b0f7dc9 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 15 0 | trivial | listed=0 | cnf_sha256=5f14572f318c7b1364521d570f3cd728bd6b673d2145ce554dbf0c4188f6b640 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 15 1 | nontrivial | listed=2 | PENDING
+21 15 2 | nontrivial | listed=3 | PENDING
+21 15 3 | trivial | listed=0 | cnf_sha256=594570edf4cb81c7f7e31733b2ccc0fc2981ca4d5f4748b1e2b7c402928878d4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 15 4 | trivial | listed=0 | cnf_sha256=67a6721dc4e6ab4b0b5711e4bd0591783e406a30f1b6f28976920558e583ac75 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+21 15 5 | nontrivial | listed=1 | PENDING
+21 15 6 | nontrivial | listed=0 | PENDING
+21 15 7 | nontrivial | listed=2 | PENDING
+21 15 8 | nontrivial | listed=1 | PENDING
+21 15 9 | nontrivial | listed=1 | PENDING
+21 15 10 | nontrivial | listed=0 | PENDING
+21 15 11 | nontrivial | listed=1 | PENDING
+21 15 12 | trivial | listed=0 | cnf_sha256=3db5aaf6f686f5a57449e5df588d11d37ecdf0f256a401c42ae8a342ed541c44 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 15 13 | nontrivial | listed=2 | PENDING
+21 15 14 | nontrivial | listed=0 | PENDING
+21 15 15 | trivial | listed=0 | cnf_sha256=73e60f3abce87241a289adf95d7d6e75a107c5bb83f503834876f059ebea3a61 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 15 16 | nontrivial | listed=1 | PENDING
+21 15 17 | nontrivial | listed=0 | PENDING
+21 15 18 | nontrivial | listed=0 | PENDING
+21 15 19 | nontrivial | listed=0 | PENDING
+21 15 20 | nontrivial | listed=0 | PENDING
+21 15 21 | trivial | listed=0 | cnf_sha256=afbe532fdfb506ae8a2f8c46e1f2349c6b77b351e24ea17cb9c030c80a3c30ce | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 16 0 | trivial | listed=0 | cnf_sha256=50e7be00ae4a94d24cf45a96db2f77714539e3f034c0a6c8c49e2e561cb82a26 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 16 1 | trivial | listed=0 | cnf_sha256=6bb4848592c275d4ec1eca38706b2cc496491f6375aab6849eab0f20943070ca | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 16 2 | nontrivial | listed=0 | PENDING
+21 16 3 | trivial | listed=0 | cnf_sha256=fcb0282376955f7d5ef3b759e0df902c2341e954056436e012b8fba6dcad76db | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 16 4 | nontrivial | listed=1 | PENDING
+21 16 5 | nontrivial | listed=1 | PENDING
+21 16 6 | nontrivial | listed=1 | PENDING
+21 16 7 | nontrivial | listed=1 | PENDING
+21 16 8 | trivial | listed=0 | cnf_sha256=b981fab2e8efb64bc3c052abbc9a165520698c1ee10b0d630c99aea707d997eb | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 16 9 | nontrivial | listed=3 | PENDING
+21 16 10 | nontrivial | listed=1 | PENDING
+21 16 11 | nontrivial | listed=4 | PENDING
+21 16 12 | nontrivial | listed=1 | PENDING
+21 16 13 | nontrivial | listed=1 | PENDING
+21 16 14 | nontrivial | listed=0 | PENDING
+21 16 15 | nontrivial | listed=0 | PENDING
+21 16 16 | trivial | listed=0 | cnf_sha256=d0eaa148d9828ea978ca58e786613c1e990fce41f160b548bfdd1a0e1449f159 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 16 17 | nontrivial | listed=1 | PENDING
+21 16 18 | nontrivial | listed=1 | PENDING
+21 16 19 | nontrivial | listed=1 | PENDING
+21 16 20 | nontrivial | listed=1 | PENDING
+21 16 21 | trivial | listed=0 | cnf_sha256=be82733f4e812811c1faca824830c90e894cb4c5bdf290c9b743f7179529d2ff | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 17 0 | trivial | listed=0 | cnf_sha256=4237715984401a630186b4e78a2d11f7d1dafb7bd4553101fbfdfc843ef5bb8f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 17 1 | nontrivial | listed=0 | PENDING
+21 17 2 | nontrivial | listed=0 | PENDING
+21 17 3 | trivial | listed=0 | cnf_sha256=41d6915c4de09886fe48060780aaa9712edb7784eabad42123d63ecf10e673a8 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 17 4 | nontrivial | listed=0 | PENDING
+21 17 5 | nontrivial | listed=0 | PENDING
+21 17 6 | nontrivial | listed=1 | PENDING
+21 17 7 | trivial | listed=0 | cnf_sha256=b1b8c967e52303a2839d48789a1f067586052418af68caaba0ba83b19ad0f414 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 17 8 | trivial | listed=0 | cnf_sha256=ea56b7a1e6bf638abed797ec88956b3d9df4774dff9e222280d07438c698e4f0 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 17 9 | nontrivial | listed=2 | PENDING
+21 17 10 | nontrivial | listed=0 | PENDING
+21 17 11 | nontrivial | listed=0 | PENDING
+21 17 12 | nontrivial | listed=2 | PENDING
+21 17 13 | nontrivial | listed=0 | PENDING
+21 17 14 | nontrivial | listed=2 | PENDING
+21 17 15 | nontrivial | listed=0 | PENDING
+21 17 16 | nontrivial | listed=0 | PENDING
+21 17 17 | trivial | listed=0 | cnf_sha256=b136c8bd09826ec6b950f8a3e4f159f95ee42137997e639f708a376a9fbec8ed | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 17 18 | nontrivial | listed=1 | PENDING
+21 17 19 | nontrivial | listed=4 | PENDING
+21 17 20 | nontrivial | listed=0 | PENDING
+21 17 21 | trivial | listed=0 | cnf_sha256=3977f96bdfee3a3916fa61f01b76803d9341e5851449bac24ed59601329268ac | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 18 0 | trivial | listed=0 | cnf_sha256=441af68cb9d8eabee5013c3987e0a1ab92950b163d19dec169591d07399b6733 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+21 18 1 | nontrivial | listed=3 | PENDING
+21 18 2 | nontrivial | listed=3 | PENDING
+21 18 3 | trivial | listed=0 | cnf_sha256=7188b721c12fede94d0f4683036311af2cf7c48c3de3f9a315ce0ffee231ab7e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 18 4 | nontrivial | listed=0 | PENDING
+21 18 5 | nontrivial | listed=4 | PENDING
+21 18 6 | nontrivial | listed=0 | PENDING
+21 18 7 | nontrivial | listed=2 | PENDING
+21 18 8 | nontrivial | listed=1 | PENDING
+21 18 9 | nontrivial | listed=1 | PENDING
+21 18 10 | nontrivial | listed=0 | PENDING
+21 18 11 | nontrivial | listed=1 | PENDING
+21 18 12 | nontrivial | listed=2 | PENDING
+21 18 13 | nontrivial | listed=0 | PENDING
+21 18 14 | nontrivial | listed=2 | PENDING
+21 18 15 | trivial | listed=0 | cnf_sha256=08f8c6851ee5da8c51b19a3fac85f6a25b8a45bdd49f07ae564a35ae5cd0850e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 18 16 | nontrivial | listed=1 | PENDING
+21 18 17 | nontrivial | listed=1 | PENDING
+21 18 18 | trivial | listed=0 | cnf_sha256=9e1f4fefe4631eb5c828d73e2d922eaa4a1a2ac86173b05f6c7bafa5b33962fc | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 18 19 | nontrivial | listed=1 | PENDING
+21 18 20 | trivial | listed=0 | cnf_sha256=ca53d7bc3ba571602426b2d7a6080c523f2a617bd12189fbd47c5597587dd252 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 18 21 | trivial | listed=0 | cnf_sha256=daac115f79fc1ea9d64531eb4f96855ff7e97dd7a31f05432f1706d34909cd08 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 19 0 | trivial | listed=0 | cnf_sha256=5b1ded8aa34a07690842d90c0c10aaac6e8d75447f45ecf4abb46a8b439c88be | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 19 1 | nontrivial | listed=0 | PENDING
+21 19 2 | trivial | listed=0 | cnf_sha256=7afa37cdfa59791b715bba2d5e637bd7162df63f1392228c5d78cd5f0aefbc2d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 19 3 | trivial | listed=0 | cnf_sha256=2086e4bb5baa998d5a0fd72ddb74f9ce33a444390c28ca0d5e303d54350a9a85 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 19 4 | trivial | listed=0 | cnf_sha256=e9ea8a453c5bc809e8701de9e167c2babf61468ddcb810c8780b2d8539266efd | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 19 5 | nontrivial | listed=3 | PENDING
+21 19 6 | nontrivial | listed=0 | PENDING
+21 19 7 | nontrivial | listed=0 | PENDING
+21 19 8 | nontrivial | listed=4 | PENDING
+21 19 9 | nontrivial | listed=2 | PENDING
+21 19 10 | nontrivial | listed=2 | PENDING
+21 19 11 | nontrivial | listed=1 | PENDING
+21 19 12 | nontrivial | listed=0 | PENDING
+21 19 13 | nontrivial | listed=0 | PENDING
+21 19 14 | nontrivial | listed=0 | PENDING
+21 19 15 | nontrivial | listed=0 | PENDING
+21 19 16 | nontrivial | listed=0 | PENDING
+21 19 17 | nontrivial | listed=2 | PENDING
+21 19 18 | nontrivial | listed=0 | PENDING
+21 19 19 | trivial | listed=0 | cnf_sha256=9417191b441cc2162639d777823908c352e59c71c434797fbee8fc5f55db810e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 19 20 | nontrivial | listed=3 | PENDING
+21 19 21 | trivial | listed=0 | cnf_sha256=cc77d8e34139c02ef86fbadcd0ac90c37b99c189457182c59f4cb1c34acde317 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 0 | trivial | listed=0 | cnf_sha256=d531593d69e77603f7c4337e89db781aaf3501ea403a9b8ae31570cc30cf87a6 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 1 | trivial | listed=0 | cnf_sha256=da1cf8931c9e08df4d8e452cf9cf42eee19556ef349b4d011baf06a241b92ffb | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 2 | trivial | listed=0 | cnf_sha256=749376e5bdb28b366623516ff86dbcd74ac3f425f8440ee40b55b0ae4ce4e194 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 3 | trivial | listed=0 | cnf_sha256=f26aec87c65a5340cffce9540fcd726afcf35294eb8799979bc1afa6ecba9084 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 4 | trivial | listed=0 | cnf_sha256=d91abdf78d3009f53ac94924a3682fe7d16d2b3c26426580ef66b5e9ae2041ff | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 5 | trivial | listed=0 | cnf_sha256=5f647b32e5d5e0168c05981f71153e73cb53eca6a3c042279ff53f036f57e13d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 6 | trivial | listed=0 | cnf_sha256=255bbdda5d8356d6cf25a697f4c68337a2bbe40907b2858711406ed30eff5dee | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 7 | trivial | listed=0 | cnf_sha256=ee5112c13713f4e36b3f4fc0391af6b129eafb264013287170e95ad23ad98001 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 8 | trivial | listed=0 | cnf_sha256=430792ef997a4c53d4a0581a4d966dadf6507ec5a80995174078005acba71066 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 9 | trivial | listed=0 | cnf_sha256=54be056c6638997480ac0786dd17bfb929f378bcb0cd462df526f69c5f7467e5 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 10 | trivial | listed=0 | cnf_sha256=1113653cee67b139e6beffcdb4750ca18b7b9b96ae4d915955362b4549886a56 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 11 | trivial | listed=0 | cnf_sha256=ab7dea25e82085f659e5154ce123534600915343845fa0e8d7e4a5b61885f4c3 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 12 | trivial | listed=0 | cnf_sha256=e47457326cbb36d90b57c7cf2a77122610624f3a09ba1908e979eaac5ec3846b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 13 | trivial | listed=0 | cnf_sha256=ee6323619f380c0647cc5733a2fcecc1589de2913a1ac09370ae7723b3c767a1 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 14 | trivial | listed=0 | cnf_sha256=26860a8f9763e2250a84f0615a19b407e4f2d0885c02b4e4bb3263a8797e23c8 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 20 15 | trivial | listed=0 | cnf_sha256=b0c1e87844e0f40fb76b36b1b2e642ca9b81fcfbec1abfa7540b2546b13b88f4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 16 | trivial | listed=0 | cnf_sha256=b8fe7e7961e9bb288ed3ab3f92039e753874d7e1b006f5b4caa4f4d126f95659 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 20 17 | trivial | listed=0 | cnf_sha256=7f388992a91f6588626abbe4c2be44573b80eb9c637cc784c52a327ea1463ace | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 20 18 | trivial | listed=0 | cnf_sha256=62f9bbb2de18e1ecb9bd26b1ecceb0f08cfc86c9c54975c52b709648995ae5ab | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 20 19 | trivial | listed=0 | cnf_sha256=d9c63205559042753826eebf755959067e6e2944feac6041f9d9a5ddb0caa046 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 20 20 | trivial | listed=0 | cnf_sha256=6b9352ec11af29ace28d6fa18c099811942f4f9484dac8ad687020b4a7f413dc | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 20 21 | trivial | listed=0 | cnf_sha256=3229ee9053baf3efde82c8d75856cda367ff55e24750d8013b9b5c0d27d5fa96 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 21 0 | trivial | listed=0 | cnf_sha256=fdcb2b2c806bbbc893d2f7513af94fb39321790558ce689085e513a094880c4a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 1 | trivial | listed=0 | cnf_sha256=2c20b819abad8d3350579b6b31cad345a876b9c4d458f63921627a5ae2cdb7e7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 2 | trivial | listed=0 | cnf_sha256=a41f3c4a1fdda10ddbae33ce36ac5146c3d629ca09e344c0e2f68646b633f449 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 3 | trivial | listed=0 | cnf_sha256=6469714db9010322b83be8273352d69734bf0f62dce38219881b3b6dc6428eff | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 4 | trivial | listed=0 | cnf_sha256=c426058dc819295e498312d6e8f325f1fc1161ecf97bddca3f8624f82fe91b50 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 5 | trivial | listed=0 | cnf_sha256=6b4e15d8ebbb0cbb02eafe3a79cf09793a1359c63ed534b2d814dc04d0d702fe | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 21 6 | trivial | listed=0 | cnf_sha256=38259da8605d508b9e7bb118448e86753aa4ded54a0383964fe36f5f072c297e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 7 | trivial | listed=0 | cnf_sha256=2e4e5fde9b54fcf02ed0d4114ce4a5efee096f9c77332174371953ffb2e27221 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 8 | trivial | listed=0 | cnf_sha256=ddc175c7093883d8f0514c9e4f73fc2fb30ea0a0dc5fad3784367e076442d890 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 9 | trivial | listed=0 | cnf_sha256=0c10bbd7945e3b239380c8c6ac2c3d2a40f06f190e00555ba9b54c21ef25a46e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 10 | trivial | listed=0 | cnf_sha256=39da80bef577bba78d2deea68242e3c08f4fb55b8e888652398cfcb7cfabcb5b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 11 | trivial | listed=0 | cnf_sha256=3b6a89632e47036774051cc4e86045e75bff907dc36182a0635a1c30844bb083 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 12 | trivial | listed=0 | cnf_sha256=1962561b56e82f823cfd9d44c0369e1b843df61c3021c1a47950ed6adc80a77f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 13 | trivial | listed=0 | cnf_sha256=e6d8eeb62257b902bce14ae9a60f5926da39a5f9134599f34d340d20651b685c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 14 | trivial | listed=0 | cnf_sha256=f7e5f95eac2556ff996f186be7945a321b1eb5d96e3fce3ad2005ce5fec7b07e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 15 | trivial | listed=0 | cnf_sha256=fbeed53db3a2356df5b6f55c4506bf74db22601de06bc3577f95d6d94b60cf44 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+21 21 16 | trivial | listed=0 | cnf_sha256=92f7b16ef7c68e9f7549f2652b7e8e51ad0458387376f4cba48f8b1db5afaea9 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 21 17 | trivial | listed=0 | cnf_sha256=2a53c6585097c513487c0f96aec17d97c034ddb0ed1641b0a1706b2059693b6e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 21 18 | trivial | listed=0 | cnf_sha256=2e10c3a9dce84e48eeb79df71f02f8c58996e0f42055201f890ab890ba980a43 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 21 19 | trivial | listed=0 | cnf_sha256=496257eaa51d310ba684e6342dc2346e08c956f21d3fc6decff8d8739ced892e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 21 20 | trivial | listed=0 | cnf_sha256=0fcdada5729a7fd629cb6f229afa68efb5501002d65db5316bbe48ce194c15a2 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+21 21 21 | trivial | listed=0 | cnf_sha256=802dddfaf26ce377dc823b086913d8892051dd5d20c1402acf45605aba497867 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 0 | trivial | listed=0 | cnf_sha256=1d2669a76219290ec33b101fb9829cfff11d4462f40d0179089c225af3f72b3d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 1 | trivial | listed=0 | cnf_sha256=d04a7a99006a0e6f4520b72f13ddf4df9578c962063cd4e48c0c9cbd99f16ff1 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+0 0 2 | trivial | listed=0 | cnf_sha256=d7e6c386bec7328937ac632f6ae0815ac9327f9ab55ce096be3311e6d27cfbfd | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 3 | trivial | listed=0 | cnf_sha256=54f626bbb4269e1afc3890cd558aa02ebd3abba5fad3632e1493c36edd5535b2 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+0 0 4 | trivial | listed=0 | cnf_sha256=2b71f42d2e81ff15f5264e61c2bc120f2052ec8e4acb2b754946ff9cbdcb472a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+0 0 5 | trivial | listed=0 | cnf_sha256=c124c4cd27984ea83cb9909bf5099f1fcd8a84d22a08f2b32070618076582c90 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 6 | trivial | listed=0 | cnf_sha256=1f6e9595e9d1ce43552f167abb0c163373a1efbcdccfb64c2121c1f96b26b4bb | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 7 | trivial | listed=0 | cnf_sha256=98d15f91182c5efd41ac19bbd3caad9f1b07d36672b55c3fc75e491b1932229c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 8 | trivial | listed=0 | cnf_sha256=eb89435527b774e321197a791a0e076da6746e96590968338607d83350484c4b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 9 | trivial | listed=0 | cnf_sha256=68fa0693539a02ad699629a61140794639706e1f1f86282e86a5a26127af6e37 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 10 | trivial | listed=0 | cnf_sha256=11d04b25bfadb4a92a0377bf9df79c215a03605841da7d2a89f3cac9f70c9958 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 11 | trivial | listed=0 | cnf_sha256=7323622700de7db369ac1fbcf995731049000d6669c55ebc56a30f9b29eae43a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 12 | trivial | listed=0 | cnf_sha256=22ea5285141b6f25c658449e4c71d8da4a87e633e2beebf659b8d3de2ab6451b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 13 | trivial | listed=0 | cnf_sha256=2dc3f6ae7c763f1452db2b3db0d14720bbe9769c1306fadda572b9c4eb88ce55 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 14 | trivial | listed=0 | cnf_sha256=7680b6ad3713d12a73be1ad71546b7473e27237fc2f9dfca94d72a107983f87a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 15 | trivial | listed=0 | cnf_sha256=25221c8521a9910aa4d00f12369ae003d3d4411836a717a0ee2d4a3bcc8c1cc0 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.2s
+0 0 16 | trivial | listed=0 | cnf_sha256=0e583a319e0b5ee738b2a23239b83a74927fb4fdf079b187478fdd8cb641ce54 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 17 | trivial | listed=0 | cnf_sha256=d2b7640f8d1e358f12c037b244a789bd209c8dfa47142c3f2173cea458981a75 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 18 | trivial | listed=0 | cnf_sha256=39744b73c4c9e0d3039cfca4522322d0ab9d1c3e4d46368f0f6d7c470eb8e016 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 19 | trivial | listed=0 | cnf_sha256=697ac0f3a9740857f60b5823dade13766a604d2248a9b982fd628ce9e200c5e4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 0 20 | trivial | listed=0 | cnf_sha256=4318d699f61abd930dbd4701e6e18b5cea5b691c246e841474f3482c13afc148 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+0 0 21 | trivial | listed=0 | cnf_sha256=f243d6cccdb5e047e48c525bcc3cef1a0040ce5fba63597fc7c6851bd7e44685 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 1 0 | trivial | listed=0 | cnf_sha256=96c2534d444b653e9e1e35bd3958aed28aa610ed9396756a7802e7c281d6aaad | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 1 1 | trivial | listed=0 | cnf_sha256=56c3952444bfef2d8c27903cb0276df13f204c9a97e4590cb56d4c6b04312544 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 1 2 | nontrivial | listed=0 | PENDING
+0 1 3 | nontrivial | listed=0 | PENDING
+0 1 4 | trivial | listed=0 | cnf_sha256=27d067b7f02ac6e8b0e8e0e0654c372924de8db39de6ab9db09d7e721b2c6dc9 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 1 5 | nontrivial | listed=0 | PENDING
+0 1 6 | nontrivial | listed=0 | PENDING
+0 1 7 | trivial | listed=0 | cnf_sha256=54ebf8dd7327e10eb752b30682f03f48a6087b03bf72b73af65629d25463dec1 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 1 8 | nontrivial | listed=1 | PENDING
+0 1 9 | nontrivial | listed=0 | PENDING
+0 1 10 | nontrivial | listed=2 | PENDING
+0 1 11 | nontrivial | listed=0 | PENDING
+0 1 12 | nontrivial | listed=0 | PENDING
+0 1 13 | nontrivial | listed=0 | PENDING
+0 1 14 | nontrivial | listed=0 | PENDING
+0 1 15 | nontrivial | listed=0 | PENDING
+0 1 16 | nontrivial | listed=0 | PENDING
+0 1 17 | nontrivial | listed=1 | PENDING
+0 1 18 | nontrivial | listed=0 | PENDING
+0 1 19 | trivial | listed=0 | cnf_sha256=25b28849f8ff3d2a592ae91b85f14c7f897baf075567dd2a121b33b14737893f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 1 20 | nontrivial | listed=2 | PENDING
+0 1 21 | trivial | listed=0 | cnf_sha256=b96aab55e05d3357d33c2e19ff5f5cee9290f4b6c6eb60ac64190f8997e99387 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 2 0 | trivial | listed=0 | cnf_sha256=4c003d78a5460bd0977a7d5f8928df7070832b8be4bd7e2aa696947b64ede937 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 2 1 | nontrivial | listed=0 | PENDING
+0 2 2 | trivial | listed=0 | cnf_sha256=de7bf7b8c04ade0c29228ab710593044813db373f54671c128f150826d4a6003 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 2 3 | trivial | listed=0 | cnf_sha256=ff3cccbc243a02af64f16b889d36cecb0cc3fad384aae2d22f8798d2a40dfdd7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 2 4 | trivial | listed=0 | cnf_sha256=e78ab935951e23e7b76c51d84cda61b8360a15ac51b5233da4edc2672cc4a974 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 2 5 | nontrivial | listed=0 | PENDING
+0 2 6 | nontrivial | listed=1 | PENDING
+0 2 7 | nontrivial | listed=1 | PENDING
+0 2 8 | nontrivial | listed=1 | PENDING
+0 2 9 | nontrivial | listed=1 | PENDING
+0 2 10 | nontrivial | listed=2 | PENDING
+0 2 11 | nontrivial | listed=2 | PENDING
+0 2 12 | nontrivial | listed=1 | PENDING
+0 2 13 | nontrivial | listed=1 | PENDING
+0 2 14 | nontrivial | listed=0 | PENDING
+0 2 15 | nontrivial | listed=0 | PENDING
+0 2 16 | trivial | listed=0 | cnf_sha256=d233633894a2f7fd45d79182cfa23e6e4f5a85064c027b0b08ce9b44a6f218c0 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 2 17 | nontrivial | listed=2 | PENDING
+0 2 18 | nontrivial | listed=1 | PENDING
+0 2 19 | nontrivial | listed=2 | PENDING
+0 2 20 | nontrivial | listed=0 | PENDING
+0 2 21 | trivial | listed=0 | cnf_sha256=af40b898e3671fd308dfdb1e1766e775e081bddfe951eb1d0c946bb75a8685e9 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 3 0 | trivial | listed=0 | cnf_sha256=f4975398edd94aecce08974fd568b5e7dbd3fd0905d4c10b7d09b1cbda24c2bd | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 3 1 | nontrivial | listed=0 | PENDING
+0 3 2 | nontrivial | listed=0 | PENDING
+0 3 3 | trivial | listed=0 | cnf_sha256=3ec61bb714445b820e74a75db714c8e1e7d1260ba092a31e9d49aca95a019e4f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 3 4 | trivial | listed=0 | cnf_sha256=06d810bcabb970d79ab13b7ba750237a7d1d9e92cf278de8fc8fa1522e48765c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 3 5 | nontrivial | listed=1 | PENDING
+0 3 6 | nontrivial | listed=0 | PENDING
+0 3 7 | nontrivial | listed=0 | PENDING
+0 3 8 | nontrivial | listed=0 | PENDING
+0 3 9 | nontrivial | listed=0 | PENDING
+0 3 10 | nontrivial | listed=1 | PENDING
+0 3 11 | nontrivial | listed=0 | PENDING
+0 3 12 | nontrivial | listed=0 | PENDING
+0 3 13 | trivial | listed=0 | cnf_sha256=01241a169b2c3a928bf1c302258efbd0f6c00f8baf2353bc5f4fb8457d0bb001 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 3 14 | nontrivial | listed=0 | PENDING
+0 3 15 | nontrivial | listed=1 | PENDING
+0 3 16 | nontrivial | listed=0 | PENDING
+0 3 17 | trivial | listed=0 | cnf_sha256=8a7798267ecfd1c411b584fca2a444b16b85e5dc74e74935f709c27563546089 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 3 18 | nontrivial | listed=0 | PENDING
+0 3 19 | nontrivial | listed=1 | PENDING
+0 3 20 | nontrivial | listed=1 | PENDING
+0 3 21 | trivial | listed=0 | cnf_sha256=e30c49f49fe28c7698ff30140e077e432b2f6019730b5614a2f712682bd30678 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 4 0 | trivial | listed=0 | cnf_sha256=f75d045bb2d09ade2770034d3dc2729927b5181b8c9c31a8f6656cd638fc3e2a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 4 1 | nontrivial | listed=1 | PENDING
+0 4 2 | nontrivial | listed=0 | PENDING
+0 4 3 | nontrivial | listed=0 | PENDING
+0 4 4 | trivial | listed=0 | cnf_sha256=16977cc1be02ce11ca909494dc5d40f9c58ec92f354b44aec1b8e5228fb81235 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 4 5 | nontrivial | listed=0 | PENDING
+0 4 6 | nontrivial | listed=0 | PENDING
+0 4 7 | nontrivial | listed=1 | PENDING
+0 4 8 | nontrivial | listed=3 | PENDING
+0 4 9 | nontrivial | listed=0 | PENDING
+0 4 10 | nontrivial | listed=1 | PENDING
+0 4 11 | trivial | listed=0 | cnf_sha256=3b628c69d3918b8df178e52a9530c6420a1b3fb6d9ec8a169847eda203febeb5 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 4 12 | nontrivial | listed=0 | PENDING
+0 4 13 | nontrivial | listed=0 | PENDING
+0 4 14 | nontrivial | listed=0 | PENDING
+0 4 15 | nontrivial | listed=0 | PENDING
+0 4 16 | trivial | listed=0 | cnf_sha256=630501dcd3bc3c61125430f863cc0a181c43db709c92cd0bc4f37eda929fdb2d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+0 4 17 | nontrivial | listed=0 | PENDING
+0 4 18 | nontrivial | listed=0 | PENDING
+0 4 19 | nontrivial | listed=0 | PENDING
+0 4 20 | nontrivial | listed=0 | PENDING
+0 4 21 | trivial | listed=0 | cnf_sha256=7929c5b381388e83ee72d85c9858858f7379596c11bb33d3001f9c1fa89e4ed1 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+0 5 0 | trivial | listed=0 | cnf_sha256=1cfcf1f79eeb37eca4b50b88095f303e539c021b0e2c1f24ee1d867dbb88b676 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+0 5 1 | nontrivial | listed=0 | PENDING
+0 5 2 | nontrivial | listed=1 | PENDING
+0 5 3 | nontrivial | listed=1 | PENDING
+0 5 4 | trivial | listed=0 | cnf_sha256=cd71da327ac8c876e73e4083b324f471a3c56e98e71119f8f42c467ed4d2dca5 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 5 5 | trivial | listed=0 | cnf_sha256=5d3b9f58be373d27b4700709dff757c0505055e6ff54d7a43924e31d38333100 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.1s
+0 5 6 | nontrivial | listed=1 | PENDING
+0 5 7 | nontrivial | listed=0 | PENDING
+0 5 8 | nontrivial | listed=0 | PENDING
+0 5 9 | nontrivial | listed=1 | PENDING
+0 5 10 | nontrivial | listed=0 | PENDING
+0 5 11 | nontrivial | listed=0 | PENDING
+0 5 12 | nontrivial | listed=1 | PENDING
+0 5 13 | nontrivial | listed=2 | PENDING
+0 5 14 | trivial | listed=0 | cnf_sha256=6fbfc7bcb191f8caee1a742c2304e557dd876dc60c3ebf7f03ddd6456676c986 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 5 15 | nontrivial | listed=0 | PENDING
+0 5 16 | nontrivial | listed=0 | PENDING
+0 5 17 | nontrivial | listed=1 | PENDING
+0 5 18 | nontrivial | listed=0 | PENDING
+0 5 19 | trivial | listed=0 | cnf_sha256=99d7da20155f83f899e6547c6e6e513dd42dd40c0ae4cdae9c41cd5fbe3e3263 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 5 20 | nontrivial | listed=0 | PENDING
+0 5 21 | trivial | listed=0 | cnf_sha256=8c2baa1d63b3f85895058784ca8117f32a837b684caf15602fbdeb59d3f84dea | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 0 | trivial | listed=0 | cnf_sha256=44cc44f106fd5884757c724ad07f9ab8911cbb78e64f8d140aa88effc25612cd | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 1 | trivial | listed=0 | cnf_sha256=9aaa3f94d1c97dbd0858612f17144e29ce40aab51f7c866f90e3bdd415b4f470 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 2 | trivial | listed=0 | cnf_sha256=490e10515ea9e000113e6746dd91c8ec2b4a280a663b5f2621ce31fdc0b8c2e4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 3 | trivial | listed=0 | cnf_sha256=3a53b4623ffcdf8432d06351169d3b3ae61a3cb34301dc24951083aeee5a90b7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 4 | trivial | listed=0 | cnf_sha256=ce9791df906b2e3b5cbeaf3d2c35b03263086433931eafd0371bd44387d27940 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 5 | trivial | listed=0 | cnf_sha256=898585554ea1928c84fd9d473fc28a2d612ca785aca0c7dbb7f4d82fd9bab51e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 6 | trivial | listed=0 | cnf_sha256=35507094d22f557c70ad853f08b2f7a1f0f2d0a233d33d89b2ad622986f8741a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 7 | trivial | listed=0 | cnf_sha256=58f987da122020b7c692d86ff0fb464130d16f8f0bbf91e9f1010b9f366e2741 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.3s
+0 6 8 | trivial | listed=0 | cnf_sha256=412fe5c13ebb3a4121fd20e3c9c9f53e01deb043fc3e34261dce457cdff69a3c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 9 | trivial | listed=0 | cnf_sha256=440e0bc63da957b55cd2f066064af792750d3edb189c10063d4c9b8f1b7dc4db | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 10 | trivial | listed=0 | cnf_sha256=d6e63d038e9bc51291514578736813cc6a5c5978e66c78bcd22847e5a03481ea | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 6 11 | trivial | listed=0 | cnf_sha256=9d3acc437ed39c6d91bc0d58702ab7428c47a8fd3b8b610608e4656199a1b6a2 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 6 12 | trivial | listed=0 | cnf_sha256=e64bfe063a9eb6cadc688f50cfccab5f44b51c3c2fea4b26a712ad9bd41ef689 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 6 13 | trivial | listed=0 | cnf_sha256=76a1c9ae895488ef54ceb17e392e3bac6ef03e06d578fd61053fa3034343538f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.2s
+0 6 14 | trivial | listed=0 | cnf_sha256=f404f0334d3f514ccef546104ba5e5f97c55c815eba5d42ba45942511aa45d6e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 6 15 | trivial | listed=0 | cnf_sha256=fd38263628b9e48f030705ffe9dea21bf2983a9ed816fc6bda7d54302cf8746b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.5s
+0 6 16 | trivial | listed=0 | cnf_sha256=92dabddb3c099c54bc3d87ad3b72206d231292607e29220a7b8d4531c5399915 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 6 17 | trivial | listed=0 | cnf_sha256=ddf08630ddacb72bf214cec8a97dc10d80f45f7a5fd56defb702b7bc2a245f43 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 6 18 | trivial | listed=0 | cnf_sha256=6236c9abaad0bbe189b1ad4c56e7d9a19c340d70b2a43e5a63326d0d0c7f1faa | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 6 19 | trivial | listed=0 | cnf_sha256=c3a08932a7e0a6870d93b95601a68ee0f136965166ceaef5f47a822b00b85fcc | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 6 20 | trivial | listed=0 | cnf_sha256=045e73e46a4954a5dd6cb6d251930e36f1a2bc482fb9b298fe83df14768ef7c1 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 6 21 | trivial | listed=0 | cnf_sha256=c54c94a7eb48c21ff3b0ae284e6db42932f7ea5745884b2a968bc58bd9f65b92 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 7 0 | trivial | listed=0 | cnf_sha256=0372fc4de0021cb1054de8e040352d2d07c93c360dc7be7d44f37c88c7d02cc3 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=-1.0s
+0 7 1 | nontrivial | listed=0 | PENDING
+0 7 2 | nontrivial | listed=2 | PENDING
+0 7 3 | nontrivial | listed=0 | PENDING
+0 7 4 | trivial | listed=0 | cnf_sha256=c54874bc4bad7a855a53f57294d99119944b557932eef0041ca4cd416839508d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 7 5 | nontrivial | listed=1 | PENDING
+0 7 6 | trivial | listed=0 | cnf_sha256=0fd256d0139fe223886b8db5f600eb188219f6051c4fe3e9e190648b5555047f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 7 7 | trivial | listed=0 | cnf_sha256=686b9895a08e13687ee23f2b06202377371020d848fb370316939aec9837efa7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.5s
+0 7 8 | nontrivial | listed=0 | PENDING
+0 7 9 | nontrivial | listed=0 | PENDING
+0 7 10 | nontrivial | listed=0 | PENDING
+0 7 11 | nontrivial | listed=0 | PENDING
+0 7 12 | nontrivial | listed=0 | PENDING
+0 7 13 | nontrivial | listed=1 | PENDING
+0 7 14 | nontrivial | listed=0 | PENDING
+0 7 15 | nontrivial | listed=0 | PENDING
+0 7 16 | nontrivial | listed=1 | PENDING
+0 7 17 | nontrivial | listed=0 | PENDING
+0 7 18 | trivial | listed=0 | cnf_sha256=df0776bcbefa5eea03a6314633e05cfbf246173d8f3882e4ed5804c644d683c4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 7 19 | nontrivial | listed=1 | PENDING
+0 7 20 | nontrivial | listed=1 | PENDING
+0 7 21 | trivial | listed=0 | cnf_sha256=e38bea5f2a80b853d991076f1779888f325d9e42d9439629f80e80d2b52a2692 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.3s
+0 8 0 | trivial | listed=0 | cnf_sha256=e28bed17883ccdaf0f4697a2c70c0324225c143f4ccf68bcb1c60d5d67d7b22c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 8 1 | nontrivial | listed=1 | PENDING
+0 8 2 | nontrivial | listed=0 | PENDING
+0 8 3 | nontrivial | listed=0 | PENDING
+0 8 4 | trivial | listed=0 | cnf_sha256=64056e1477891f873a7b0ae3dc5cfb79d8d9231e5f666c3b5df3cabda6925bc6 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 8 5 | nontrivial | listed=0 | PENDING
+0 8 6 | nontrivial | listed=0 | PENDING
+0 8 7 | nontrivial | listed=0 | PENDING
+0 8 8 | trivial | listed=0 | cnf_sha256=93e1bf91236128cfc9e888e4d7c2d75bdb18fd8ea8146dace867a9c6f312a76b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 8 9 | nontrivial | listed=1 | PENDING
+0 8 10 | trivial | listed=0 | cnf_sha256=e809460ef4da732ce9666bd923fc09c71d4f6a26963e51123aefcf0bd856498b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 8 11 | nontrivial | listed=2 | PENDING
+0 8 12 | nontrivial | listed=0 | PENDING
+0 8 13 | nontrivial | listed=2 | PENDING
+0 8 14 | nontrivial | listed=0 | PENDING
+0 8 15 | nontrivial | listed=1 | PENDING
+0 8 16 | nontrivial | listed=0 | PENDING
+0 8 17 | nontrivial | listed=0 | PENDING
+0 8 18 | nontrivial | listed=0 | PENDING
+0 8 19 | nontrivial | listed=0 | PENDING
+0 8 20 | trivial | listed=0 | cnf_sha256=788d02d4172b1b5e6572d9bd4f0e3081341593f5f8254cd55e157ba2bc7a810d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 8 21 | trivial | listed=0 | cnf_sha256=1844bbf2d90183042d753e8aa2ad99a457bc410b5dfb7cd9c37a1ca94e9fb55e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 9 0 | trivial | listed=0 | cnf_sha256=628daa1b8f1a4bc7b4b7e38aec87868fb5692dad2aedd617a9a0b6792828b903 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 9 1 | nontrivial | listed=0 | PENDING
+0 9 2 | nontrivial | listed=1 | PENDING
+0 9 3 | nontrivial | listed=0 | PENDING
+0 9 4 | trivial | listed=0 | cnf_sha256=4ea2c6904fd3cccf6c348ccff385b858376d23add12b80cd01c8039a9d1ce798 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 9 5 | nontrivial | listed=0 | PENDING
+0 9 6 | nontrivial | listed=1 | PENDING
+0 9 7 | nontrivial | listed=0 | PENDING
+0 9 8 | nontrivial | listed=0 | PENDING
+0 9 9 | trivial | listed=0 | cnf_sha256=03256c075f68a5d078c1ecf787dc1f9670ba5da6ac37519efbed965c9d542204 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 9 10 | nontrivial | listed=0 | PENDING
+0 9 11 | nontrivial | listed=1 | PENDING
+0 9 12 | nontrivial | listed=0 | PENDING
+0 9 13 | trivial | listed=0 | cnf_sha256=ce4085e7a5cc8aa3fa3cbd17b2b1c6b153e68f7c1ae2ea114e93ae03e8e4a1e3 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 9 14 | nontrivial | listed=0 | PENDING
+0 9 15 | trivial | listed=0 | cnf_sha256=39ea20967a03b397c4be14da6eccc10f356ff40a5e3c0129ecc124d96e778309 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.6s
+0 9 16 | nontrivial | listed=0 | PENDING
+0 9 17 | nontrivial | listed=0 | PENDING
+0 9 18 | nontrivial | listed=1 | PENDING
+0 9 19 | nontrivial | listed=0 | PENDING
+0 9 20 | nontrivial | listed=0 | PENDING
+0 9 21 | trivial | listed=0 | cnf_sha256=e5f53aecb41e2546bb8662f085c5292a3df81f9ee93092d7534755cc1ee04bee | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 10 0 | trivial | listed=0 | cnf_sha256=4237dcfbe841e85d142a251d63e8615b5b24e17a3c166229f4841b7b40ab98d2 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.5s
+0 10 1 | nontrivial | listed=0 | PENDING
+0 10 2 | nontrivial | listed=1 | PENDING
+0 10 3 | nontrivial | listed=0 | PENDING
+0 10 4 | trivial | listed=0 | cnf_sha256=472848ee15a9e6fccedb3e94eecff6a0a1b3c20ea49e5cca3b2939a6ef78a8d8 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.5s
+0 10 5 | nontrivial | listed=0 | PENDING
+0 10 6 | nontrivial | listed=0 | PENDING
+0 10 7 | nontrivial | listed=0 | PENDING
+0 10 8 | nontrivial | listed=0 | PENDING
+0 10 9 | trivial | listed=0 | cnf_sha256=555a1c929cd1839ce40cedc45ffe73f5cf0aa777685c7661c1f87f3f6e12636b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 10 10 | trivial | listed=0 | cnf_sha256=22cee42ed5b74ecd8de9392ed1533bc9d3a7cd343732fa675ee1b5dc1044f373 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 10 11 | nontrivial | listed=0 | PENDING
+0 10 12 | nontrivial | listed=1 | PENDING
+0 10 13 | nontrivial | listed=0 | PENDING
+0 10 14 | nontrivial | listed=1 | PENDING
+0 10 15 | nontrivial | listed=0 | PENDING
+0 10 16 | nontrivial | listed=0 | PENDING
+0 10 17 | nontrivial | listed=0 | PENDING
+0 10 18 | nontrivial | listed=1 | PENDING
+0 10 19 | nontrivial | listed=0 | PENDING
+0 10 20 | nontrivial | listed=0 | PENDING
+0 10 21 | trivial | listed=0 | cnf_sha256=2be42694dcbfc0f8466367a51b5d3e61340dbfac7c4ee337e6d30ebc48956887 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.5s
+0 11 0 | trivial | listed=0 | cnf_sha256=3e9c2d400727e9de192af3f318efb3aa257f027dae3423926efaa97daaabc68e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 11 1 | nontrivial | listed=0 | PENDING
+0 11 2 | trivial | listed=0 | cnf_sha256=ad3c8c33ad7af56d9a7ddfa819b20e3213f99fc7bd7225a71fe6a9115383bce6 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 11 3 | nontrivial | listed=1 | PENDING
+0 11 4 | trivial | listed=0 | cnf_sha256=eba54a5590f9c6c6a7d34262ebc9c72384c93c12c8f54f69b73929f2f4c3c1cc | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.5s
+0 11 5 | nontrivial | listed=0 | PENDING
+0 11 6 | nontrivial | listed=2 | PENDING
+0 11 7 | nontrivial | listed=0 | PENDING
+0 11 8 | nontrivial | listed=0 | PENDING
+0 11 9 | nontrivial | listed=0 | PENDING
+0 11 10 | nontrivial | listed=0 | PENDING
+0 11 11 | trivial | listed=0 | cnf_sha256=fb9a02204a5d56540d90145014d53b12b08477f01b610580e53f3b855aefcd23 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.5s
+0 11 12 | nontrivial | listed=0 | PENDING
+0 11 13 | nontrivial | listed=0 | PENDING
+0 11 14 | nontrivial | listed=0 | PENDING
+0 11 15 | nontrivial | listed=0 | PENDING
+0 11 16 | nontrivial | listed=0 | PENDING
+0 11 17 | nontrivial | listed=1 | PENDING
+0 11 18 | trivial | listed=0 | cnf_sha256=72a0238dc5315d4028efdd2972ee83502b7b40c55d05d39a89652e678d0a682b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 11 19 | nontrivial | listed=1 | PENDING
+0 11 20 | nontrivial | listed=1 | PENDING
+0 11 21 | trivial | listed=0 | cnf_sha256=e7bf826d5e50d8065d50e7165c22d16efc3a3838cecac5c2a941a0be021dc019 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 12 0 | trivial | listed=0 | cnf_sha256=46059d62bde63471e148a8d96e845bc020942efb599a3a46d42ff450a133d220 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 12 1 | nontrivial | listed=1 | PENDING
+0 12 2 | nontrivial | listed=0 | PENDING
+0 12 3 | nontrivial | listed=0 | PENDING
+0 12 4 | trivial | listed=0 | cnf_sha256=92b714a3447ac0eeae9b23d7dae3a706d8b484106e37c4782062acefb61c189b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.6s
+0 12 5 | nontrivial | listed=2 | PENDING
+0 12 6 | trivial | listed=0 | cnf_sha256=a60b4006c1811ba31e3479ddf8fc49ec5690320d9ffd929ce5f279374fa2e210 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.6s
+0 12 7 | nontrivial | listed=1 | PENDING
+0 12 8 | nontrivial | listed=0 | PENDING
+0 12 9 | trivial | listed=0 | cnf_sha256=c09b27e5127b30c86bb9d3705f5e4918d98734e8f787986501ddb7ef5feddb3a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 12 10 | nontrivial | listed=0 | PENDING
+0 12 11 | nontrivial | listed=1 | PENDING
+0 12 12 | trivial | listed=0 | cnf_sha256=ed5e5de46b656a0069f7b2de2e24f6ba9f2794d4e04f129ab7ca5119cac50d17 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.5s
+0 12 13 | nontrivial | listed=1 | PENDING
+0 12 14 | nontrivial | listed=0 | PENDING
+0 12 15 | nontrivial | listed=1 | PENDING
+0 12 16 | nontrivial | listed=0 | PENDING
+0 12 17 | nontrivial | listed=0 | PENDING
+0 12 18 | nontrivial | listed=0 | PENDING
+0 12 19 | nontrivial | listed=0 | PENDING
+0 12 20 | nontrivial | listed=0 | PENDING
+0 12 21 | trivial | listed=0 | cnf_sha256=5f2d7c1caa75641892d49830e6c1120b94fc0de024fe4c6ab02ef22c8d79ea14 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 13 0 | trivial | listed=0 | cnf_sha256=54d0c23aab27b69181093565ba2396a180bff68da8fc50fe7d9d2c4fb931acfc | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 13 1 | nontrivial | listed=0 | PENDING
+0 13 2 | nontrivial | listed=0 | PENDING
+0 13 3 | trivial | listed=0 | cnf_sha256=490a0def39a68a627bb2e1fda4caa8ab692471c83c6467eed30035756938879a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 13 4 | trivial | listed=0 | cnf_sha256=47634c55c09ff18104b28316a176c18d15af5c40ef5cbe192be10b0bce886f7e | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=-1.0s
+0 13 5 | nontrivial | listed=1 | PENDING
+0 13 6 | nontrivial | listed=0 | PENDING
+0 13 7 | nontrivial | listed=2 | PENDING
+0 13 8 | nontrivial | listed=1 | PENDING
+0 13 9 | nontrivial | listed=0 | PENDING
+0 13 10 | nontrivial | listed=0 | PENDING
+0 13 11 | trivial | listed=0 | cnf_sha256=8fb020705b393e6fa2deff185a9f83370ef362bd57e1f780e7af4fcb572f69ff | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 13 12 | nontrivial | listed=1 | PENDING
+0 13 13 | trivial | listed=0 | cnf_sha256=09b4f3239bda1f4bf538da4c7d8ce1c8e0fb658023dc7d691a19c346444009d2 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 13 14 | nontrivial | listed=0 | PENDING
+0 13 15 | nontrivial | listed=0 | PENDING
+0 13 16 | nontrivial | listed=0 | PENDING
+0 13 17 | nontrivial | listed=0 | PENDING
+0 13 18 | nontrivial | listed=2 | PENDING
+0 13 19 | nontrivial | listed=0 | PENDING
+0 13 20 | nontrivial | listed=0 | PENDING
+0 13 21 | trivial | listed=0 | cnf_sha256=43976a1706d58bda28e6aa30e903cdd1d6147fc4542f015a5226b9d308eb0ec1 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 14 0 | trivial | listed=0 | cnf_sha256=f5f5197484f8a0f2228c3fe29490a68300f8abd00c8c1b1235718fd6cbbde1f2 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 14 1 | trivial | listed=0 | cnf_sha256=f0125923b4af96ee374ca5175d923d74dc7f0752cf61e672f8856a9a4c7aaf3a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 14 2 | nontrivial | listed=0 | PENDING
+0 14 3 | nontrivial | listed=0 | PENDING
+0 14 4 | trivial | listed=0 | cnf_sha256=e3daa7804da29420a33a1a4913f956c479ddcb37f42ba629d5c9e7d70cb2728a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 14 5 | nontrivial | listed=0 | PENDING
+0 14 6 | nontrivial | listed=0 | PENDING
+0 14 7 | nontrivial | listed=0 | PENDING
+0 14 8 | nontrivial | listed=0 | PENDING
+0 14 9 | nontrivial | listed=1 | PENDING
+0 14 10 | nontrivial | listed=0 | PENDING
+0 14 11 | nontrivial | listed=1 | PENDING
+0 14 12 | nontrivial | listed=0 | PENDING
+0 14 13 | nontrivial | listed=0 | PENDING
+0 14 14 | trivial | listed=0 | cnf_sha256=0c3646f225dfb1c4e3450901873e9c02fa29b1f7d39b70d79d4107f921dc3e99 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 14 15 | nontrivial | listed=0 | PENDING
+0 14 16 | nontrivial | listed=1 | PENDING
+0 14 17 | nontrivial | listed=2 | PENDING
+0 14 18 | nontrivial | listed=1 | PENDING
+0 14 19 | nontrivial | listed=0 | PENDING
+0 14 20 | nontrivial | listed=1 | PENDING
+0 14 21 | trivial | listed=0 | cnf_sha256=dea25e676669babb860a1cd7b210eb6d9e69d1ab5e53acb9cd012f79e507c120 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 15 0 | trivial | listed=0 | cnf_sha256=4626c5951245ec4a954f3714ac516e7e5ebbf3247d26ec52de6c8bf087e97180 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 15 1 | trivial | listed=0 | cnf_sha256=ceb504990e62eaa41417783dc5d7a7cf62918fd17182e6e6c68682123a859ace | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 15 2 | trivial | listed=0 | cnf_sha256=c72f25ad214d0c34251e72baac61cd5b7320e0530fdaa5044c3634e075851104 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.3s
+0 15 3 | trivial | listed=0 | cnf_sha256=a74c3bf2585c2cf4253e3e957ffe90a21b152d0afc6c7ae9242d35d9c2b0cfe7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 15 4 | trivial | listed=0 | cnf_sha256=84054a733ee32d7f1b086af8e8323ff48ebbddfc64b58f5374dceb3a5f4c6077 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 15 5 | trivial | listed=0 | cnf_sha256=916d5b908dfc7bae5e8f2c9965894e7b256cf2123cdc23422fb7448209ce4914 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 15 6 | trivial | listed=0 | cnf_sha256=7338474359415a88d998968d9dd5c67f43373dcfe63a7f89abc7fcb7e5d70eff | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 15 7 | trivial | listed=0 | cnf_sha256=db0e48362d2cfb885d910ec11673e14fb78a235058bccb865ba246e897f3777b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 15 8 | trivial | listed=0 | cnf_sha256=64773d64918071811e115625c1ca04d878b7cef31cb545d3afdd7a6336dd45ac | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 15 9 | trivial | listed=0 | cnf_sha256=a768dc318a3155a9f1237f0db396376c9e02db3649425733de46ad9e229e2895 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 15 10 | trivial | listed=0 | cnf_sha256=eebdfe1436e17702dc46d2ce648a529130f92a635428b7f0195f4fde059c3e19 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 15 11 | trivial | listed=0 | cnf_sha256=3ba1b9226b73d9e8dc6c659b0a86ae87d95bc3dcde96ae508e5a3df66e907238 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 15 12 | trivial | listed=0 | cnf_sha256=96f5de6ff0e55bd7fd1bca814807175586bde74349b504192d2e8484aaeb629b | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 15 13 | trivial | listed=0 | cnf_sha256=016ae5dfc613da459bd9e7053646fdaeddb6262ee0bea49283a69979e08825c4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 15 14 | trivial | listed=0 | cnf_sha256=9a2f91a4bfbe32e5d0046774618acc7c2bdeb8aed9bd167bab542640b903a0a5 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 15 15 | trivial | listed=0 | cnf_sha256=88ff9a3ef0dd817777760746ad5fb6233836135a5accdf7e40ece25ba0037fc6 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 15 16 | trivial | listed=0 | cnf_sha256=29debbed1619ed4df4dd5233d69819d7463226ca6f9af7b3cebf9fe3bafaa6dd | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 15 17 | trivial | listed=0 | cnf_sha256=08f9cb11c19d905c63bb2168c47b8413bc6a35253b73a65e5ffc9ff5df8918b5 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 15 18 | trivial | listed=0 | cnf_sha256=46f473291f53544e9cadccc171b880ec8ba00e279175c4cb537472128289e3de | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 15 19 | trivial | listed=0 | cnf_sha256=fe0b9164b6fcff72b4d0e7186abc9c58287f0f06683f708df22fff409a3df74a | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 15 20 | trivial | listed=0 | cnf_sha256=2d4d54b7beb3ae7963aea69602b4113e0b5cb4210b4c495d33fd440150a03de7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 15 21 | trivial | listed=0 | cnf_sha256=097f0ae6438ba3411529c4086f0521cd7bb4ac00df6c31d8231a1a65ecf8cc65 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.3s
+0 16 0 | trivial | listed=0 | cnf_sha256=d73797e79d53012714c197eee83ca7b7551bfcd42972abddac3c24cc15ae9f70 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 16 1 | trivial | listed=0 | cnf_sha256=8691c2829adcb17bfaa92be5289139e92cbf7e7371aa0a1f70e06c3685c802de | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 16 2 | nontrivial | listed=0 | PENDING
+0 16 3 | nontrivial | listed=0 | PENDING
+0 16 4 | trivial | listed=0 | cnf_sha256=58758b2de54504257dbd5afb4acc7d117121e70434fc8fb880354d6100f616e8 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 16 5 | nontrivial | listed=0 | PENDING
+0 16 6 | nontrivial | listed=0 | PENDING
+0 16 7 | nontrivial | listed=1 | PENDING
+0 16 8 | trivial | listed=0 | cnf_sha256=56f5c79ee156fe44c3e75587b43303aacee5f9b584ac43de92ecb88cd4e95f84 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 16 9 | nontrivial | listed=0 | PENDING
+0 16 10 | nontrivial | listed=1 | PENDING
+0 16 11 | nontrivial | listed=0 | PENDING
+0 16 12 | nontrivial | listed=1 | PENDING
+0 16 13 | nontrivial | listed=1 | PENDING
+0 16 14 | nontrivial | listed=0 | PENDING
+0 16 15 | nontrivial | listed=1 | PENDING
+0 16 16 | trivial | listed=0 | cnf_sha256=50bea5fd070d0b7823d544e592cdf44ed5584984f2b48760f8a504e6674d61b9 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 16 17 | nontrivial | listed=2 | PENDING
+0 16 18 | nontrivial | listed=0 | PENDING
+0 16 19 | nontrivial | listed=1 | PENDING
+0 16 20 | nontrivial | listed=1 | PENDING
+0 16 21 | trivial | listed=0 | cnf_sha256=fd95ce1c6754e74b8907ec393e68bac1f2d8afc6945e72e97a9f78aebbfd8ad0 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 17 0 | trivial | listed=0 | cnf_sha256=3f0bb879b873bb544b230cf8f1235067691a3cc510320584821b0f9e0b1510f4 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 17 1 | nontrivial | listed=0 | PENDING
+0 17 2 | nontrivial | listed=1 | PENDING
+0 17 3 | nontrivial | listed=0 | PENDING
+0 17 4 | trivial | listed=0 | cnf_sha256=10c8c82273909ee89d4e6ad628ab2e38463c91da848ccf04027a7d01c133571d | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 17 5 | nontrivial | listed=0 | PENDING
+0 17 6 | nontrivial | listed=1 | PENDING
+0 17 7 | trivial | listed=0 | cnf_sha256=d98b2ef522027ba948fcf0528bc6fad72c5e707b63f2ec46be0bcd6c3eebe322 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 17 8 | trivial | listed=0 | cnf_sha256=b065b693433c72d6b54bede13fead7891f267d93aceddd8fcad07b26919f8c11 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 17 9 | nontrivial | listed=1 | PENDING
+0 17 10 | nontrivial | listed=0 | PENDING
+0 17 11 | nontrivial | listed=1 | PENDING
+0 17 12 | nontrivial | listed=0 | PENDING
+0 17 13 | nontrivial | listed=0 | PENDING
+0 17 14 | nontrivial | listed=0 | PENDING
+0 17 15 | nontrivial | listed=0 | PENDING
+0 17 16 | nontrivial | listed=0 | PENDING
+0 17 17 | trivial | listed=0 | cnf_sha256=65fe0b481c872f53db6fcb39752e7fbd9360f5d1b51d5cd054125e9439d240f1 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.5s
+0 17 18 | nontrivial | listed=1 | PENDING
+0 17 19 | nontrivial | listed=1 | PENDING
+0 17 20 | nontrivial | listed=0 | PENDING
+0 17 21 | trivial | listed=0 | cnf_sha256=bd9eb0a68c2a788f724331df1dbc89f0de13d73a16c22f07ad1e732f874fe560 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 18 0 | trivial | listed=0 | cnf_sha256=728c135608b0d4d00cae82fd3e378c1bed00dbb9ec5cd68b35e529d961541110 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 18 1 | nontrivial | listed=0 | PENDING
+0 18 2 | nontrivial | listed=0 | PENDING
+0 18 3 | nontrivial | listed=2 | PENDING
+0 18 4 | trivial | listed=0 | cnf_sha256=a42215bcc01ee08a87fb843f2b41f780d205221ff9ae5fcba610ea415ca67b83 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 18 5 | nontrivial | listed=0 | PENDING
+0 18 6 | nontrivial | listed=0 | PENDING
+0 18 7 | nontrivial | listed=2 | PENDING
+0 18 8 | nontrivial | listed=0 | PENDING
+0 18 9 | nontrivial | listed=0 | PENDING
+0 18 10 | nontrivial | listed=0 | PENDING
+0 18 11 | nontrivial | listed=0 | PENDING
+0 18 12 | nontrivial | listed=1 | PENDING
+0 18 13 | nontrivial | listed=0 | PENDING
+0 18 14 | nontrivial | listed=0 | PENDING
+0 18 15 | trivial | listed=0 | cnf_sha256=4e5ae4fbaec886fd18177a04c555eab778b7669362ae37a5aeae693cade35d32 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.2s
+0 18 16 | nontrivial | listed=0 | PENDING
+0 18 17 | nontrivial | listed=0 | PENDING
+0 18 18 | trivial | listed=0 | cnf_sha256=e005101bd972864f576fccdae7f2b480ca8897951c80aecad764a94b3e8a06c6 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 18 19 | nontrivial | listed=1 | PENDING
+0 18 20 | trivial | listed=0 | cnf_sha256=6f9eecafee9b23bf8a5aff167ea04d26f33c156dd4c7a1a117b26aa01bf8bdc7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s
+0 18 21 | trivial | listed=0 | cnf_sha256=5c44aa3a2165e8fc177d93ce5b58676cedeb95f051800f2e62aea86a0094ece7 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.2s
+0 19 0 | trivial | listed=0 | cnf_sha256=d1cf3db9e20e892ddaaa5db56f85136740dd9cbb671d2426b6bb20c7bdc4eb24 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 19 1 | nontrivial | listed=1 | PENDING
+0 19 2 | trivial | listed=0 | cnf_sha256=75e6a994c66daf14f47175d0a664a783dd5bf8d0140ee99f90c19f6616229fb2 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 19 3 | nontrivial | listed=1 | PENDING
+0 19 4 | trivial | listed=0 | cnf_sha256=f8ad30922c17fbf5a9d0aeb5e0d961a9cd9834400df6df6d180f8ac53a57e00f | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 19 5 | nontrivial | listed=1 | PENDING
+0 19 6 | nontrivial | listed=0 | PENDING
+0 19 7 | nontrivial | listed=1 | PENDING
+0 19 8 | nontrivial | listed=1 | PENDING
+0 19 9 | nontrivial | listed=0 | PENDING
+0 19 10 | nontrivial | listed=0 | PENDING
+0 19 11 | nontrivial | listed=0 | PENDING
+0 19 12 | nontrivial | listed=0 | PENDING
+0 19 13 | nontrivial | listed=0 | PENDING
+0 19 14 | nontrivial | listed=0 | PENDING
+0 19 15 | nontrivial | listed=1 | PENDING
+0 19 16 | nontrivial | listed=0 | PENDING
+0 19 17 | nontrivial | listed=3 | PENDING
+0 19 18 | nontrivial | listed=0 | PENDING
+0 19 19 | trivial | listed=0 | cnf_sha256=cc4c8b40148ffa23543a68664136fbd66cbfc2e0c144aab50ba7eef491187221 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 19 20 | nontrivial | listed=1 | PENDING
+0 19 21 | trivial | listed=0 | cnf_sha256=77e589b73528165010f7cd0e045746435259a3ca1579ab83a5970c3527b004b8 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 20 0 | trivial | listed=0 | cnf_sha256=c281dfb37645332fb13319c762e5ab49219868f75236397fc02b6d6896089f8c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.5s
+0 20 1 | nontrivial | listed=1 | PENDING
+0 20 2 | nontrivial | listed=0 | PENDING
+0 20 3 | nontrivial | listed=0 | PENDING
+0 20 4 | trivial | listed=0 | cnf_sha256=bb6c6958b5d0a822e8daab4002e81972d4ecee7ba0e6b03ff75b5354ed73f814 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 20 5 | nontrivial | listed=0 | PENDING
+0 20 6 | nontrivial | listed=0 | PENDING
+0 20 7 | nontrivial | listed=0 | PENDING
+0 20 8 | nontrivial | listed=0 | PENDING
+0 20 9 | nontrivial | listed=1 | PENDING
+0 20 10 | nontrivial | listed=1 | PENDING
+0 20 11 | nontrivial | listed=0 | PENDING
+0 20 12 | nontrivial | listed=0 | PENDING
+0 20 13 | nontrivial | listed=1 | PENDING
+0 20 14 | nontrivial | listed=1 | PENDING
+0 20 15 | nontrivial | listed=0 | PENDING
+0 20 16 | nontrivial | listed=0 | PENDING
+0 20 17 | trivial | listed=0 | cnf_sha256=23cc896aa9217b431498a8efced3bd77aeda5406b59d05a9f56b87cc4113bc44 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.1s check=0.4s
+0 20 18 | nontrivial | listed=1 | PENDING
+0 20 19 | nontrivial | listed=0 | PENDING
+0 20 20 | trivial | listed=0 | cnf_sha256=1c30b224658d09ed690277299cb97d6b8cfdc16f31c987e6b04f1bb8cad873ca | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 20 21 | trivial | listed=0 | cnf_sha256=b6a3abd2bea4b5f21dacd990ce7d8ec6b5b38f052084931ad6bf7c7f094d3429 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 21 0 | trivial | listed=0 | cnf_sha256=0373ee370b57034786cb0ab4174c40a97fc19816de327f896f7edc2dd5790e5c | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 21 1 | nontrivial | listed=1 | PENDING
+0 21 2 | nontrivial | listed=0 | PENDING
+0 21 3 | nontrivial | listed=0 | PENDING
+0 21 4 | trivial | listed=0 | cnf_sha256=d99b85eb8bdbaf633b75dcb98752ec61e54cb815f96812efddf6079215f56ded | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.4s
+0 21 5 | trivial | listed=0 | cnf_sha256=03278b8d1605166af68f22b4818d3f2c8367e76e89c165f42241090cbe1991fa | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 21 6 | nontrivial | listed=0 | PENDING
+0 21 7 | nontrivial | listed=0 | PENDING
+0 21 8 | nontrivial | listed=1 | PENDING
+0 21 9 | nontrivial | listed=0 | PENDING
+0 21 10 | trivial | listed=0 | cnf_sha256=301e0036f03d8fe1f54b13acfd1c822d6c801d51de701050c80072064474be14 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.3s
+0 21 11 | nontrivial | listed=1 | PENDING
+0 21 12 | nontrivial | listed=0 | PENDING
+0 21 13 | nontrivial | listed=1 | PENDING
+0 21 14 | nontrivial | listed=0 | PENDING
+0 21 15 | nontrivial | listed=1 | PENDING
+0 21 16 | nontrivial | listed=1 | PENDING
+0 21 17 | nontrivial | listed=0 | PENDING
+0 21 18 | nontrivial | listed=0 | PENDING
+0 21 19 | nontrivial | listed=1 | PENDING
+0 21 20 | nontrivial | listed=2 | PENDING
+0 21 21 | trivial | listed=0 | cnf_sha256=89c889fd830b73fbe203b0c74de0f387567d7ad44f1aadb0628dbf85b582f8d6 | nodes=0 lemmas=1 full=0 trivial=1 | drat-trim: s VERIFIED exit=0 | core: 1 of 2 lemmas in core ; 0 RAT lemmas in core; 0 redundant literals in core lemmas | gen=0.0s check=0.2s

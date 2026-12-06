@@ -1,0 +1,9 @@
+n=22 options=3196
+root cell (0,5) with 119 options
+nodes=124567 time=1.0s
+nodes by depth: 0 119 4333 44681 75361 72
+NO_EXACT_COVER
+
+real	0m1.152s
+user	0m5.483s
+sys	0m0.075s

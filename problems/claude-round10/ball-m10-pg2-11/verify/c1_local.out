@@ -1,0 +1,63 @@
+== triangle, 33 points: k=9, predicted vanishing set is EMPTY (vacuous) ==
+triangle P=(0, 0, 1)                                    |Q|=32 b=33 k= 9 cond=True F^top in I^2=True  pred zero c_i [] nonzero among them: []
+    G coefficient c_10 = 1 (nonzero at vertex shows the k<=8 pattern really stops at k=9)
+triangle P=(0, 1, 2)                                    |Q|=32 b=33 k= 9 cond=True F^top in I^2=True  pred zero c_i [] nonzero among them: []
+    G coefficient c_10 = 10 (nonzero at vertex shows the k<=8 pattern really stops at k=9)
+triangle P=(1, 0, 5)                                    |Q|=32 b=33 k= 9 cond=True F^top in I^2=True  pred zero c_i [] nonzero among them: []
+    G coefficient c_10 = 4 (nonzero at vertex shows the k<=8 pattern really stops at k=9)
+triangle+4 random, P random                             |Q|=36 b=37 k=13 cond=True F^top in I^2=True  pred zero c_i [] nonzero among them: []
+triangle+2 random, P random                             |Q|=34 b=35 k=11 cond=True F^top in I^2=True  pred zero c_i [] nonzero among them: []
+triangle+3 random, P random                             |Q|=35 b=36 k=12 cond=True F^top in I^2=True  pred zero c_i [] nonzero among them: []
+triangle+4 random, P random                             |Q|=36 b=37 k=13 cond=True F^top in I^2=True  pred zero c_i [] nonzero among them: []
+triangle+1 random, P random                             |Q|=33 b=34 k=10 cond=True F^top in I^2=True  pred zero c_i [] nonzero among them: []
+projective triangle size 18 blocking True
+Redei x^6 size 18 blocking True
+random minimal blocking sets of size <=19 found: []
+line + proj.triangle                                    |Q|=30 b=31 k= 7 cond=True F^top in I^2=True  pred zero c_i [8, 9, 10] nonzero among them: []
+(line thru P minus P) + proj.triangle                   |Q|=29 b=30 k= 6 cond=True F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+line + proj.triangle                                    |Q|=30 b=31 k= 7 cond=True F^top in I^2=True  pred zero c_i [8, 9, 10] nonzero among them: []
+(line thru P minus P) + proj.triangle                   |Q|=29 b=30 k= 6 cond=True F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+line + proj.triangle                                    |Q|=30 b=31 k= 7 cond=True F^top in I^2=True  pred zero c_i [8, 9, 10] nonzero among them: []
+(line thru P minus P) + proj.triangle                   |Q|=29 b=30 k= 6 cond=True F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+line + proj.triangle                                    |Q|=30 b=31 k= 7 cond=True F^top in I^2=True  pred zero c_i [8, 9, 10] nonzero among them: []
+(line thru P minus P) + proj.triangle                   |Q|=29 b=30 k= 6 cond=True F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+line + Redei x^6                                        |Q|=30 b=31 k= 7 cond=True F^top in I^2=True  pred zero c_i [8, 9, 10] nonzero among them: []
+(line thru P minus P) + Redei x^6                       |Q|=29 b=30 k= 6 cond=True F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+line + Redei x^6                                        |Q|=30 b=31 k= 7 cond=True F^top in I^2=True  pred zero c_i [8, 9, 10] nonzero among them: []
+(line thru P minus P) + Redei x^6                       |Q|=29 b=30 k= 6 cond=True F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+line + Redei x^6                                        |Q|=30 b=31 k= 7 cond=True F^top in I^2=True  pred zero c_i [8, 9, 10] nonzero among them: []
+(line thru P minus P) + Redei x^6                       |Q|=29 b=30 k= 6 cond=True F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+line + Redei x^6                                        |Q|=30 b=31 k= 7 cond=True F^top in I^2=True  pred zero c_i [8, 9, 10] nonzero among them: []
+(line thru P minus P) + Redei x^6                       |Q|=29 b=30 k= 6 cond=True F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+two lines not through P                                 |Q|=24 b=25 k= 1 cond=True F^top in I^2=True  pred zero c_i [2, 3, 4, 5, 6, 7, 8, 9, 10] nonzero among them: []
+== negative controls (condition fails) ==
+NEG line + proj.triangle minus 1 pt                     |Q|=29 b=30 k= 6 cond=False F^top in I^2=False  pred zero c_i [7, 8, 9, 10] nonzero among them: [7, 8, 9, 10]
+NEG line + proj.triangle minus 1 pt                     |Q|=29 b=30 k= 6 cond=False F^top in I^2=False  pred zero c_i [7, 8, 9, 10] nonzero among them: [7, 8, 9, 10]
+NEG line + proj.triangle minus 1 pt                     |Q|=29 b=30 k= 6 cond=False F^top in I^2=False  pred zero c_i [7, 8, 9, 10] nonzero among them: [7, 8, 9, 10]
+NEG line + proj.triangle minus 1 pt                     |Q|=29 b=30 k= 6 cond=False F^top in I^2=False  pred zero c_i [7, 8, 9, 10] nonzero among them: [7, 8, 9, 10]
+NEG line + Redei x^6 minus 1 pt                         |Q|=29 b=30 k= 6 cond=False F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+NEG line + Redei x^6 minus 1 pt                         |Q|=29 b=30 k= 6 cond=False F^top in I^2=True  pred zero c_i [7, 8, 9, 10] nonzero among them: []
+NEG line + Redei x^6 minus 1 pt                         |Q|=29 b=30 k= 6 cond=False F^top in I^2=False  pred zero c_i [7, 8, 9, 10] nonzero among them: [7, 8, 9, 10]
+NEG line + Redei x^6 minus 1 pt                         |Q|=29 b=30 k= 6 cond=False F^top in I^2=False  pred zero c_i [7, 8, 9, 10] nonzero among them: [7]
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: [9, 10]
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: [8, 10]
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: [8, 9, 10]
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: [8, 9, 10]
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: [8, 10]
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: [8, 9, 10]
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: [8, 9, 10]
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: None
+NEG random 30-set                                       |Q|=30 b=31 k= 7 cond=False F^top in I^2=False  pred zero c_i [8, 9, 10] nonzero among them: [8, 10]
+negative controls: condition violated in 28 cases, F^top not in I^2 in 26 of them
+positive cases run: 8  failures: none

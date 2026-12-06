@@ -1,0 +1,53 @@
+== control n=3
+common_transversals=0 enum_nodes=4
+exact_cover_exists=no xc_nodes=1
+part=0/2 common_transversals=0 enum_nodes=3
+part=1/2 common_transversals=0 enum_nodes=2
+v4 list == v1 list
+list_ok transversals=0 (all verified common transversals, no duplicates)
+cell_coverage min=0 max=0 cells_with_zero=9
+exact_cover_exists=no xc_nodes=1
+== control n=7
+common_transversals=28 enum_nodes=190
+exact_cover_exists=yes xc_nodes=8
+part=0/2 common_transversals=16 enum_nodes=109
+part=1/2 common_transversals=12 enum_nodes=82
+v4 list == v1 list
+list_ok transversals=28 (all verified common transversals, no duplicates)
+cell_coverage min=4 max=4 cells_with_zero=0
+exact_cover_exists=yes xc_nodes=8
+cover_check=ok
+== control n=11
+common_transversals=88 enum_nodes=4742
+exact_cover_exists=yes xc_nodes=12
+part=0/2 common_transversals=48 enum_nodes=2587
+part=1/2 common_transversals=40 enum_nodes=2156
+v4 list == v1 list
+list_ok transversals=88 (all verified common transversals, no duplicates)
+cell_coverage min=8 max=8 cells_with_zero=0
+exact_cover_exists=yes xc_nodes=12
+cover_check=ok
+== control n=13
+common_transversals=4524 enum_nodes=75518
+exact_cover_exists=yes xc_nodes=361
+part=0/2 common_transversals=2436 enum_nodes=40664
+part=1/2 common_transversals=2088 enum_nodes=34855
+v4 list == v1 list
+list_ok transversals=4524 (all verified common transversals, no duplicates)
+cell_coverage min=348 max=348 cells_with_zero=0
+exact_cover_exists=yes xc_nodes=361
+cover_check=ok
+== MAIN n=22 enumeration (2 parts in parallel)
+part=0/2 common_transversals=1554 enum_nodes=10203619802
+part=1/2 common_transversals=1642 enum_nodes=10199745681
+enum wall seconds: 1581
+lines: 3196
+sha256(LC_ALL=C text-sorted list; one transversal per line = columns for rows 0..21, space-separated, LF):
+3415f88f064c108c9ac18b99b491bcca62c3be800730971131ce61038a5734f9  A_transversals.txt
+== MAIN exact cover
+latin_L=1 latin_M=1 orthogonal=1
+list_ok transversals=3196 (all verified common transversals, no duplicates)
+cell_coverage min=119 max=361 cells_with_zero=0
+exact_cover_exists=no xc_nodes=124567
+xc elapsed 1.23 s, maxrss 3172 KB
+ALLDONE

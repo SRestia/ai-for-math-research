@@ -1,0 +1,3 @@
+{"m": 13, "cls": 1, "flags": ["diseq", "lin2"], "status": "INFEASIBLE", "seconds": 111.68, "workers": 4, "time_limit": 200.0, "conflicts": 1666438, "branches": 3038005}
+{"m": 13, "cls": 1, "flags": ["coupled", "diseq"], "status": "UNKNOWN", "seconds": 200.03, "workers": 4, "time_limit": 200.0, "conflicts": 457821, "branches": 967862}
+{"m": 18, "cls": 0, "flags": ["diseq", "minm"], "status": "KILLED_NO_RESULT", "seconds": 620, "workers": 4, "note": "stopped by hand at 00:12:33 to free threads; started 00:02:13"}

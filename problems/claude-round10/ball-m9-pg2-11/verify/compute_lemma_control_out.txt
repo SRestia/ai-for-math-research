@@ -1,0 +1,3 @@
+positive control: accepted moves 9551, distinct sampled configs 300, lemma holds in 300
+  last config: max line multiplicity 3, #distinct lines 18, max coverage 36
+negative control (coverage violated): 1000 configs, condition (2) fails in 977

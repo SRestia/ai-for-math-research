@@ -1,0 +1,5 @@
+{"note": "m=18 HiGHS probes on classes 14 and 130 (6 five-lines each, started 00:29:20) and the first launch of class 64 were stopped by hand at 00:30:50 without result, to free threads for 8-five-line classes (64, 74, 104 relaunched with a 2400 s limit)"}
+{"note": "m=18 HiGHS probe on class 74 (8 five-lines, started 00:30:55) stopped by hand at 00:46 after ~910 s without result, to free a thread for the m=13 rerun of class 5"}
+{"note": "00:58: stopped by hand: duplicate run of m=13 class 76 (already INFEASIBLE in the log), and the main sweep processes for blocks 42-62 and 63-83 (their remaining classes were covered by dedicated runs: 52 and 77 with a 3600 s limit, 57/81/82/83 by helper loops)"}
+{"note": "01:14: stopped by hand the two remaining main sweep processes (blocks 0-20 and 21-41; they would have re-run classes already done) and one duplicate run of class 36; classes 13 and 35 restarted as dedicated runs"}
+{"note": "01:19: stopped a duplicate re-run of m=13 class 13 (already INFEASIBLE in the log). Left running on purpose: m=13 classes 52 and 77, HiGHS, 3600 s limit each, started 00:54:09 and 00:58:13"}

@@ -1,0 +1,6 @@
+n=7 list=28 FULL: cadical_exit=20 s UNSATISFIABLE | drat-trim: s VERIFIED c verification time: 0.130 seconds  | cnf_sha256=ae579a3b1ad88f67b5dadc250599dd2170b0500bfcb13ab74865e7408c35453a | p cnf 49 644
+n=7 SKIP-ONE: tested=28  SAT_and_model_equals_omitted=28  bad=0
+n=11 list=88 FULL: cadical_exit=20 s UNSATISFIABLE | drat-trim: s VERIFIED c verification time: 0.149 seconds  | cnf_sha256=91d29981b6fd5b22dcfafab20a8b4934ad3708bacf56ecf011bce689c19b8b9a | p cnf 121 2552
+n=11 SKIP-ONE: tested=88  SAT_and_model_equals_omitted=88  bad=0
+n=13 list=4524 FULL: cadical_exit=20 s UNSATISFIABLE | drat-trim: s VERIFIED c verification time: 0.752 seconds  | cnf_sha256=54e4bc29ffbf95adf2ad9a191599aa06c2b0fb9e82b77ce3a38e6ff545766e46 | p cnf 169 8632
+n=13 SKIP-ONE: tested=48  SAT_and_model_equals_omitted=48  bad=0

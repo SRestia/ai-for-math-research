@@ -1,0 +1,3 @@
+{"note": "02:31 killed by hand without result: HiGHS 104 {lbcut,minimal} after 1060 s; SCIP 104 {lbcut,holeline} after 250 s; HiGHS m13 cls 77 {lbcut} after 690 s; earlier (02:07, 02:20) killed chain runs: 18/3, 18/14 (stuck >11 min in sub j0:19-21-22-22-21), 18/24 chain base (>22 min total), 18/24 chain lbcut, 13/77 chain (stuck 18 min in j0:19-21-22-22-21)"}
+{"note": "02:39 killed by hand without result: HiGHS 18/104 {lbcut,holeline} after 1170 s (baseline 690 s)"}
+{"note": "03:15 killed by hand without result: CP-SAT 4w 18/24 {lbcut,holeline,genline} after 600 s (179 s without genline) - the general line/plane lemma as 775 extra booleans + 4650 rows makes CP-SAT slower; not used"}

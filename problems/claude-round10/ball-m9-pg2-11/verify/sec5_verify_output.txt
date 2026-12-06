@@ -1,0 +1,46 @@
+== (5) energy identity: sum_d K_d = n^2-61n+1188 ==
+ t=8 n=35 sumK=278 formula=278
+ t=9 n=34 sumK=270 formula=270
+ t=10 n=33 sumK=264 formula=264
+ 34 mod 11 = 1 (invertible -> centroid translation OK)
+
+== inner directions for t=9: u in {0..6}^11, sum 12 ==
+ vectors enumerated: 613613  satisfying missing-coefficient condition: 583
+ direct-multiplication cross-check failures: 0
+ #positive parts distribution (no lemma restriction imposed): Counter({6: 242, 7: 220, 5: 110, 11: 11})
+ heavy (has part 6): 220  types: Counter({(6, 2, 1, 1, 1, 1): 110, (6, 1, 1, 1, 1, 1, 1): 110})
+ heavy energies: Counter({((6, 2, 1, 1, 1, 1), 31): 110, ((6, 1, 1, 1, 1, 1, 1), 29): 110})
+ heavy with C1=0: 20  all have u_0>=1: True  u_0 values: Counter({1: 10, 2: 10})
+ heavy C1=0 matching form (8) with d0=0: 20 / 20
+ heavy solutions with <5 positive parts: []
+ non-heavy, lemma-admissible (5..7 positive parts): count 352  max energy 21
+   types attaining max: Counter({(4, 3, 2, 2, 1): 110})
+   with C1=0 too: max energy 21
+   all non-heavy (any #parts) max energy 21
+   any (5,4,1,1,1)? False
+ partitions of 12, max<=5, 5..7 parts, energy>27:
+    (5, 4, 1, 1, 1) 31
+
+== (5,4,1,1,1): linear system and U(Z) ==
+ (a,b,c)= (5, 3, 8)  values on 0..10: [8, 6, 9, 1, 10, 9, 4, 1, 6, 3, 9]
+ GPT eqs: 0 0 0
+
+== inequality 267 <= 31h + 27(9-h) ==
+ feasible h: [6, 7, 8, 9]
+
+== O in A: sum_d N_0 = 34 + 11*1_A(O); lower bound 3*4+9*2+h ==
+ h=6 lower bound 36 vs 34
+ h=7 lower bound 37 vs 34
+ h=8 lower bound 38 vs 34
+ h=9 lower bound 39 vs 34
+
+== Lemma (1-var form) sanity: deg-18 split poly over F_11, coeffs x^8,x^9,x^10 zero ==
+ w=1: solutions 0
+ w=2: solutions 0
+ w=3: solutions 0
+ w=4: solutions 0
+ w=5: solutions 0
+ w=9: solutions 0
+ w=10: solutions 0
+ w=11: solutions 0
+done

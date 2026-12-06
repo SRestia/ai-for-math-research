@@ -1,0 +1,5 @@
+# cadical 1.7.3 探测: 4 个非平凡立方体 (21:a 0:b 1:c), 二进制 DRAT, drat-trim 检查。2026-12-06 12:55-13:01, 与其他进程并行 (共 5-6 个进程)。
+cube (21,5,9) | p cnf 484 23615 sha256=23b4a3680b96fe011e6bce9511a34ef4c2b30cb003d645ba07aba897d595f905 | cadical: s UNSATISFIABLE wall=115.62 conflicts=2472260 | drat-trim: s VERIFIED verification time: 132.646 seconds ; 2068300 of 2596997 lemmas in core
+cube (0,3,7) | p cnf 484 23615 sha256=8da6e96910c327a54298cac1f293549d33fc7b1bd621fca5aec2737d34934421 | cadical: s UNSATISFIABLE wall=139.44 conflicts=2364035 | drat-trim: s VERIFIED verification time: 142.565 seconds ; 1975015 of 2475762 lemmas in core
+cube (0,10,15) | p cnf 484 23615 sha256=ee6eb2f517a6e3eb565fc2ab2c9e717cd959cef4524eee0f01b4ab3ba075c570 | cadical: s UNSATISFIABLE wall=129.08 conflicts=2289174 | drat-trim: s VERIFIED verification time: 139.018 seconds ; 1965035 of 2373094 lemmas in core
+cube (21,12,2) | p cnf 484 23615 sha256=6c6bccc9eec1fe2a35d4aa902a1fd1afc26778f025e644767982962d1cfed1f9 | cadical: s UNSATISFIABLE wall=121.24 conflicts=2171613 | drat-trim: s VERIFIED verification time: 123.711 seconds ; 1809256 of 2236019 lemmas in core

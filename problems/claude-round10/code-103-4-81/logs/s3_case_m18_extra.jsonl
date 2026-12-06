@@ -1,0 +1,2 @@
+{"m": 18, "cls": 0, "mask": 524286, "stab": 20, "line_hist": {"0": 2, "3": 11, "4": 15, "5": 3}, "mode": "extra", "gb": 22, "status": "UNKNOWN", "seconds": 120.46, "workers": 4, "time_limit": 120.0, "conflicts": 469168, "branches": 2487642, "check": null, "solution": null}
+{"m": 18, "cls": 1, "mask": 1015806, "stab": 8, "line_hist": {"0": 2, "2": 1, "3": 8, "4": 18, "5": 2}, "mode": "extra", "gb": 22, "status": "UNKNOWN", "seconds": 120.04, "workers": 4, "time_limit": 120.0, "conflicts": 1850440, "branches": 3362981, "check": null, "solution": null}

@@ -1,0 +1,5 @@
+Sun Dec  6 06:02:38 +08 2026
+$ rupcheck FOUND_cover.cnf cert/FOUND_cover.drup
+c formula: 3144862 clauses
+c proof: 124567 lemmas checked
+s VERIFIED UNSAT

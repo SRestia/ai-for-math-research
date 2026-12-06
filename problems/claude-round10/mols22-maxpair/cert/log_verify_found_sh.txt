@@ -1,0 +1,9 @@
+Sun Dec  6 06:05:22 +08 2026
+1. L, M Latin of order 22 and orthogonal: OK
+2. 3196 listed common transversals, all valid and distinct: OK
+   per-cell counts: min 119 max 361
+3. exact cover search: nodes=124567 time=55.0s by depth=[(0, 1), (1, 119), (2, 4333), (3, 44681), (4, 75361), (5, 72)]
+PY_NO_EXACT_COVER
+ctrans2: n=22 common_transversals=3196 nodes=9463479672 time=1952.3s
+STEP 2 OK: independent enumeration == list (complete)
+Sun Dec  6 06:37:26 +08 2026

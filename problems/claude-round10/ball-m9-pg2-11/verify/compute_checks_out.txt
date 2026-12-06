@@ -1,0 +1,73 @@
+## Section 1
+sum i x_i = 516  sum i(i-1) x_i = 1806
+sum e = 117  sum e(e-1) = 306  sum e^2 = 423  423>3*117: True
+=> e_max >= ceil(423/117) = 4  so t >=  7
+point identity: P in B sum e = 18 ; P not in B sum e = 7
+partitions of 7: 15  doc list equals: True
+outer pt on 10-line (e=7): other parts: [(7,)]
+outer pt on 9-line (e=6):  [(6, 1)]
+t=7 integer solutions (x3..x7) with x7<=18: [(100, 0, 0, 15, 18)]
+  identity sum e(e-3) = 4x7-2x4-2x5 = 72 : True
+  (a,b) with 4a+3b=18: [(0, 6), (3, 2)]  18*7= 126  ->#a=3 points: 42  C(18,2)= 153  42*C(3,2)= 126
+x3 bounds: 43*4/3 = 172/3  43*6/3 = 86
+## Section 3
+n=33: n(n-1)+12n-72n+1188 = 264, n^2-61n+1188 = 264
+n=34: n(n-1)+12n-72n+1188 = 270, n^2-61n+1188 = 270
+n=35: n(n-1)+12n-72n+1188 = 278, n^2-61n+1188 = 278
+identity (5) on 30 random affine sets: True ; reconstruction (10): True
+identity (6) (11 positions) on random u: True
+E_d top coefficients j=1..9 equal C_j (H_d) on 20 random sets: True
+## Section 4 (t=10)
+Z^3+3Z^2+6Z-1 values s=0..10: [10, 9, 9, 5, 3, 9, 7, 3, 3, 2, 6]  doc: [10,9,9,5,3,9,7,3,3,2,6]
+Newton from p1=p2=p3=-3: cubic coeffs [Z^0..Z^3] = [10, 6, 3, 1]
+(5,3,1,1,1) with 5@0,3@1: valid single-triples: []
+energy check 264 <= 30h+24(10-h) -> h>= 4
+264 <= 30h+14(10-h) & 30h<=264 -> h in [8]
+Z^4=-c nonzero solutions max over c: 2
+max #nonzero T with f(T)^2=1 over all f (deg<=4, f(0)=0): 6  (doc: 8 is impossible)
+-1 is square mod 11: False
+## Section 5 (t=9)
+(5,4,1,1,1): cubic Z^3+aZ^2+bZ+c with [c,b,a] = [8, 3, 5]  nullspace: []  doc U = Z^3+5Z^2+3Z+8 -> [8,3,5]
+  doc's equations reproduce: rows [[0, 1, 7], [1, 7, 6], [7, 6, 7]] rhs [5, 4, 10]
+U values s=0..10: [8, 6, 9, 1, 10, 9, 4, 1, 6, 3, 9]  doc: [8,6,9,1,10,9,4,1,6,3,9]
+267<=31h+27(9-h) -> h>= 6
+O-argument: 3*4+9*2+6 = 36
+## Section 6 (t=8)
+(5,5,..): [c,b,a] = [1, 4, 4]  null: []  doc (a,b,c)=(4,4,1)
+  doc equations rows [[1, 6, 10], [6, 10, 1], [10, 1, 5]] rhs [10, 6, 1]
+  roots of Z^3+4Z^2+4Z+1: [2, 6, 10]  (-1,2,1/2) = (10, 2, 6)
+  roots symmetric about 1/2 under s->1-s: True
+(5,4,...): quartic [d0,c,b,a] particular = [8, 10, 7, 0]  null: [[8, 3, 5, 1]]
+  doc equations rows [[0, 1, 7, 6], [1, 7, 6, 7], [7, 6, 7, 1]] rhs [4, 10, 0]
+  T(Z) (a=0 member) coeffs Z^0..Z^4: [8, 10, 7, 0, 1]  doc T = Z^4+7Z^2-Z+8 -> [8,10,7,0,1]
+  null vector (as poly Z^0..Z^3) equals U: True
+  -T(s)/U(s) table: [10, 3, 3, 5, 9, 0, 3, 5, 9, 4, 3]  doc: [10,3,3,5,9,0,3,5,9,4,3]
+  a-values hit by >=3 s outside {0,1}: [3]  ; T+3U at 1: 0
+  energy bounds: (4,4,3,1,1) K= 28  (5,3,3,1,1) K= 30
+  (9): 270-2z <= 240+8h: h>0 for all z<=4: True ; z<=2 -> h>= 4
+  sum_{s} s^2 = 0 ; 10+18 mod 11 = 6 ; 20*15 = 300 <=306
+  matrix rows j=1,3,5,7 cols s=1..5: kernel basis: [[9, 7, 5, 3, 1]]  (doc: span of (1,2,3,4,5))
+  even power sums over nonzero s (2,4,6,8): [0, 0, 0, 0]
+  for every lambda!=0, |lambda s| (s=1..5) is a permutation of 1..5: True
+  nondegenerate binary quadratic forms: char-sum over 12 directions always 0: True ; max #nonzero-square values: 6 (need 9)
+  degenerate forms with a nonzero square value are squares of linear forms: True
+  sum_x chi(x^2-c) for c!=0: [-1]
+  5^2 mod 11 = 3 ; 14 mod 11 = 3 ; 3 is square: True ; 5w not in {0,+-w,+-3w}: True
+  alt ending bounds: u0=1 K<=  26  u0=3: 28  u0=5: 30
+  (1,3) h=4: 266  (2,1) h=4: 266  u0=3 energy >= 20  3 pairs max: 16
+  (12) bounds: 5+3+4 = 12
+## Section 7 orbits
+|PGL(2,11)| = 1320
+  t=7: PGL(2,11) orbits on 5-subsets of PG(1,11): 2
+  t=8: PGL(2,11) orbits on 4-subsets of PG(1,11): 2
+  t=9: PGL(2,11) orbits on 3-subsets of PG(1,11): 1
+  t=10: PGL(2,11) orbits on 2-subsets of PG(1,11): 1
+  cycle types census: [((1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1), ((1, 1, 2, 2, 2, 2, 2), 66), ((1, 1, 5, 5), 264), ((1, 1, 10), 264), ((1, 11), 120), ((2, 2, 2, 2, 2, 2), 55), ((3, 3, 3, 3), 110), ((4, 4, 4), 110), ((6, 6), 110), ((12,), 220)]
+  AGL(1,11) orbits on 2-subsets of F11: 1
+  AGL(1,11) orbits on 3-subsets of F11: 2
+  AGL(1,11) orbits on 4-subsets of F11: 4
+  AGL(1,11) orbits on 5-subsets of F11: 6
+  AGL(1,11) orbits on 6-subsets of F11: 6
+  AGL(1,11) orbits on 7-subsets of F11: 4
+  AGL(1,11) orbits on 8-subsets of F11: 2
+  AGL cycle types: [((1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1), ((1, 2, 2, 2, 2, 2), 11), ((1, 5, 5), 44), ((1, 10), 44), ((11,), 10)]

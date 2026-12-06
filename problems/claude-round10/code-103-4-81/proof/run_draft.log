@@ -1,0 +1,3 @@
+response id: resp_0c1b93d8a4aafa9d006b14725b80f087d0800d866184d4a113
+{"status": "completed", "usage": {"input_tokens": 9146, "input_tokens_details": {"cache_write_tokens": 9143, "cache_write_tokens_details": {"ttl_12h_tokens": 0, "ttl_30m_tokens": 9143}, "cached_tokens": 0}, "output_tokens": 14124, "output_tokens_details": {"reasoning_tokens": 1430}, "total_tokens": 23270}, "seconds": 253, "error": null, "incomplete": null}
+chars: 19470

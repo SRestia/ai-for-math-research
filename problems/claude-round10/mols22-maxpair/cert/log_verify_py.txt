@@ -1,0 +1,5 @@
+1. L, M Latin of order 22 and orthogonal: OK
+2. 3196 listed common transversals, all valid and distinct: OK
+   per-cell counts: min 119 max 361
+3. exact cover search: nodes=124567 time=69.7s by depth=[(0, 1), (1, 119), (2, 4333), (3, 44681), (4, 75361), (5, 72)]
+PY_NO_EXACT_COVER

@@ -1,0 +1,54 @@
+{"id": "t10_s10_c1_U012345678_V012345678", "status": "infeasible", "time": 2.78, "nodes": 602, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "08:36:37"}
+{"id": "t10_s9_c1_U012345678_V01234567", "status": "infeasible", "time": 4.49, "nodes": 1075, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "08:36:42"}
+{"id": "t10_s9_c1_U012345678_V01234568", "status": "infeasible", "time": 22.42, "nodes": 6242, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "08:37:04"}
+{"id": "t9_s9_c1_U01234567_V01234567", "status": "infeasible", "time": 10.84, "nodes": 2810, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "08:37:15"}
+{"id": "t9_s8_c1_U01234568_V0123467", "status": "infeasible", "time": 184.84, "nodes": 65888, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "08:40:31"}
+{"id": "t10_s6_c1_U012345678_V01234", "status": "infeasible", "time": 147.16, "nodes": 52030, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "08:42:58"}
+{"id": "t11_s10_c0_U0123456789a_V0123456789", "status": "infeasible", "time": 0.02, "nodes": 1, "cpsat_time": 1.21, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:35:23"}
+{"id": "t12_s12_c1_U0123456789a_V0123456789a", "status": "infeasible", "time": 0.01, "nodes": 1, "cpsat_time": 2.07, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:35:23"}
+{"id": "t11_s11_c0_U0123456789a_V0123456789a", "status": "infeasible", "time": 0.02, "nodes": 1, "cpsat_time": 1.74, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:35:23"}
+{"id": "t7_s5_c0_U0123467_V01247", "status": "infeasible", "time": 66.54, "nodes": 5575, "cpsat_time": 2.4, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:36:29"}
+{"id": "t7_s5_c0_U0123458_V01247", "status": "infeasible", "time": 82.13, "nodes": 9701, "cpsat_time": 2.35, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:36:45"}
+{"id": "t7_s5_c0_U0123457_V01237", "status": "infeasible", "time": 111.85, "nodes": 12366, "cpsat_time": 2.04, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:37:15"}
+{"id": "t7_s5_c0_U0123458_V01245", "status": "infeasible", "time": 113.74, "nodes": 13130, "cpsat_time": 2.13, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:37:17"}
+{"id": "t7_s5_c0_U0123456_V01237", "status": "infeasible", "time": 76.76, "nodes": 9290, "cpsat_time": 2.51, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:37:46"}
+{"id": "t12_s11_c1_U0123456789a_V0123456789", "status": "infeasible", "time": 0.02, "nodes": 1, "cpsat_time": 2.82, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:37:46"}
+{"id": "t7_s5_c0_U0123467_V01245", "status": "infeasible", "time": 178.33, "nodes": 20873, "cpsat_time": 2.74, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:40:13"}
+{"id": "t7_s5_c1_U012345_V0123", "status": "infeasible", "time": 220.37, "nodes": 21235, "cpsat_time": 2.62, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:40:25"}
+{"id": "t12_s4_c1_U0123456789a_V012", "status": "infeasible", "time": 316.3, "nodes": 89929, "cpsat_time": 1.2, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:40:39"}
+{"id": "t12_s4_c1_U0123456789a_V013", "status": "infeasible", "time": 337.75, "nodes": 90592, "cpsat_time": 1.16, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:41:00"}
+{"id": "t10_s4_c1_U012345678_V012", "status": "infeasible", "time": 13.92, "nodes": 331, "cpsat_time": 3.65, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:41:14"}
+{"id": "t7_s5_c0_U0123458_V01237", "status": "infeasible", "time": 77.62, "nodes": 6554, "cpsat_time": 3.16, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:41:31"}
+{"id": "t7_s5_c0_U0123457_V01234", "status": "infeasible", "time": 82.94, "nodes": 9022, "cpsat_time": 3.17, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:41:48"}
+{"id": "t7_s5_c0_U0123458_V01234", "status": "infeasible", "time": 44.02, "nodes": 3151, "cpsat_time": 3.75, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:42:15"}
+{"id": "t10_s4_c1_U012345678_V013", "status": "infeasible", "time": 34.84, "nodes": 485, "cpsat_time": 3.94, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:42:23"}
+{"id": "t7_s5_c1_U012345_V0124", "status": "infeasible", "time": 437.44, "nodes": 26722, "cpsat_time": 2.27, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:42:40"}
+{"id": "t7_s5_c1_U012346_V0123", "status": "infeasible", "time": 324.86, "nodes": 21703, "cpsat_time": 2.92, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:43:11"}
+{"id": "t7_s5_c0_U0123457_V01235", "status": "infeasible", "time": 186.98, "nodes": 23453, "cpsat_time": 3.65, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:44:21"}
+{"id": "t7_s5_c1_U012345_V0134", "status": "infeasible", "time": 234.32, "nodes": 13605, "cpsat_time": 3.28, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:44:33"}
+{"id": "t10_s8_c1_U012345678_V0123458", "status": "infeasible", "time": 15.47, "nodes": 5033, "cpsat_time": 44.1, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:45:15"}
+{"id": "t10_s8_c1_U012345678_V0123456", "status": "infeasible", "time": 18.99, "nodes": 5904, "cpsat_time": 45.35, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:45:19"}
+{"id": "t9_s9_c1_U01234568_V01234568", "status": "infeasible", "time": 29.22, "nodes": 12624, "cpsat_time": 39.3, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:45:29"}
+{"id": "t9_s9_c1_U01234567_V01234568", "status": "infeasible", "time": 30.61, "nodes": 14130, "cpsat_time": 36.02, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:45:30"}
+{"id": "t10_s8_c1_U012345678_V0123467", "status": "infeasible", "time": 32.34, "nodes": 12765, "cpsat_time": 45.72, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:45:32"}
+{"id": "t10_s8_c1_U012345678_V0123457", "status": "infeasible", "time": 32.34, "nodes": 14257, "cpsat_time": 43.51, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:45:32"}
+{"id": "t9_s8_c1_U01234567_V0123458", "status": "infeasible", "time": 31.03, "nodes": 11220, "cpsat_time": 134.2, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:45:50"}
+{"id": "t9_s8_c1_U01234567_V0123467", "status": "infeasible", "time": 67.32, "nodes": 26586, "cpsat_time": 124.75, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:46:07"}
+{"id": "t9_s8_c1_U01234567_V0123456", "status": "infeasible", "time": 48.81, "nodes": 20340, "cpsat_time": 147.02, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:46:18"}
+{"id": "t10_s7_c1_U012345678_V012345", "status": "infeasible", "time": 36.1, "nodes": 14304, "cpsat_time": 211.29, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:46:26"}
+{"id": "t9_s8_c1_U01234568_V0123456", "status": "infeasible", "time": 82.91, "nodes": 36252, "cpsat_time": 132.49, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:46:38"}
+{"id": "t9_s8_c1_U01234568_V0123458", "status": "infeasible", "time": 70.92, "nodes": 32488, "cpsat_time": 162.84, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:46:43"}
+{"id": "t10_s6_c1_U012345678_V01237", "status": "infeasible", "time": 102.41, "nodes": 42689, "cpsat_time": 168.37, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:47:15"}
+{"id": "t9_s8_c1_U01234567_V0123457", "status": "infeasible", "time": 79.4, "nodes": 34288, "cpsat_time": 224.47, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:47:27"}
+{"id": "t10_s7_c1_U012345678_V012359", "status": "infeasible", "time": 67.82, "nodes": 20418, "cpsat_time": 236.84, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:47:34"}
+{"id": "t10_s7_c1_U012345678_V012457", "status": "infeasible", "time": 22.95, "nodes": 6541, "cpsat_time": 314.34, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:47:38"}
+{"id": "t10_s7_c1_U012345678_V012356", "status": "infeasible", "time": 66.36, "nodes": 24298, "cpsat_time": 251.19, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:47:44"}
+{"id": "t10_s7_c1_U012345678_V012347", "status": "infeasible", "time": 94.52, "nodes": 34121, "cpsat_time": 224.61, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:47:52"}
+{"id": "t9_s8_c1_U01234568_V0123457", "status": "infeasible", "time": 151.06, "nodes": 63566, "cpsat_time": 161.8, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:48:01"}
+{"id": "t10_s7_c1_U012345678_V012346", "status": "infeasible", "time": 117.91, "nodes": 47942, "cpsat_time": 257.52, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:48:41"}
+{"id": "t9_s7_c1_U01234567_V012359", "status": "infeasible", "time": 87.96, "nodes": 33386, "cpsat_time": 499.6, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:49:02"}
+{"id": "t9_s7_c1_U01234567_V012345", "status": "infeasible", "time": 105.83, "nodes": 41295, "cpsat_time": 538.55, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:49:30"}
+{"id": "t9_s7_c1_U01234567_V012347", "status": "timelimit", "time": 144.78, "nodes": 49634, "cpsat_time": 438.15, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:49:52"}
+{"id": "t9_s7_c1_U01234567_V012346", "status": "timelimit", "time": 119.32, "nodes": 51018, "cpsat_time": 549.09, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:49:52"}
+{"id": "t9_s7_c1_U01234568_V012345", "status": "timelimit", "time": 110.05, "nodes": 38243, "cpsat_time": 553.91, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:49:52"}
+{"id": "t10_s6_c1_U012345678_V01236", "status": "timelimit", "time": 133.63, "nodes": 48332, "cpsat_time": 532.29, "solver": "SCIP 10.0 (pyscipopt 6.3.0)", "ts": "09:49:52"}

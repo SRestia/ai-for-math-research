@@ -1,0 +1,3 @@
+{"m": 18, "cls": 24, "cap_lines": 7, "opts": {}, "time_limit": 1800.0, "status": "INFEASIBLE", "raw_status": "2: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)", "seconds": 1231.7, "solution": null, "solver": "highs-scipy-1.16.3", "workers": 1, "depends_on": [], "certificate": "none", "ts": "2026-12-06 01:53:29"}
+026-12-06 01:52:23", "pencil": {"pencil_line": [0, 1, 3], "pencil_r": 4, "pencil_candidates": 5}}
+ 8: model_status is Infeasible; primal_status is None)", "seconds": 118.2, "solution": null, "solver": "highs-scipy-1.16.3", "workers": 1, "depends_on": [], "certificate": "none", "ts": "2026-12-06 01:50:38"}

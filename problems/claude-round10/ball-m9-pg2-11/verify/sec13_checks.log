@@ -1,0 +1,36 @@
+PASS sum e = 117
+PASS sum e(e-1) = 306
+PASS sum e^2 = 423
+PASS max e >= 4 (t>=7)
+PASS (1) inner 18
+PASS (1) outer 7
+PASS partition table = all 15 partitions of 7
+PASS t=7: unique spectrum x7=18,x4=x5=0
+   t=7 spectra: [(100, 0, 0, 15, 18)]
+PASS t=7 point types a in {0,3}
+PASS t=7 42 points with a=3; pair count 153 != 126
+   (side) x6 = 15  6*x6 = 90  sum b = 90
+PASS deg-18 monomials with exps<11 are X^8Y^10,X^9Y^9,X^10Y^8
+PASS W^2*G in I^3 forces the three coefficients 0
+PASS W^2 * (X^11 or Y^11 multiple) in I^3
+FAIL lemma: no admissible G with 1<=v<=5 (with a zero direction)
+   v<=5 counterexamples: [((0,), (18,)), ((0, 1), (1, 17)), ((0, 1), (2, 16)), ((0, 1), (3, 15)), ((0, 1), (4, 14))]
+FAIL lemma: no admissible G with some e>=8 (with a zero direction)
+   e>=8 counterexamples: [(11, (0, 0, 0, 0, 0, 0, 0, 0, 0, 7)), (11, (0, 0, 0, 0, 0, 0, 0, 0, 1, 6)), (11, (0, 0, 0, 0, 0, 0, 0, 0, 2, 5)), (11, (0, 0, 0, 0, 0, 0, 0, 0, 3, 4)), (11, (0, 0, 0, 0, 0, 0, 0, 0, 4, 3))]
+PASS lemma: no admissible G with v>=9 (with a zero direction)
+   v>=9 nodes visited: 5581133  time 56.4
+PASS positive control: admissible G with v=6 exist
+   v=6 admissible (supp containing 0,1): 16416 [((0, 1, 2, 3, 4, 5), (1, 1, 1, 1, 1, 13)), ((0, 1, 2, 3, 4, 5), (1, 1, 1, 1, 2, 12)), ((0, 1, 2, 3, 4, 5), (1, 1, 1, 1, 3, 11))]
+PASS (4): E_d polynomial when N_s>=2, = prod (Z-s)^{u_s}, top 10 coeffs = C_j
+PASS (4): C_j(lambda d) = lambda^j C_j(d)
+PASS (4): C_j(m,1) is a poly of degree <= j in m with top coeff C_j(1,0) (binary form of degree j)
+PASS (5) energy identity sum K_d = n^2-61n+1188
+PASS (5) values 264,270,278
+PASS (10) reconstruction sum_d N_{d(X)} = n + 11*1_A(X)
+PASS (6) K = sum u^2 - 2 sum u + 11 (algebra)
+PASS item 1: G_D in I  <=>  E_d gap at Z^10,Z^9,Z^8 (deg E_d = 11+r, e(L)=7-r)
+   positives among random trials: 499
+PASS item 1: gap property invariant under affine change of s
+PASS sum u_s internal = n-22 = 11+r
+PASS sum extras external = n-33 = r = 7-(t-3)
+fails: 2  total time 192.4 s
