@@ -60,4 +60,4 @@ python verify_separations.py
 
 五阶也是最低阶。取 $s=3$ 后，分别计算五条解析延拓的函数值及前四阶导数，所得矩阵非奇异。两次区间计算用不同的基点和初值算法验证。五阶方程的多项式系数在 $z$ 中的最高次数至少为 27，在 $s$ 中至少为 18，已有算子同时取到这两个下界。另有一个保持周期的代数积分核，使五阶算子作用后成为单个全微分。[最低阶与次数证明](minimal-order.md) · [全微分证书](whole-kernel.md)
 
-截至 2026 年 12 月 6 日，本项目的解答投稿 [#184362](https://github.com/lefttosolve2/open-math-agents/pull/184362) 仍在审，尚未合并。[题库记录](https://lefttosolve.com/p/arxiv-2002.12874)
+截至 2026 年 12 月 7 日，本项目的解答投稿 [#184362](https://github.com/lefttosolve2/open-math-agents/pull/184362) 仍在审，尚未合并。[题库记录](https://lefttosolve.com/p/arxiv-2002.12874)
