@@ -2,7 +2,7 @@
 
 本仓库收录针对公开数学问题的 AI 辅助研究笔记。每个题目保留原始出处、证明和可以复算的检查。
 
-从选题到 100% 的完整流程见[研究流水线框架图](docs/ai-for-math-pipeline.png)（[SVG](docs/ai-for-math-pipeline.svg) · [GraphViz 源码](docs/ai-for-math-pipeline.dot)）：每一关对应的进度刻度、把关的模型或工具，以及分工与红线。
+从选题到 100% 的完整流程见[研究流水线框架图](docs/ai-for-math-pipeline.png)（[SVG](docs/ai-for-math-pipeline.svg) · [GraphViz 源码](docs/ai-for-math-pipeline.dot)）：每一关对应的进度刻度、把关的模型或工具，以及分工与红线。每周的进度节点与教训见[周记录](docs/weekly/README.md)。
 
 2026 年 12 月 6 日更新的[全线研究总览](problems/research-portfolio/README.md)收录了 Ball 弧界表中最大 9-弧的精确值、Kourovka 17.78 的肯定解答、22 阶极大正交拉丁方对的存在性、孙智伟的 Jacobi 符号行列式猜想 5.1(ii)、(iii) 与错排积和猜想 4.8(i)、Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。[当前研究目标](GOAL.md)写明了选题标准、下一步和目标的演变。
 

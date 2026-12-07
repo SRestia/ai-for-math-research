@@ -1,0 +1,118 @@
+digraph Weekly_2026_12_02 {
+  graph [rankdir=TB, fontname="Noto Sans CJK SC", fontsize=20, labelloc=t, nodesep=0.3, ranksep=0.35, newrank=true, pad=0.3,
+         label="AI for Math 周记录 · 2026-12-02 ～ 12-07\n项目从零建立的第一周：从抽卡到框架 v2"];
+  node  [shape=box, style="rounded,filled", fontname="Noto Sans CJK SC", fontsize=11.5, fillcolor="#FFFFFF", color="#777777", margin="0.16,0.07", width=3.3];
+  edge  [fontname="Noto Sans CJK SC", fontsize=10.5, color="#888888", fontcolor="#444444"];
+
+  /* 颜色：绿=完整结果 · 黄=部分进展 · 蓝=框架与机制 · 红=教训、止损、被抢先 · 灰=基础设施与外部 */
+
+  legend [shape=plaintext, style="", width=0, margin=0, label=<
+    <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5">
+      <TR>
+        <TD BGCOLOR="#DDF2E1">完整结果（100%）</TD>
+        <TD BGCOLOR="#FFF4D6">部分进展</TD>
+        <TD BGCOLOR="#E3ECFA">框架与机制</TD>
+        <TD BGCOLOR="#FBE3E1">教训 / 止损 / 被抢先</TD>
+        <TD BGCOLOR="#EFEFEF">基础设施与外部</TD>
+      </TR>
+      <TR><TD COLSPAN="5">括号里是难度分（1–120 尺子）· Lean：全 = 完整形式化，前提 = 带显式文献前提</TD></TR>
+    </TABLE>>];
+
+  /* ============ 12-02 ～ 12-03 ============ */
+  subgraph cluster_d1 {
+    label="12-02 ～ 12-03　抽卡期　·　主攻 GPT（Codex，astra 6.2 ultra），Claude 并行"; fontsize=13.5; style="rounded,filled"; fillcolor="#F7F7F7"; color="#BBBBBB";
+    d1a [label="加入 Left to Solve（Lean 4 开放问题平台）\n长期授权 · 目标：「抽出至少一张卡」", fillcolor="#E3ECFA", color="#7C9CD0"];
+    d1b [label="Elizalde 猜想 6.2（52）\n全 Lean · 当时查新：首个公开的完整形式化", fillcolor="#DDF2E1", color="#5FA86C"];
+    d1c [label="Chen–Lin 6.2（58）· 全 Lean\n作者回信：他们在先 → 独立再发现，撤回建题提案", fillcolor="#DDF2E1", color="#5FA86C"];
+    d1d [label="奖金题线：Erdős 470(ii) 本原怪数\n18,005 位实例、2048 连续指数证书、有限覆盖定理…\n原题未解", fillcolor="#FFF4D6", color="#D9A400"];
+    d1e [label="项目定位\n展示「个人 + AI 团队解难题」的能力", fillcolor="#EFEFEF", color="#999999"];
+    { rank=same; d1b; d1c; }
+    d1a -> d1b [style=invis]; d1a -> d1c [style=invis];
+    d1b -> d1d [style=invis]; d1c -> d1e [style=invis];
+  }
+
+  /* ============ 12-04 ============ */
+  subgraph cluster_d2 {
+    label="12-04　框架成型　·　主攻换成 Claude Fable 5.2，GPT 改做审核"; fontsize=13.5; style="rounded,filled"; fillcolor="#F7F7F7"; color="#BBBBBB";
+    d2a [label="Boyer 六阶 4b：约 1.5 周 GPT 额度\n出资人首页新闻框 10 月已宣布解决", fillcolor="#FBE3E1", color="#C9645B", penwidth=1.6];
+    d2b [label="开题核验门\nClaude 独立会话 + Gemini neon 背靠背\n查到出资人首页与更新日志；「无法确认」= 不通过", fillcolor="#E3ECFA", color="#7C9CD0", penwidth=1.6];
+    d2c [label="核验当天拦下\nKrenn–Gu、KCIK #5 已解 · Landman–Robertson 已证\nErdős 734 拥挤 · 18.104 是 18.105 的推论", fillcolor="#FBE3E1", color="#C9645B"];
+    d2d [label="GPT 额度剩 17% → 交接包（47 MB、4,737 文件）\nClaude 主攻 · GPT 审核（作者 ≠ 审稿方）\n攻题总表 · 进度刻度 · 难度分", fillcolor="#E3ECFA", color="#7C9CD0"];
+    d2e [label="Kourovka 18.105（55）\n全 Lean · Zenodo", fillcolor="#DDF2E1", color="#5FA86C"];
+    d2f [label="Kourovka 8.23（58）\n全 Lean · Zenodo", fillcolor="#DDF2E1", color="#5FA86C"];
+    d2g [label="Kourovka 9.71（66）\n全 Lean", fillcolor="#DDF2E1", color="#5FA86C"];
+    { rank=same; d2a; d2b; }
+    { rank=same; d2c; d2d; }
+    { rank=same; d2e; d2f; d2g; }
+    d2a -> d2b [label="催生", constraint=false, color="#C9645B", fontcolor="#C9645B"];
+    d2a -> d2c [style=invis]; d2b -> d2d [style=invis];
+    d2c -> d2e [style=invis]; d2d -> d2f [style=invis]; d2d -> d2g [style=invis];
+  }
+
+  /* ============ 12-05 ============ */
+  subgraph cluster_d3 {
+    label="12-05　抬门槛、拓题源　·　≥3 道并行，难度 ≥66，四张表均衡"; fontsize=13.5; style="rounded,filled"; fillcolor="#F7F7F7"; color="#BBBBBB";
+    d3a [label="Kourovka 11.63（66）\n前提 Lean · Zenodo", fillcolor="#DDF2E1", color="#5FA86C"];
+    d3b [label="孙智伟 4.8(i)（60）\n前提 Lean", fillcolor="#DDF2E1", color="#5FA86C"];
+    d3c [label="孙智伟 5.1(ii)(iii)（55）\n全 Lean", fillcolor="#DDF2E1", color="#5FA86C"];
+    d3d [label="止损：Boyer 6 号期望 ≈0.0003 解 / 周 → 暂停\nErdős #592 被抢先一部分 → 放弃", fillcolor="#FBE3E1", color="#C9645B"];
+    d3e [label="DeepSeek 筛题两次没过预登记校准\n→ 不当裁判", fillcolor="#FBE3E1", color="#C9645B"];
+    d3f [label="卡住：Kourovka 5.59 · 16.33 · 17.1\n各留下精确卡点（后来进卡点清单）", fillcolor="#FFF4D6", color="#D9A400"];
+    { rank=same; d3a; d3b; d3c; }
+    { rank=same; d3d; d3e; }
+    d3a -> d3d [style=invis]; d3c -> d3e [style=invis]; d3d -> d3f [style=invis];
+  }
+
+  /* ============ 12-06 ============ */
+  subgraph cluster_d4 {
+    labeljust=r; label="12-06　冲刺与收尾　·　Opus 5.5 + ultracode 04:10–13:45（Claude 周额度用到 92%），GPT 终审"; fontsize=13.5; style="rounded,filled"; fillcolor="#F7F7F7"; color="#BBBBBB";
+    d4a [label="m₉(2,11) = 89（76 · 4-high）\nPG(2,11) 中 (90,9)-弧不存在 · 无 Lean", fillcolor="#DDF2E1", color="#5FA86C", penwidth=1.8];
+    d4b [label="m₁₀(2,11) ≤ 101（50%）\n[103,4,81]₅（50%）", fillcolor="#FFF4D6", color="#D9A400"];
+    d4c [label="Kourovka 17.78（72）\nGPT 终审通过 · 无 Lean", fillcolor="#DDF2E1", color="#5FA86C"];
+    d4d [label="MOLS-22 极大正交对（64）\ndrat-trim 证书 · GPT 终审通过", fillcolor="#DDF2E1", color="#5FA86C"];
+    d4e [label="难度尺子扩成 1–120（Clay 级 = 120）\nv1 完整架构图 · 仓库改名 ai-for-math-research", fillcolor="#EFEFEF", color="#999999"];
+    d4f [label="第一性原理复盘 → 框架 v2（第 5 层以上）\n算力跟着证据走 · 删 6 项、加 7 项\n思路库 v1（只作参考，导向 ≤ 25%）", fillcolor="#E3ECFA", color="#7C9CD0", penwidth=1.6];
+    { rank=same; d4a; d4b; }
+    { rank=same; d4c; d4d; }
+    { rank=same; d4e; d4f; }
+    d4a -> d4c [style=invis]; d4b -> d4d [style=invis];
+    d4c -> d4e [style=invis]; d4d -> d4f [style=invis];
+  }
+
+  /* ============ 12-07 ============ */
+  subgraph cluster_d5 {
+    labeljust=r; label="12-07　把 v2 搭成系统　·　GPT astra 6.2 high 经 API 写代码，Claude 指挥"; fontsize=13.5; style="rounded,filled"; fillcolor="#F7F7F7"; color="#BBBBBB";
+    d5a [label="v2 工具包三个模块\n登记表·卡点·蓝图 / 调用台账·埋雷 / 哨兵·雷达·论文索引\n66 个测试全部通过", fillcolor="#E3ECFA", color="#7C9CD0"];
+    d5b [label="数据层正本\n题目登记表 20 道 · 卡点清单 6 条", fillcolor="#E3ECFA", color="#7C9CD0"];
+    d5c [label="第 5 层筛选（另一窗口）\n267 题评分 · 181 题两次评分 > 80 · 前 10 短名单", fillcolor="#FFF4D6", color="#D9A400"];
+    d5d [label="Google DeepMind formal-papers\n约 2.8 万篇论文的 Lean 形式化，4% 带纠错\n允许本地构建", fillcolor="#EFEFEF", color="#999999"];
+    { rank=same; d5a; d5b; }
+    { rank=same; d5c; d5d; }
+    d5a -> d5c [style=invis]; d5b -> d5d [style=invis];
+  }
+
+  /* ============ 本周账本 ============ */
+  ledger [shape=plaintext, style="", width=0, margin=0, label=<
+    <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6">
+      <TR><TD COLSPAN="3" BGCOLOR="#E8E8E8"><B>本周账本</B></TD></TR>
+      <TR><TD></TD><TD BGCOLOR="#FBE3E1">前期（没有框架）</TD><TD BGCOLOR="#DDF2E1">框架成型后</TD></TR>
+      <TR><TD>投入</TD><TD>约 5 个 200u 周额度的 GPT<BR/>（两账号 + 3 次重置），顶档模型</TD><TD>约 60% Claude 周额度 + 约 1 周 GPT 额度<BR/>模型降档</TD></TR>
+      <TR><TD>产出</TD><TD>2–3 个第 3 层结果</TD><TD>8–9 个，3-high 以上多个，含一个 4-high</TD></TR>
+      <TR><TD>合计</TD><TD COLSPAN="2">11 个完整结果：全 Lean 6 · 带前提 Lean 2 · 无 Lean 3</TD></TR>
+      <TR><TD>分工</TD><TD COLSPAN="2">主攻：GPT → Claude（可按题指派）· 审核：GPT · 开题核验：Claude 独立会话 + Gemini neon</TD></TR>
+    </TABLE>>];
+
+  lessons [label="这周固化下来的教训（每条都落成了机制）\n题面没写已解 ≠ 没人解过 → 开题核验门\n低概率赏金题吃算力 → 期望估算止损、难度分门槛\n自己写的不自己审 → 作者与审稿方不同家、埋雷测审稿\n单模型自评不可靠 → 筛题先预登记校准\n卡住不白做 → 卡点清单（新模型出来就重试）\n框架比算力重要 → v2：算力跟着证据走", fillcolor="#E3ECFA", color="#7C9CD0", width=6.5];
+
+  next [label="下周（12-07 起）\n审 v2 工具包代码 → 按 v2 流程从前 10 短名单选第一道第 5 层主攻题", fillcolor="#FFFFFF", color="#555555", width=6.5];
+
+  /* 主时间轴 */
+  legend -> d1a [style=invis];
+  d1d -> d2a [label="  12-04", penwidth=2.2, color="#555555"];
+  d2e -> d3a [label="  12-05", penwidth=2.2, color="#555555"];
+  d3f -> d4a [label="  12-06", penwidth=2.2, color="#555555"];
+  d4e -> d5a [label="  12-07", penwidth=2.2, color="#555555"];
+  d5c -> ledger [style=invis];
+  ledger -> lessons [style=invis];
+  lessons -> next [style=invis];
+}
