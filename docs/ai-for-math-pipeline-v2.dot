@@ -7,7 +7,7 @@ digraph AIForMathV2 {
   /* ================= ① 选题 ================= */
   subgraph cluster_pick {
     label="① 选题：找「有缝」的题（缝 = 可切入的突破口）"; fontsize=14; style="rounded,filled"; fillcolor="#EEF3FB"; color="#8EA9D8";
-    sources [label="旧题源\n有名有姓的题集与名题\n我们有优势的地方：理论 + 计算 + 证书混合题 · 冷僻文献 · 自有方法题族"];
+    sources [label="旧题源\n有名有姓的题集与名题\n对照「约束」避开被挡住的题，其余方向不设限"];
     periph  [label="盯外围（新题源）\n名题攻坚不断切出新子题：协作路线树 · 归约论文 · AI 实验室扫题\n第 6 层越热，第 5 层的新题越多", fillcolor="#F2F7FF", color="#8EA9D8"];
     radar   [label="解锁雷达：新工具扫旧题\n一条新的一般性定理，让哪道老题只剩一窄段？", fillcolor="#F2F7FF", color="#8EA9D8"];
     coarse  [label="粗筛入池\n两家背靠背打分，两家都 > 80 才入池\n按可观察事实记：原始难度 · 解锁后难度 · 拥挤度"];
@@ -103,6 +103,16 @@ digraph AIForMathV2 {
         <TR><TD>主会话</TD><TD ALIGN="LEFT">调度、指派角色；数据层唯一写入者，把蓝图更新写入正本</TD><TD ALIGN="LEFT">次强模型</TD></TR>
         <TR><TD>项目负责人</TD><TD ALIGN="LEFT">方向与门槛、关键方向转折、预算、对外、账号与凭据</TD><TD ALIGN="LEFT">—</TD></TR>
       </TABLE>>];
+    limits [shape=plain, fillcolor="none", label=<
+      <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF">
+        <TR><TD BGCOLOR="#E8E8E8" COLSPAN="2"><B>我们受到的约束（截至 2026-12-10；只写束缚，不写擅长；每次交接前确认有无变化）</B></TD></TR>
+        <TR><TD>算力</TD><TD ALIGN="LEFT">一台笔记本（约 24 线程、32 GB）+ WSL；无集群、无大规模 GPU；大规模计算比不过机构（存储不受限）</TD></TR>
+        <TR><TD>人工审核</TD><TD ALIGN="LEFT">没有人类领域专家参与逐行审核；正确性靠多家厂商交叉检验加机检</TD></TR>
+        <TR><TD>模型额度</TD><TD ALIGN="LEFT">每周约 Claude 一份 $200 订阅、GPT 两份 200u 订阅，neon 充足；API 余额不作依赖；同时只主攻一道题</TD></TR>
+        <TR><TD>文献</TD><TD ALIGN="LEFT">没有机构订阅，部分付费文献读不到</TD></TR>
+        <TR><TD>对外与红线</TD><TD ALIGN="LEFT">联系作者或编辑、发布、花钱、开新账号须项目负责人批准</TD></TR>
+        <TR><TD>不是约束</TD><TD ALIGN="LEFT">本机工具：按需从官方来源安装，无需另行批准</TD></TR>
+      </TABLE>>];
     ladder [shape=plain, fillcolor="none", label=<
       <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF">
         <TR><TD BGCOLOR="#E8E8E8"><B>进度</B></TD><TD BGCOLOR="#E8E8E8"><B>达到了什么（只认成果，不认耗时）</B></TD></TR>
@@ -130,7 +140,8 @@ digraph AIForMathV2 {
         <TR><TD ALIGN="LEFT">多处重复记账（v1）</TD><TD ALIGN="LEFT">题目登记表唯一正本，其余由脚本生成</TD></TR>
       </TABLE>>];
   }
-  publish -> roles [style=invis];
+  publish -> limits [style=invis];
+  limits -> roles [style=invis];
   roles -> ladder [style=invis];
   ladder -> removed [style=invis];
 }
