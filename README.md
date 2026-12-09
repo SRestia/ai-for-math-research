@@ -2,7 +2,20 @@
 
 本仓库收录针对公开数学问题的 AI 辅助研究笔记。每个题目保留原始出处、证明和可以复算的检查。
 
-从选题到 100% 的完整流程有两版。[v1 研究流水线](docs/ai-for-math-pipeline.png)（[SVG](docs/ai-for-math-pipeline.svg) · [GraphViz 源码](docs/ai-for-math-pipeline.dot)）是第 3、4 层用过的完整框架，标出每一关的进度刻度、把关的模型或工具，以及分工与红线。[v2 研究流水线](docs/ai-for-math-pipeline-v2.md)从 2026 年 12 月 7 日起用于第 5 层（81 分）以上的新题，核心是"算力跟着证据走"。全部图与说明见 [docs 目录](docs/README.md)。每周的进度节点与教训见[周记录](docs/weekly/README.md)。
+## 研究流水线 v2：我们的核心方法
+
+![AI for Math 研究流水线 v2](docs/ai-for-math-pipeline-v2.png)
+
+这是从选题到 100% 的完整流程，用于第 5 层（81 分）以上的题。它于 2026 年 12 月 6 日定稿，12 月 10 日依据第一道第 5 层主攻的实际运行修订。要点有四条：
+
+- **算力跟着证据走。** 先有证据，再加投入。
+- **推进方常态推进，攻关组专攻卡点。** 平时由次强模型全程推进，深攻轮也在内。只有路线成立所必需的节点推不动、且证据仍支持该路线时，才召集多家厂商的当前最强模型，用 high 思考档位集中攻这一个节点；证出或判死后立即解散。
+- **按题级失效位止损。** 只有命中预先写明的失效位才停题。路线死、节点卡、进展慢，都只换路线。25% 和 50% 是复盘点，不是止损点。
+- **选题三路来源。** 除了旧题库，还盯名题攻坚切出的新子题，并用新工具扫旧题，找被压成窄窗口的老题。
+
+文字正本、图源码和审稿记录见 [v2 说明](docs/ai-for-math-pipeline-v2.md)（[SVG](docs/ai-for-math-pipeline-v2.svg) · [GraphViz 源码](docs/ai-for-math-pipeline-v2.dot)）。第 3、4 层用过的 [v1 研究流水线](docs/ai-for-math-pipeline.png)（[SVG](docs/ai-for-math-pipeline.svg) · [GraphViz 源码](docs/ai-for-math-pipeline.dot)）原样保留。全部图与说明见 [docs 目录](docs/README.md)，每周的进度节点与教训见[周记录](docs/weekly/README.md)。
+
+## 研究成果
 
 2026 年 12 月 6 日更新的[全线研究总览](problems/research-portfolio/README.md)收录了 Ball 弧界表中最大 9-弧的精确值、Kourovka 17.78 的肯定解答、22 阶极大正交拉丁方对的存在性、孙智伟的 Jacobi 符号行列式猜想 5.1(ii)、(iii) 与错排积和猜想 4.8(i)、Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。[当前研究目标](GOAL.md)写明了选题标准、下一步和目标的演变。
 
