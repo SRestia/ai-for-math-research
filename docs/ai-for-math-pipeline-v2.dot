@@ -47,7 +47,7 @@ digraph AIForMathV2 {
 
   /* ================= ④ 成稿与复核 ================= */
   review [label="④ 正式稿 + 整稿复核  →  90%\n执行方按蓝图成稿；非作者家通读一次\n长证明加大量计算：审稿方派小组", fillcolor="#FDECEC", color="#D46A6A", penwidth=1.6];
-  final  [label="核对清单  →  项目 100%\n修改已落实 · 无未处置的相关报警\n复核提过实质修改的，审稿方再读一遍；清单未过不对外", fillcolor="#E3F2E1", color="#4E9A55", penwidth=2];
+  final  [label="核对清单  →  项目 100%\n修改已落实 · 无未处置的相关报警 · 假设审计\n复核提过实质修改的，审稿方再读一遍；清单未过不对外", fillcolor="#E3F2E1", color="#4E9A55", penwidth=2];
   lean   [label="Lean 4（旁路，不是结题或发布前置条件）\n整项结果形式化通过 → 可标「严格 100%」", fillcolor="#E3F2E1", color="#4E9A55"];
 
   /* ================= ⑤ 对外 ================= */

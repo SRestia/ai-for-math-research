@@ -344,7 +344,7 @@
 <title>final</title>
 <path fill="#e3f2e1" stroke="#4e9a55" stroke-width="2" d="M1746.5,-1219C1746.5,-1219 1443.5,-1219 1443.5,-1219 1437.5,-1219 1431.5,-1213 1431.5,-1207 1431.5,-1207 1431.5,-1180 1431.5,-1180 1431.5,-1174 1437.5,-1168 1443.5,-1168 1443.5,-1168 1746.5,-1168 1746.5,-1168 1752.5,-1168 1758.5,-1174 1758.5,-1180 1758.5,-1180 1758.5,-1207 1758.5,-1207 1758.5,-1213 1752.5,-1219 1746.5,-1219"/>
 <text text-anchor="middle" x="1595" y="-1203.4" font-family="Noto Sans CJK SC" font-size="12.00">核对清单 &#160;→ &#160;项目 100%</text>
-<text text-anchor="middle" x="1595" y="-1190.4" font-family="Noto Sans CJK SC" font-size="12.00">修改已落实 · 无未处置的相关报警</text>
+<text text-anchor="middle" x="1595" y="-1190.4" font-family="Noto Sans CJK SC" font-size="12.00">修改已落实 · 无未处置的相关报警 · 假设审计</text>
 <text text-anchor="middle" x="1595" y="-1177.4" font-family="Noto Sans CJK SC" font-size="12.00">复核提过实质修改的，审稿方再读一遍；清单未过不对外</text>
 </g>
 <!-- review&#45;&gt;final -->
