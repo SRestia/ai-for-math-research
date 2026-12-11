@@ -65,6 +65,7 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 | Newman · 有符号分拆 | 62 · 4-low | 50% | 截断到 120 次有见证，另有增长估计；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
 | Kourovka 5.59 · 两个素数子群的乘积 | 70 · 4-medium | 25% | 归约到无限局部有限单群，数据倾向肯定；未复核，暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
 | Kourovka 16.33 · 有限 p-群中的阿贝尔子群 | 72 · 4-medium | 25% | (b) 的 2-群反例若存在至少 2¹¹ 阶（计算机辅助，未复核）；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
+| Negami 平面覆盖猜想 · K_{1,2,2,2} 有无有限平面覆盖 | 89 · 5-medium | 25% | 模二交叉判据对奇数折、二折、四折、初等阿贝尔正则覆盖成立，另有降折定理和锦标赛约化；几条路线都撞上"折数无上界"，暂时行不通，暂停 | [未完成研究](problems/research-portfolio/unfinished-problems.md#第-5-层2026-12-11) |
 | R³ 单色单位正方形 d(2)（Gasarch–Gezalyan–Parker 6.16(1)） | 76 · 4-high | 10% | 候选模被代数染色否定，没有证书；暂缓 | [第十轮](problems/claude-round10/unit-square-d2/) |
 
 ## 难度尺子与进度刻度

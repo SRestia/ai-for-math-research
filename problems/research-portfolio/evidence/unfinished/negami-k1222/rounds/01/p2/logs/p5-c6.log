@@ -1,0 +1,25 @@
+RESULT p=5 class_bound=6 order=5^6402 pclass=6 J_order=1 secs=947
+	Command being timed: "timeout 7200 gap -q -b -o 16g -l ~/negami-k1222/gap;"
+	User time (seconds): 958.04
+	System time (seconds): 147.62
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 17:49.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2338500
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 794252
+	Voluntary context switches: 7413
+	Involuntary context switches: 2595
+	Swaps: 0
+	File system inputs: 2
+	File system outputs: 74672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit=0
