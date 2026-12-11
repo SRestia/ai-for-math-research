@@ -57,6 +57,7 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 
 | 题目 | [难度](#难度尺子与进度刻度) | 进度 | 现状 | 材料 |
 | --- | --- | --- | --- | --- |
+| [Levin–Luczak–Peres 猜想 1 · 点传递图上 Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive) | 94 · 5-high | 75%，证明稿 | 肯定方向的证明稿：有限点传递图上零场铁磁 Ising 热浴 Glauber 若 t_mix = O(n log n)，则有最坏初态 TV cutoff（离散窗口 O(n)，常数不可构造）。核心证明由 GPT-6.3 写，经两家非作者厂商三路独立核验（Gemini 一路、Claude 两路，各埋一雷，全被抓），推送当天两次查新未见在先证明；整稿复核、同行评审和 Lean 都没做，依赖本方未评审预印本 LPW §26.1 问题 4 | [证明稿](https://github.com/SRestia/peres-cutoff-ising-transitive/blob/main/paper/peres-cutoff-ising.md) · [核验记录](https://github.com/SRestia/peres-cutoff-ising-transitive/blob/main/verification/README.md) |
 | Ball 弧界表 m_10(2,11) · 最小二重阻塞集 | 74 · 4-high | 50% | 31 点二重阻塞集不存在，故 m_10(2,11) ≤ 101；32 点归约为 210 个 SAT 分支，已判 78 支不可行 | [第十轮](problems/claude-round10/ball-m10-pg2-11/) |
 | 五元线性码 [103,4,81]_5 | 72 · 4-medium | 50% | 等价于 PG(3,5) 中 (103,22)-弧；3、8、13 点平面情形排除，18 点情形 264 类中 179 类不可行 | [第十轮](problems/claude-round10/code-103-4-81/) |
 | Kourovka 18.20 · 半比例特征标 | 55 · 3-high | 50% | 亚阿贝尔群已证，余下异核分支；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
