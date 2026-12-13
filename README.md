@@ -59,6 +59,8 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 | 题目 | [难度](#难度尺子与进度刻度) | 进度 | 现状 | 材料 |
 | --- | --- | --- | --- | --- |
 | Ball 弧界表 m_10(2,11) · 最小二重阻塞集 | 74 · 4-high | 50% | 31 点二重阻塞集不存在，故 m_10(2,11) ≤ 101；32 点归约为 210 个 SAT 分支，已判 78 支不可行 | [第十轮](problems/claude-round10/ball-m10-pg2-11/) |
+| [Pólya–Szegő 屈曲猜想 · 等体积下球使第一屈曲载荷最小（所有维数 n≥2）](https://github.com/SRestia/polya-szego-buckling) | 97 · 5-high | 75% | GPT-6.3 持续模式写出全维证明草稿（2026-12-13）：先选有理 Hessian 校正（参数 n+12），反推可重排的非线性能量，符号条件归约为 6 个精确多项式展开。三个精确核验脚本经本方另行复跑通过；GPT 两路非作者整稿复核通过。Claude（Opus 5.5 high）独立审稿：主干（逐点校准、重排比较、球上散度估计）逐步核过未见错误，但第 5 节单调性证书所依赖的 Jensen 下界在 n=2、3 时不成立（M₂ 上界的常数符号错），故 n=2–4 的 y′/y>V/Z 尚未获证；数值上仍成立，换正确区间重做证书即可修补。修补并复核前不计 90% | [公开仓库](https://github.com/SRestia/polya-szego-buckling) · [论文](https://github.com/SRestia/polya-szego-buckling/blob/main/paper.pdf) · [核验说明](https://github.com/SRestia/polya-szego-buckling/blob/main/CHECKS.md) |
+| 二元哥德巴赫猜想 | 116 · 6-high | 0%，已停止 | 2026-12-12/13 约 30 小时的全力尝试（含 GPT 持续模式约 12 小时）：定位到奇偶障碍下 Huang–Li 单端点目标 T(N)=o(N) 与已得全局界 N(log N)^{3/2+ε} 之间的缺口，未闭合。原样留档，不再推进 | [尝试留档](https://github.com/SRestia/goldbach-attempt-2026-12) |
 | 五元线性码 [103,4,81]_5 | 72 · 4-medium | 50% | 等价于 PG(3,5) 中 (103,22)-弧；3、8、13 点平面情形排除，18 点情形 264 类中 179 类不可行 | [第十轮](problems/claude-round10/code-103-4-81/) |
 | Kourovka 18.20 · 半比例特征标 | 55 · 3-high | 50% | 亚阿贝尔群已证，余下异核分支；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
 | Croot–Lev 7.17 · 循环群上的 Hamilton 圈 | 58 · 3-high | 50% | 模 4–24 全部有证书，{0,1,3,4} 全族构造；暂缓 | [未完成研究](problems/research-portfolio/unfinished-problems.md) |
@@ -87,7 +89,7 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 | 4-high | 74–80 | 专家多年，或超大规模计算 | Ball 表 m_9(2,11)（76）、m_10(2,11)（74） | 不存在 10 阶射影平面（Lam 等 1989）；Keller 猜想 7 维（2020） |
 | 5-low | 81–87 | 开放多年，顶尖团队突破 | LPW §26.1 问题 4（86） | Ringel 猜想（2020）；Kahn–Kalai 猜想（2022）；敏感度猜想（2019） |
 | 5-medium | 88–93 | 几十年名题 | — | 四色定理（1976）；开普勒猜想（1998）；Catalan 猜想（2002） |
-| 5-high | 94–100 | 几十年核心猜想的突破 | Levin–Luczak–Peres 猜想 1（94） | 素数间隔有界（张益唐 2013）；Green–Tao 定理（2004）；弱哥德巴赫猜想（2013） |
+| 5-high | 94–100 | 几十年核心猜想的突破 | Levin–Luczak–Peres 猜想 1（94）；推进中：Pólya–Szegő 屈曲猜想（97） | 素数间隔有界（张益唐 2013）；Green–Tao 定理（2004）；弱哥德巴赫猜想（2013） |
 | 6-low | 101–107 | 半个世纪以上的中心问题 | — | Mordell 猜想（Faltings 1983）；Bieberbach 猜想（de Branges 1984） |
 | 6-medium | 108–113 | 百年级难题，一代人的里程碑 | — | 费马大定理（1994）；仍开放的孪生素数猜想、哥德巴赫猜想 |
 | 6-high | 114–120 | 千禧年难题级 | — | 庞加莱猜想（2003）；仍开放的黎曼猜想、P vs NP |
