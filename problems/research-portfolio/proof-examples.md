@@ -2,6 +2,12 @@
 
 Kourovka 9.71、Kourovka 8.23、Kourovka 18.105、Elizalde 6.2 和 Chen–Lin 6.2 都有对应原题陈述的完整 Lean 证明。Chen 和 Lin 解出 6.2 时已完成自己的 Lean 证明。本项目在不知情时独立得到同一答案，并自行编写了另一份 Lean 证明。Erdős 470(ii) 的项目证明了一个可计数的有限数族，原题要求的无穷性仍待证明。下列平台状态核于 2026 年 12 月 4 日。
 
+## 弱 lim CM 的截面计数路线
+
+2026 年 12 月 16 日收录。否定答案的优先权归 Cristian Anghel 和 Filip Chindea，见[原文定理 A–C](https://arxiv.org/abs/2612.22899v1)。他们在正缺陷情形估计第一上同调上映射的像，再合并多个斜率区间上的误差。本项目的 [AI 候选稿](../weak-lim-cm/candidate.pdf)尝试用一次上截断和固定扭转的截面数比较达到相同目标。
+
+[核对指引](../weak-lim-cm/#复核顺序)列出最需要复核的两处估计。[公开库](https://github.com/SRestia/weak-lim-cm)保留了[源码](https://github.com/SRestia/weak-lim-cm/blob/5734668435539b1f990fb6a443cb4bc6f7fcb767/candidate.tex)和[内部检查](https://github.com/SRestia/weak-lim-cm/tree/5734668435539b1f990fb6a443cb4bc6f7fcb767/review)。尚无外部同行评议或 Lean 核验，不计为项目首解。
+
 ## Kourovka 11.63 · 带挠单关系群中的自由子群
 
 Moldavanskiĭ 于 1990 年提出此题。商映射在第二维链群上可被关系词的指数整除；选取它的一个素因子，由模素数上同调维数判据推出任意满足交集条件的子群都是自由群。Claude Fable 5.2 完成数学证明和形式化。Codex 独立核查并整理英文稿。Lean 主定理有五组显式经典前提，另有四组前提的版本。记录核于 2026 年 12 月 5 日。[英文稿](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/paper/moldavanskii-11-63.pdf) · [独立复核](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/verification/review.md) · [正式版本](https://github.com/SRestia/kourovka-11-63/releases/tag/v1.0.0)

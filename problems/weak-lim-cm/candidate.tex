@@ -1,0 +1,863 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{A section-count approach to the first Euler defect\\
+for weakly lim Cohen--Macaulay sequences}
+\author{SRestia\\[2pt]\small AI-generated research draft, internally reviewed}
+\date{16 December 2026}
+\hypersetup{pdftitle={A section-count approach to the first Euler defect for weakly lim Cohen-Macaulay sequences},pdfauthor={SRestia},hidelinks}
+\setlength{\emergencystretch}{1em}
+\begin{document}
+\maketitle
+\begin{abstract}
+Cristian Anghel and Filip Chindea give counterexamples to Hochster's
+weak existence conjecture in \cite[Theorems A--C]{ACweak}.
+We credit them with priority for this result.
+This note proposes an alternative argument for the linear Euler
+gap on the completed complex cone, including modules of depth one.
+We compare global sections at one fixed twist after a single
+Harder--Narasimhan cut. The key estimate bounds sections at high
+slope uniformly in rank and discriminant. We also give the passage
+to mixed characteristic $(0,p)$ for every prime $p$ in dimensions
+at least four. This draft has not undergone external peer review.
+\end{abstract}
+
+\section{Introduction}
+
+For a system of parameters $\mathbf x$ on a local domain $D$,
+write $e_{\mathbf x}(M)$ for the Hilbert--Samuel multiplicity of
+a finite full-dimensional module $M$. Hochster
+\cite[\S10, Conjecture 13.1]{Hochster} asks whether every complete
+local domain of mixed characteristic with algebraically closed
+residue field admits a sequence of such modules for which
+\[
+ \frac{\ell_D(M_j/(\mathbf x)M_j)}{e_{\mathbf x}(M_j)}
+ \longrightarrow 1.
+\]
+Anghel and Chindea give a negative answer in \cite[Theorem C]{ACweak}.
+Theorem~\ref{thm:mixed-transfer} below treats dimension four.
+The ratio condition is independent of the choice of parameters
+and agrees with the weak condition of \cite[\S4.1]{BHM}, as we
+recall in Lemma~\ref{lem:weak-parameters}.
+
+We use the second Hirzebruch family with Anghel's polarization
+\cite[Remark 4.2 and Corollary 4.3]{Anghel}. The Hexagon contribution
+\cite{Jiang} and Anghel and Chindea \cite{AC} treat ordinary lim
+Cohen--Macaulay sequences. The latter paper also gives the arithmetic
+transfer and dimension increase conditional on the complex obstruction
+\cite[Theorem 7.2 and Proposition 7.7]{AC}.
+The companion paper, now available as \cite{ACweak}, identifies its
+earlier working title in \S1.5 and treats the weak condition in every
+depth. We make no claim of priority for the results or for any
+individual ingredient. We include the geometric and arithmetic
+verifications to make the proposed argument easier to check.
+The last section gives a version for arbitrary smooth connected
+complex projective surfaces with ample globally generated polarization and
+signature strictly greater than the degree.
+
+\paragraph{Comparison of the arguments.}
+Both approaches use a finite projection to the plane, coefficients
+of lifted multiplication matrices and slope filtrations.
+For positive defect, Anghel and Chindea compare the images of maps
+on first cohomology over a chain of slope intervals. Their
+near-isomorphism estimate uses Horrocks' criterion
+\cite[Lemma 6.1, Corollary 6.2 and \S7]{ACweak}.
+Here the decisive comparison counts sections at one fixed twist.
+Theorem~\ref{thm:sharp-sections} uses an extension by copies of the
+structure sheaf to charge the first cohomology against the second
+Chern character. The resulting estimate on a surface of positive
+signature gives a strict gap relative to the plane when the signature
+exceeds the degree. A module of small first defect would produce a
+sheaf whose pushforward splits into a long range of line bundles and
+a remainder of small rank at intermediate slopes. We cut off the
+upper end on the surface. The pushforward of this cut differs from
+the plane cut only in an interval of bounded width, where a quadratic
+estimate suffices. This avoids estimates of the first cohomology of
+small-rank subquotients.
+
+\section{The polarized surface}\label{sec:surface}
+
+The complete quadrangle example is due to Anghel
+\cite[Remark 4.2 and Corollary 4.3]{Anghel} and is recalled in
+\cite[Section 5.4]{AC}.
+Here is a direct construction and computation of the data needed below.
+
+\begin{lemma}\label{lem:surface}
+There is a smooth geometrically integral projective surface $Y$ over
+$\mathbb Q$ with a very ample divisor $H$ defined over $\mathbb Q$ such that
+\[
+ K_Y\sim 4H,\qquad d=H^2=1080,\qquad K_Y\cdot H=4d,\qquad
+ \sigma=K_Y^2-8\chi(\mathcal O_Y)=1872>d.
+\]
+\end{lemma}
+
+\begin{proof}
+Use the six linear forms
+\[
+ \ell_1=x,\quad \ell_2=y,\quad \ell_3=z,\quad
+ \ell_4=x-y,\quad \ell_5=x-z,\quad \ell_6=y-z
+\]
+to embed $\mathbb P^2$ as a plane in $\mathbb P^5$.
+Let $X$ be its scheme-theoretic inverse image under
+$[u_1:\cdots:u_6]\mapsto[u_1^6:\cdots:u_6^6]$.
+This finite map makes $X$ a complete intersection of three sextics,
+since the three pulled-back equations have codimension three.
+Write $\Sigma$ for the reduced singular locus and
+$\pi:Y=\operatorname{Bl}_{\Sigma}X\to X$ for its blowup.
+All these constructions are over $\mathbb Q$.
+We may check the geometry over $\mathbb C$.
+
+The six lines form the edges of the quadrangle with vertices the three
+coordinate points and $[1:1:1]$. There are four triple and three double
+points. Above a point lying on exactly $j$ lines the map to the plane
+has $6^{5-j}$ distinct points in its fiber. Locally take a nonvanishing
+coordinate for the affine chart. Sixth roots of all nonzero coordinate
+ratios can be taken analytically. At a point on at most two lines the
+vanishing ratios are part of a regular coordinate system on the plane,
+so the cover is smooth there. At a triple point the three vanishing
+ratios have one linear relation with all coefficients nonzero.
+Eliminating the two base coordinates gives the local equation
+\[
+ a v_1^6+b v_2^6+c v_3^6=0,\qquad abc\ne0 .
+\]
+Thus there are $4\cdot6^2=144$ isolated singular points, each the vertex
+of a cone over a smooth plane sextic. The complete intersection is
+normal by Serre's criterion and connected since the Koszul resolution
+of its structure sheaf on $\mathbb P^5$ gives
+$H^0(X,\mathcal O_X)=\mathbb C$.
+It is therefore integral.
+
+Blowing up each vertex resolves the cone, with exceptional curve a
+smooth plane sextic whose normal bundle is its $\mathcal O(-1)$.
+In particular $Y$ is smooth and integral. Write
+$A=\pi^*\mathcal O_X(1)$ in additive notation and $E$ for the sum of
+the exceptional curves. We have
+\[
+ A^2=6^3,\qquad A\cdot E=0,\qquad E^2=-144\cdot6.
+\]
+Adjunction gives $K_X\sim12\mathcal O_X(1)$.
+The discrepancy at each vertex is $2-6=-4$ by adjunction on the
+blowup of the smooth ambient threefold of the local hypersurface.
+Equivalently the relative canonical divisor is supported on the
+exceptional curves, and adjunction on each genus-ten curve of
+self-intersection $-6$ determines its coefficient to be $-4$.
+Consequently $K_Y\sim12A-4E=4H$ for $H=3A-E$, and $H^2=1080$.
+
+The three sections $u_1u_6,u_2u_5,u_3u_4$ generate
+$\mathcal I_{\Sigma/X}(2)$. Indeed, each product pairs opposite
+edges. The three products vanish together precisely over the triple
+points. At each such point every product has one unit factor and
+the other three factors are the three local vertex coordinates.
+Thus they generate the reduced ideal there. The resulting morphism
+$Y\to X\times\mathbb P^2$ is a closed immersion by the presentation
+of the blowup as the projective spectrum of the Rees algebra.
+The second factor pulls back $\mathcal O(1)$ to $2A-E$.
+The product polarization therefore restricts to $H$, which proves
+very ampleness over $\mathbb Q$.
+
+Finally, every line has three intersection points with the other
+lines, so its open stratum has compactly supported Euler characteristic
+$-1$. The complement of the arrangement in the plane has Euler
+characteristic $3-(-6+3+4)=2$. Over the complement, open line strata
+and double points the above cover is unramified on each stratum,
+and the fibers over the triple points are replaced in $Y$ by the
+genus-ten curves. Additivity and multiplicativity for finite coverings
+give
+\[
+ c_2(Y)=e(Y)=2\cdot6^5-6\cdot6^4+3\cdot6^3+
+               144(2-2\cdot10)=5832.
+\]
+Noether's formula now gives
+$\chi(\mathcal O_Y)=(16\cdot1080+5832)/12=1926$ and hence
+$\sigma=16\cdot1080-8\cdot1926=1872$.
+\end{proof}
+
+
+\section{A uniform sharp bound for sections at high slope}
+
+In this section $Y$ is a smooth connected complex projective surface,
+$H$ is very ample, $K_Y\sim 4H$, $d=H^2$ and
+$\chi(\mathcal O_Y)\ge2$.  Write $e(E)=c_1(E)\cdot H$ and normalize
+slopes by $\mu(E)=e(E)/(d\,\mathrm{rk}\,E)$.
+All second Chern characters below denote their degrees.
+
+\begin{theorem}\label{thm:sharp-sections}
+For every torsion-free $H$-semistable sheaf $W$ of rank $r$ with
+$\mu=\mu(W)\ge17$,
+\[
+ h^0(W)\le r\left(\chi(\mathcal O_Y)+
+                       \frac d2\mu(\mu-4)\right).
+\]
+The slope threshold is independent of the rank and discriminant.
+\end{theorem}
+\begin{proof}
+Set $V=W(-4H)$ and $t=\mu-4\ge13$. Let $h=h^1(W)$.
+By Serre duality this is the dimension of
+$\operatorname{Ext}^1(V,\mathcal O_Y)$. Form the extension
+\[
+ 0\longrightarrow \mathcal O_Y^h\longrightarrow E
+ \longrightarrow V\longrightarrow0
+\]
+whose entries are a basis of this Ext group. Then
+$\operatorname{Hom}(E,\mathcal O_Y)=0$ since the connecting homomorphism
+on $\operatorname{Hom}(\mathcal O_Y^h,\mathcal O_Y)$ is an isomorphism
+and $\operatorname{Hom}(V,\mathcal O_Y)=0$. All HN slopes of $E$
+are in $[0,t]$.
+
+Let $L$ be the HN quotient of $E$ with slopes below $1$, of rank $n$
+and degree $e=e(L)\ge0$. We first prove
+\[
+ \operatorname{ch}_2(L)\le \frac t2 e-n. \tag{1}
+\]
+The assertion is immediate if $L=0$. Otherwise write $a$ for the
+generic rank of the image of $\mathcal O_Y^h\to L$, and set $l=n-a$.
+The cokernel of $\mathcal O_Y^h\to L$ is a quotient of $V$, so its degree is at
+least $dtl$, allowing also for divisorial torsion. The image of $\mathcal O_Y^h\to L$ has
+nonnegative degree by generation. Thus $dtl\le e$.
+Choose $a$ generically independent columns and write
+\[
+ 0\longrightarrow \mathcal O_Y^a\longrightarrow L
+ \longrightarrow T\longrightarrow0.
+\]
+Here $T$ may have torsion. Since $\operatorname{Hom}(L,\mathcal O_Y)=0$,
+Serre duality and the long exact sequence give
+\[
+ h^1(T(4H))\ge a,\qquad h^2(T(4H))=0.
+\]
+
+We need an upper bound on $h^0(T(4H))$ that is independent of $a$.
+A general section of $H$ avoids the associated points of $T$ and
+therefore gives an injection $T(4H)\to T(5H)$.
+Kodaira vanishing gives $H^1(\mathcal O_Y(5H))=0$. Hence
+\[
+ h^0(T(4H))\le h^0(L(5H))-a\,h^0(\mathcal O_Y(5H)).
+\]
+Let $I\subset L(5H)$ be the image of the evaluation morphism of
+all global sections. It contains $\mathcal O_Y(5H)^a$ since
+$\mathcal O_Y(5H)$ is generated. Take a general smooth connected
+curve $C\in |6H|$ avoiding the nonfree points of $I$ and restricting
+the inclusion $\mathcal O_Y(5H)^a\subset I$ injectively. The map
+$H^0(I)\to H^0(I|_C)$ is injective since
+$H^0(L(-H))=0$. Also $h^0(\mathcal O_C(5H))=
+h^0(\mathcal O_Y(5H))$ by Kodaira vanishing and duality.
+The quotient $I|_C/\mathcal O_C(5H)^a$ is generated, of rank at most
+$l$ and degree at most $6(e+5dl)$. Indeed $L(5H)/I$ is a quotient
+of a sheaf of nonnegative minimum slope, hence has nonnegative degree.
+A generated coherent sheaf on a smooth curve has at most its rank
+plus its degree sections, as follows by taking a generic frame and
+then the torsion quotient. We conclude that
+\[
+ h^0(T(4H))\le l+6(e+5dl).
+\]
+By Riemann--Roch,
+\[
+ l\chi(\mathcal O_Y)+2e+\operatorname{ch}_2(L)
+ =\chi(T(4H))\le l+6(e+5dl)-a.
+\]
+As $\chi(\mathcal O_Y)\ge2$, this yields
+$\operatorname{ch}_2(L)\le -n+(4+30/t)e$.
+The inequality $4+30/t\le t/2$ for $t\ge13$ proves (1).
+
+For each other HN factor $D$ of $E$, of rank $r_D$ and
+slope $x\in[1,t]$, Bogomolov's inequality and the Hodge index theorem
+give
+\[
+ \operatorname{ch}_2(D)\le \frac d2r_D x^2
+ \le\frac t2 e(D)-r_D(1-x/t).
+\]
+The last inequality follows from $dtx/2\ge1$.
+For $L$, (1) is at least as strong as the corresponding bound with
+the last term $-n+e/(dt)$. Summing and using
+$e(E)=drt$, $\mathrm{rk}\,E=r+h$ gives
+\[
+ \operatorname{ch}_2(V)=\operatorname{ch}_2(E)
+ \le \frac d2 r t^2-h.
+\]
+Finally $h^2(W)=0$ by slope and duality. Riemann--Roch on $V(4H)$
+gives $h^0(W)=r\chi(\mathcal O_Y)+2drt+\operatorname{ch}_2(V)+h$,
+as required.
+\end{proof}
+
+
+\section{From a module to a sheaf}
+We follow the slope strategy of \cite{AC}, with a finite jet construction
+adapted to first Euler defects. Work over $\mathbb C$ with the surface of
+Lemma~\ref{lem:surface}. Put $\lambda=4$. For a finite projection
+$f:Y\to X=\mathbb P^2$ by three sections of $H$, write
+$S=f_*\mathcal O_Y$, $A=\mathbb C[[x_0,x_1,x_2]]$ for the completed
+parameter ring, and $R$ for the completed full section ring.
+Use $M$ for a finite $R$-module. The first Euler defect for these parameters
+is the difference between its minimal number of generators and its rank
+over $A$, by the parameter multiplicity formula.
+Write $a=(\sigma-d)/8=99$. Slopes on $Y$ are divided by $d$.
+The projection is finite flat by regularity and the Cohen--Macaulay property.
+A subscript on a sheaf indicating a slope range refers to the
+corresponding Harder--Narasimhan (HN) subquotient.
+
+
+
+Choose the projection by a triple without common zeros.
+Such triples exist by global generation and dimension. Ampleness
+makes the morphism finite, and the full section ring is finite
+over the polynomial ring of the triple by the graded section theorem
+applied to $S$. Its sheafification on $X$ is $S$.
+The quotient by the three sections is graded of finite dimension
+and has nilpotent positive part. Thus the irrelevant ideal is the
+only prime over the parameter ideal, and completion gives a finite
+extension of $A$ with the same residue field. The full section ring
+is normal by normality of $Y$ and its description by orders along
+prime divisors. Hence its local completion is a domain by excellence.
+\subsection{Jet operators}
+
+Write \(m=\mu_A(M)\), \(V=\mathbb C^m\), \(K=\ker(A^m\twoheadrightarrow M)\) for a minimal presentation, and \(s=\operatorname{rank}_A K\). Fix homogeneous module generators \(b_i\) of the uncompleted section ring over the polynomial parameter ring, with degrees \(d_i\le D\) and \(b_1=1\). Choose homogeneous polynomial multiplication tables \(b_i b_l=\sum_k c_{il}^k b_k\) and finitely many homogeneous module relations. Lift the actions on \(M\) to \(A\)-matrices \(T_i\), with \(T_1=1\). For each generator of the homogeneous module relations, say
+$\sum_i a_i b_i=0$, take the matrix $\sum_i a_iT_i$.
+The latter matrices and the multiplication errors
+$T_lT_i-\sum_k c_{il}^k T_k$ have columns in \(K\).
+
+Enlarge \(D\) to at least two. Fix an integer \(b>2D+1\). Constants denoted by \(O_b\) may depend on it, while constants in \(O\) below are independent of \(b,m,s\). Let \(q=b+4D+r_0\), where \(r_0\) is the largest relation degree or zero for an empty list. Then the coefficient span of all members of \(K\) through order \(q\) has dimension at most \(s\binom{q+3}{3}^2\). For $s>0$ take a matrix of $s$ columns in $K$ giving a basis over the fraction field. Select $s$ rows for which the nonzero determinant has least total-degree order. The order function extends to a valuation because the associated graded ring of $A$ is a domain. By Cramer's rule each discarded row is a combination of the chosen rows over the order valuation ring. Thus the projection preserves the minimum coordinate order on $K$. For $s=0$ we have $K=0$. Hence the image of \(K\) in the truncated free module has dimension at most \(s\binom{q+3}{3}\), giving the bound by taking all coefficients of a vector-space basis of that image.
+Thus each individual coefficient matrix of a relation or
+multiplication error has rank $O_b(s)$. Consequently there are nested spaces \(U'\subset U''\subset V\), each of codimension \(O_b(s)\), such that all error coefficients through order \(q\) kill \(U''\) and all \(T_i\) coefficients through that order send \(U'\) to \(U''\). Use simultaneous kernels and inverse images under these fixed lists of matrices.
+
+Write \(E_{[l,h]}(W)=\bigoplus_{n=l}^h W\otimes\mathcal O_{\mathbb P^2}(n)\) and \(E=E_{[-D,b]}(V)\). For an input of index \(n\), the degree \(p\) part of \(T_i\) gives output of \(\mathcal T_i\) at \(n-d_i+p\), evaluated on \(\mathcal O(-d_i)\). Indeed the entry is a degree-$p$ form defining a map
+$\mathcal O_X(n-d_i)\to\mathcal O_X(n-d_i+p)$.
+On nonnegative inputs in \(U''\), through index \(b+D\), the formula
+\[
+ g(v)(b_i)=(\mathcal T_i v)_{[-D,b]}
+\]
+defines a plane morphism into \(\mathcal H om(S,E)\). For a relation of degree \(r\), the identity at output \(h\) is the coefficient of degree \(h-n+r\). Multiplying a generator by a homogeneous coefficient means precomposition and preserves the target index. This checks the formula, including both ends.
+
+\subsection{The actual surface sheaf}
+
+Under the equivalence between coherent sheaves on $Y$ and coherent $S$-modules on $X$, we write the same symbol for a sheaf and its plane realization when the distinction is clear. Let \(G_2\) be the \(S\)-span of \(g(E_{[0,b+D]}(U'))\), with \(S\) acting by precomposition. This is a torsion-free sheaf on \(Y\) since its plane realization is torsion-free and the generic extension of fields is finite. Its minimum slope is at least 0 by generation on \(Y\) by nonnegative twists. Evaluation at the unit on the first \(b+1\) indices gives
+\[
+ d\operatorname{rk}_Y G_2\ge(b+1)\dim U'.
+\]
+
+
+By finite duality the coinduced sheaf is the sum of \(\mathcal O_Y((h+7)H)^m\) for \(-D\le h\le b\). Thus \(G_2\) has maximum slope at most \(b+7\), and its part at slopes at least $b$ has rank at most \(8m\). On the kernel of unit evaluation, the following identity controls the remaining error.
+
+For a local section \(\alpha\) with \(\alpha(1)=0\), locally write \(\alpha=\sum_i b_i g(v_i)\) with \(v_i\) in indices \([0,b+D]\) and coefficients in \(U'\), including the twists \(-d_i\) on the domain of each term. Before applying the second operator, form
+\[
+ w=\left(\sum_i\mathcal T_i v_i\right)_{[-D,b+D]} .
+\]
+It has coefficients in \(U''\). The part of \(w\) in \([-D,b]\) is exactly \(\alpha(1)\). In particular its negative-index terms vanish after summation. The multiplication identities on each \(v_i\) give
+\[
+ \alpha(b_l)=\big(\mathcal T_l w\big)_{[-D,b]} .
+\]
+Indeed no intermediate index below \(-D\) exists, and above \(b+D\) an intermediate term cannot return to index \(b\) or lower. At output \(h\) the identity uses precisely the coefficient at order \(h-n+d_i+d_l\) of the product error on input \(n\).
+
+Hence \(\alpha=g(w_{[b+1,b+D]})\) whenever \(\alpha(1)=0\).
+
+\subsection{A direct summand on the plane}
+Write \(G=G_2\), and set \(F=E_{[0,b]}(U')\), a split bundle on the plane $X$. Choose a constant projection \(P_0:\mathbb C^m\to U'\). Evaluation at 1 in nonnegative indices followed by \(P_0\) gives a retraction of \(g:F\to f_*G\), so
+\[
+ f_*G=F\oplus B,\qquad B=\ker(P_0\operatorname{ev}_{[0,b]}).
+\]
+For the HN groups of $B$ we use the ordinary slope on \(X=\mathbb P^2\). We use finite separable pullback of semistable bundles over a field of characteristic zero, so the slope of \(f^*T\) on $Y$ in normalized units equals the slope of $T$. For the formulas below the source can be torsion-free, since by flatness and preservation of finite support, going to its reflexive hull changes no slopes. To recall the proof, normalize $X$ in a finite Galois closure of
+the function field extension. Any destabilizing subsheaf upstairs on
+$Y$ pulls back to a generically defined destabilizing subspace on the
+normal cover. Indeed, along codimension one the quotient by a saturated
+subsheaf is locally free, so pullback preserves saturation there and
+degrees scale by the projection formula. The maximal destabilizing
+subsheaf on the cover is unique and hence Galois invariant. Its generic
+fiber descends by Galois descent for vector spaces. Saturate the descended
+subspace on $X$. Its pullback agrees in codimension one with the maximal
+destabilizer by uniqueness of saturation, contradicting semistability
+on $X$. Write \(r\) for rank on the space being used.
+\subsection{Rank estimates for the complementary sheaf}
+
+The negative evaluation indices have rank at most $Dm$. On the kernel of those indices in $B$, evaluation in nonnegative indices lies in the coefficient complement of \(U'\), hence has rank \(O_b(s)\). Its kernel consists of elements with zero full evaluation. The residual calculation puts them in \(Z_1=g(E_{[b+1,b+D]}(U''))\), of rank at most $Dm$. Consequently \(r(B)\le 2Dm+O_b(s)\). The image \(Z_0=g(E_{[b+1,b+D]}(U'))\) is contained in $B$, has slopes at least \(b+1\) by generation, and \(r(Z_1/Z_0)=O_b(s)\). Since \(B_{\ge0}\) maps trivially to the negative-index evaluation components, this also proves
+\[
+ r(B_{[0,b+1)})=O_b(s).
+ \tag{2}
+\]
+
+Indeed the kernel of the negative evaluation and the evaluation
+to the coefficient complement inside $B_{\ge0}$ contains $Z_0$ and is
+contained in $Z_1$ at the generic point, while $Z_0\subseteq
+B_{\ge b+1}$ by slope vanishing.
+
+\section{The contradiction from a single upper cut}
+
+Continue with the sheaf $G$ on $Y$ and the decomposition
+$N=f_*G=F\oplus B$ on $X=\mathbb P^2$. We use only the two rank
+estimates
+\[
+ \mathrm{rk}\,B=O(m)+O_b(s),\qquad
+ \mathrm{rk}\,B_{[0,b+1)}=O_b(s)
+\]
+and the lower bound $0$ on the HN slopes of $G$.
+Write $P(u)=(u+1)(u+2)/2$. For any torsion-free plane sheaf $D$ put
+\[
+ \Phi(D)=\sum_i r_iP(y_i+17),
+\]
+where $r_i,y_i$ are the ranks and slopes of its HN factors.
+The function $\Phi$ is additive along cuts in the HN filtration
+and on direct sums.
+
+\begin{lemma}\label{lem:push-gap}
+If $W$ is torsion-free on $Y$ with nonnegative minimum slope, then
+\[
+ h^0(W(17H))\le\Phi(f_*W)-\frac{99}{1080}\,\mathrm{rk}_X(f_*W).
+\]
+\end{lemma}
+\begin{proof}
+For a factor of $W$ of normalized slope $x$ and rank $r$, its
+pushforward has rank $dr$ and ordinary slope $x-7/2$. Indeed, compare
+the linear coefficients of the two Hilbert polynomials by
+Riemann--Roch, using $K_Y=4H$ and $K_X=-3\mathcal O_X(1)$ in additive
+notation. By Theorem~\ref{thm:sharp-sections} the dimension of the
+sections of this factor twisted by $17H$ is at most
+\[
+ r\left(\chi(\mathcal O_Y)+\frac d2(x+17)(x+13)\right)
+ =dr\left(P(x-7/2+17)-\frac{99}{1080}\right).
+\]
+The dimensions of sections are subadditive on the HN filtration.
+Its pushforward is a filtration with torsion-free factors, with
+decreasing slopes $x-7/2$. The HN polygon of $f_*W$ lies above the
+polygon of this filtration and has the same endpoints. Consequently
+the sum of rank times the convex function $P(y+17)$ on these slopes
+is at most $\Phi(f_*W)$, by majorization applied to slopes repeated
+with multiplicity equal to rank. This proves the claim.
+\end{proof}
+
+\begin{lemma}\label{lem:plane-sections}
+If $D$ is torsion-free on the plane with minimum slope at least $-17$,
+then
+\[
+ h^0(D(17))\le\Phi(D).
+\]
+\end{lemma}
+\begin{proof}
+By subadditivity it suffices to consider a semistable factor after
+twisting, of rank $r$ and slope $u\ge0$. At twist $-i$ for
+$0\le i\le\lfloor u\rfloor$, its subsheaf generated by sections
+has rank at most $r$ and degree at most $(u-i)r$ by semistability.
+Restriction to a general line gives a generated bundle there.
+The dimension of the space of sections lost upon passing from
+twist $-i$ to twist $-i-1$ is at most $(1+u-i)r$ by the curve
+bound. At the next twist after this range there are no sections.
+Putting $\rho=u-\lfloor u\rfloor$, summation gives
+$r(P(u)-\rho(1+\rho)/2)\le rP(u)$ as an upper bound.
+\end{proof}
+
+\begin{theorem}\label{thm:complex-gap}
+There exists $\epsilon>0$ such that
+$\mu_A(M)-\mathrm{rk}_A M\ge\epsilon\mu_A(M)$ for every finite
+module $M$ over the completed complex section ring of $(Y,H)$.
+\end{theorem}
+\begin{proof}
+Take $b$ large and put $t=\lfloor b/2\rfloor>7$.
+On $Y$ cut $G$ into $U=G_{\ge t}$ and $Q=G/U$.
+For ordinary plane slopes one has the inclusions
+\[
+ N_{\ge t}\subseteq f_*U\subseteq N_{\ge t-7}.
+\]
+Indeed, $\mu_{\max}(f_*Q)<t$ by adjunction and semistability under
+finite pullback, and $\mu_{\min}(f_*U)\ge t-7$ by the other adjunction
+$f^!D=f^*D(7H)$. These inequalities give the two inclusions by slope
+vanishing. The second adjunction also gives $\mu_{\min}(N)\ge-7$.
+
+Write $D_0=N_{[t-7,t)}$, and form the exact sequences
+\[
+ 0\to R=f_*U/N_{\ge t}\to D_0\to C\to0,\qquad
+ 0\to C=N_{\ge t-7}/f_*U\to f_*Q\to N_{<t-7}\to0.
+\]
+The end terms $R,C$ of the first sequence are torsion-free, since
+they embed in $D_0$ and $f_*Q$ respectively. Both have all slopes in
+$[t-7,t)$, since $R$ is also a quotient of $f_*U$ and $C$ a quotient
+of $D_0$. Thus the second sequence is a cut in the HN filtration.
+Moreover
+\[
+ \mathrm{rk}\,D_0=O(m)+O_b(s),\qquad
+ \Phi(R)+\Phi(C)\le\Phi(D_0)+\tfrac{49}2\,\mathrm{rk}\,D_0.
+\]
+For the second assertion expand $P(y+17)$ at $y=t-7$.
+The constant and linear terms agree by additivity of rank and
+degree, and each quadratic remainder lies between $0$ and $49/2$.
+
+The bundle $F_{[t-7,t)}$ splits off in $D_0$. The remaining summand
+has rank $O_b(s)$. Hence $h^0(D_0(17))\ge\Phi(D_0)-O_b(s)$.
+By the first sequence and Lemma~\ref{lem:plane-sections} this gives
+\[
+ h^0(C(17))\ge h^0(D_0(17))-h^0(R(17))
+ \ge \Phi(C)-O(m)-O_b(s).
+\]
+In the second sequence the summand $F_{<t-7}$ on the right lifts
+as a direct summand, since $f_*U\subseteq N_{\ge t-7}$.
+This step uses only the fixed splitting $N=F\oplus B$.
+The omitted $B_{<t-7}$ has $\Phi$ at most $O(m)+O_b(s)$, since
+its negative slopes lie in $[-7,0)$ and its nonnegative part has
+rank $O_b(s)$. Consequently
+\[
+ h^0(Q(17H))\ge h^0(C(17))+h^0(F_{<t-7}(17))
+ \ge\Phi(f_*Q)-O(m)-O_b(s).
+\]
+The minimum slope of $Q$ is nonnegative. Lemma~\ref{lem:push-gap}
+now gives
+\[
+ \frac{99}{1080}(t-7)\dim U'
+ \le \frac{99}{1080}\,\mathrm{rk}_X(f_*Q)
+ \le O(m)+O_b(s).
+\]
+Here $F_{<t-7}$ supplies the first rank bound. As $\dim U'=m-O_b(s)$
+and the constant in $O(m)$ is independent of $b$, fixing a sufficiently
+large $b$ yields $m\le C_b s$, as desired.
+\end{proof}
+
+
+
+\paragraph{An explicit choice of the window.}
+Write $\Delta=m-\dim U'$ and $\alpha=(b+1+D)\Delta$,
+where $D$ is the degree bound for the homogeneous generators.
+The two rank estimates give
+\[
+ \mathrm{rk}\,B\le2Dm+(b+1)\Delta,\qquad
+ \mathrm{rk}\,B_{[0,b+1)}\le\alpha.
+\]
+The interval $[t-7,t)$ contains seven split levels, so
+$\mathrm{rk}\,D_0\le7m+\alpha$. Every discarded nonnegative
+slope of $B$ below $t$ costs at most $P(b+18)$ per rank in
+$\Phi$, and every negative slope costs at most $P(17)=171$.
+The preceding comparison therefore gives
+\[
+ \frac{11}{120}(t-7)(m-\Delta)
+ \le (343/2+342D)m+
+      (49/2+2P(b+18))\alpha+171(b+1)\Delta.
+\]
+For $b=10000(D+1)$ the coefficient of $m$ on the left exceeds
+$343/2+342D$. To make the estimate $\Delta=O_b(s)$ explicit, let
+$L=\binom{q+3}{3}$, let $v$ count the module generators and let
+$e_0$ count the relation and multiplication error matrices.
+The simultaneous kernels defining $U''$ cost at most $e_0L^3s$
+dimensions and taking the indicated inverse images gives
+$\Delta\le(1+vL)e_0L^3s$.
+
+\section{Passage to mixed characteristic}\label{sec:mixed}
+
+We give the arithmetic argument of \cite[\S7]{AC} in the form needed
+here. For the weak condition it suffices to compare numbers of
+generators and generic ranks. No estimates for higher Betti numbers
+are required.
+
+\begin{lemma}\label{lem:weak-parameters}
+Let $D$ be a Noetherian local domain of dimension $d>0$ and let
+$M_j$ be finite $D$-modules of dimension $d$. For a system of
+parameters $\mathbf y$ set
+\[
+ \delta_{\mathbf y}(M)=
+ \ell_D(M/(\mathbf y)M)-e_{(\mathbf y)}(M)
+ =\chi_1(\mathbf y;M).
+\]
+The condition $\delta_{\mathbf y}(M_j)=o(\operatorname{rank}_D M_j)$
+is independent of $\mathbf y$. It is equivalent both to the ratio
+condition of \cite[\S10, Conjecture 13.1]{Hochster} and to the weakly
+lim Cohen--Macaulay condition of \cite[\S4.1]{BHM}.
+\end{lemma}
+
+\begin{proof}
+The equality is the Koszul multiplicity formula. Put
+$r=\operatorname{rank}_D M>0$ and let $\nu_D$ denote the minimal
+number of generators. By the associativity formula for multiplicity,
+$e_{(\mathbf y)}(M)=r e_{(\mathbf y)}(D)$. Thus
+\[
+ r\le \nu_D(M)\le \ell_D(M/(\mathbf y)M)
+ = r e_{(\mathbf y)}(D)+\delta_{\mathbf y}(M).
+\]
+Since the defect is nonnegative, its being little-oh of $\nu_D(M_j)$
+is equivalent to its being little-oh of the rank. The latter is also
+equivalent to the length divided by the multiplicity tending to one.
+
+For completeness, we include the change-of-parameters argument
+of Ma (\emph{Lim Ulrich sequences and Lech's conjecture},
+Proposition~2.6) in a numerical form. Fix the other $d-1$ parameters
+$\mathbf z$, write $C=M/(\mathbf z)M$, and let $a$ complete the
+system. Since $M$ has full support, $C$ has dimension one
+by the height theorem and the fact that $a$ is a parameter on $C$.
+The one-variable Koszul formula gives
+\[
+ \delta_{(a,\mathbf z)}(M)=\ell_D(0:_C a)
+       +\bigl(e_{(a)}(C)-e_{(a,\mathbf z)}(M)\bigr).
+\]
+The parenthesis is nonnegative. This is immediate for $d=1$.
+Otherwise filter $M/(a,\mathbf z)^nM$ by the powers of $(\mathbf z)$.
+For $0\le j<n$ the $j$-th quotient is generated by the degree-$j$
+monomials in the $z_i$ applied to copies of $C/a^{n-j}C$. Thus
+\[
+ \begin{aligned}
+ \ell_D(M/(a,\mathbf z)^nM)
+ &\le \sum_{j=0}^{n-1}\binom{j+d-2}{d-2}
+   \bigl((n-j)e_{(a)}(C)+O(1)\bigr)\\
+ &=\frac{n^d}{d!}e_{(a)}(C)+O(n^{d-1}).
+ \end{aligned}
+\]
+Compare leading terms. Both multiplicities in the
+parenthesis are additive under replacing $a$ by a product of two
+parameters completing $\mathbf z$. For example, apply the Koszul
+Euler formula first to $\mathbf z$ and then to $a$. The result is
+the alternating sum over $i$ of the one-dimensional multiplicities
+of $a$ on $H_i(\mathbf z;M)$, with zero contribution in smaller
+dimension. These multiplicities are additive by the one-variable
+Euler formula and the kernel-cokernel exact sequence for a composite.
+The annihilator term is nondecreasing under the same replacement.
+Consequently $\delta_{(ab,\mathbf z)}(M)\ge\delta_{(a,\mathbf z)}(M)$.
+
+If $x$ and $a$ both complete $\mathbf z$, choose a fixed $n$ so large
+that $x^n\in(a,\mathbf z)$. Modulo $(\mathbf z)$ write $x^n=ab$.
+The unit case is immediate, and otherwise $b$ also completes
+$\mathbf z$. Thus
+\[
+ \delta_{(a,\mathbf z)}(M)
+ \le\delta_{(x^n,\mathbf z)}(M)
+ \le n\,\delta_{(x,\mathbf z)}(M),
+\]
+the last inequality by the filtration by powers of $x$ and the
+multiplicity formula. Any two systems can be linked by single
+replacements. Indeed choose a common intermediate system one entry
+at a time, replacing the same entry in both current systems and
+avoiding by prime avoidance the finitely many one-dimensional minimal
+primes of the two remaining parameter ideals. This proves the lemma.
+\end{proof}
+
+\begin{lemma}\label{lem:weak-transfer}
+Suppose $\Lambda\subset T$ is a finite extension of local domains
+with equal residue fields, $\Lambda$ is regular local, and
+$\Lambda\to A'$ is an injective map to a regular local ring. Assume both regular local rings have positive dimension.
+Suppose $B'=T\otimes_\Lambda A'$ is a local domain with residue
+field that of $A'$. A weakly lim Cohen--Macaulay sequence on $T$
+induces one on $B'$ by tensoring with $A'$ over $\Lambda$.
+\end{lemma}
+
+\begin{proof}
+The generic fiber over $A'$ is the scalar extension of
+$\operatorname{Frac}(T)$ from $\operatorname{Frac}(\Lambda)$
+to $\operatorname{Frac}(A')$. In particular it is nonzero, so
+$A'\to B'$ is injective, and as a finite domain over a field this
+generic fiber is $\operatorname{Frac}(B')$. It follows that
+\[
+ \operatorname{rank}_{A'} B'=\operatorname{rank}_{\Lambda}T=:e,
+ \qquad
+ \operatorname{rank}_{B'}(M\otimes_{\Lambda} A')
+     =\operatorname{rank}_{T} M=:r.
+\]
+Write $\mathbf u,\mathbf v$ for regular systems of parameters of
+$\Lambda,A'$ respectively. These give systems of parameters upstairs.
+For $N=M\otimes_\Lambda A'$ the equalities of residue fields within
+each pair give
+\[
+ 0\le \delta_{\mathbf v}(N)
+   =\nu_{A'}(N)-er
+   \le \nu_{\Lambda}(M)-er
+   =\delta_{\mathbf u}(M).
+\]
+Indeed parameter quotient lengths here are dimensions over the
+corresponding residue fields, and the multiplicities are the ranks
+over the regular rings by associativity. A generating set tensors
+to a generating set even though $\Lambda\to A'$ need not be local.
+Apply Lemma~\ref{lem:weak-parameters} to conclude.
+\end{proof}
+
+\begin{theorem}[Mixed characteristic counterexamples]\label{thm:mixed-transfer}
+For each prime $p$ there exists a complete Noetherian
+normal local domain of dimension four and mixed characteristic $(0,p)$ with residue
+field $\overline{\mathbb F}_p$ admitting no weakly lim
+Cohen--Macaulay sequence.
+\end{theorem}
+
+\begin{proof}
+Use the complete quadrangle pair $(Y,H)$ of Lemma~\ref{lem:surface},
+denoted $(Y_6,H_6)$ in \cite[\S5.4 and Corollary 7.5]{AC}.
+It is defined over $\mathbb Q$. Let $R_{\mathbb Q}$ be the full
+section ring of the pair over $\mathbb Q$. It commutes with field
+extension by flat base change for global sections. Choose three
+degree-one sections $\mathbf s=(s_0,s_1,s_2)$ over $\mathbb Q$
+without common zeros. Such triples form a nonempty open set since
+$H$ is globally generated on a surface and $\mathbb Q$ is infinite.
+They define a finite map to $\mathbb P^2$ by ampleness of $H$.
+Thus $R_{\mathbb Q}$ is finite over the polynomial ring
+$\mathbb Q[\mathbf s]$, by applying the finiteness theorem for
+graded sections to the direct image of the structure sheaf.
+The sections used here need not be those chosen in the complex
+argument.
+
+Set $k=\overline{\mathbb F}_p$, $V=W(k)$ and $K=\operatorname{Frac}(V)$.
+Then $V$ is a complete discrete valuation ring with uniformizer $p$.
+Fix a field embedding $K\hookrightarrow\mathbb C$ over $\mathbb Q$.
+It exists since $k$ is countable, $K$ has cardinality at most the
+continuum, and $\mathbb C$ has transcendence degree the continuum
+over $\mathbb Q$. Map a transcendence basis first and extend using
+algebraic closedness. No continuity is needed.
+
+Write $R_K=R_{\mathbb Q}\otimes_{\mathbb Q}K$, a normal domain
+since it is the full section ring of an ample divisor on a smooth
+geometrically integral surface. Let $\mathcal R$ be the integral
+closure of $V[\mathbf s]$ in the finite extension
+$\operatorname{Frac}(R_K)$ of $K(\mathbf s)$. It is module-finite
+over $V[\mathbf s]$ by excellence, and
+$\mathcal R[1/p]=R_K$ by normality and finiteness of $R_K$
+over $K[\mathbf s]$. In particular $\mathcal R\subset R_K$.
+It is graded. In fact scaling degree $i$ by $u^i$ for $u\in V^\times$
+preserves $\mathcal R$ by integrality. For an element of degrees
+between $0$ and $n$, choose $n+1$ units with distinct residues.
+The corresponding Vandermonde matrix is invertible over $V$,
+so each homogeneous component belongs to $\mathcal R$.
+The degree-zero part equals $V$, by applying the augmentation
+$R_K\to K$ to integral equations and using that $V$ is integrally
+closed. The graded quotient $\mathcal R/(\mathbf s)\mathcal R$
+is a finite $V$-module, so its positive-degree ideal is nilpotent.
+
+Put $\Lambda=V[[\mathbf s]]$ and
+$T=\mathcal R\otimes_{V[\mathbf s]}\Lambda$.
+There is a unique prime $(p,\mathcal R_+)$ above $(p,\mathbf s)$
+by the preceding nilpotence. Finiteness and compatibility of
+completion with finite modules identify $T$ with the completion
+of $\mathcal R_{(p,\mathcal R_+)}$. It is normal by excellence,
+hence a local domain. It contains $\Lambda$ by flatness of
+completion, is finite over it, and has residue field $k$.
+This proves the asserted dimension and characteristics.
+
+Finally let $A'=\mathbb C[[\mathbf s]]$. The coefficient embedding
+induces an injection $\Lambda\to A'$ taking $p$ to a unit.
+Consequently
+\[
+ T\otimes_\Lambda A'
+ =\mathcal R\otimes_{V[\mathbf s]}A'
+ \cong R_K\otimes_{K[\mathbf s]}A'
+ \cong R_{\mathbb C}\otimes_{\mathbb C[\mathbf s]}A'
+ \cong B ,
+\]
+where $B$ is the completed complex section ring considered above.
+The last isomorphism follows because the irrelevant ideal is the
+unique prime over $(\mathbf s)$ in the finite graded algebra
+$R_{\mathbb C}$. In particular this is a local domain with residue
+field $\mathbb C$. Lemma~\ref{lem:weak-transfer} carries any
+hypothetical weakly lim Cohen--Macaulay sequence on $T$ to one
+on $B$, contradicting Theorem~\ref{thm:complex-gap}. Indeed the
+complex parameters $\mathbf s$ give first Euler defect
+$\nu_{A'}(M)-\operatorname{rk}_{A'}M$ on each module $M$
+over $B$. Theorem~\ref{thm:complex-gap} bounds this below by a
+fixed positive multiple of $\nu_{A'}(M)$, hence also of
+$\nu_B(M)$. This disproves
+\cite[Conjecture 13.1]{Hochster}.
+\end{proof}
+
+\begin{theorem}
+For every prime $p$ and every integer $n\ge4$ there is a complete
+normal local domain of dimension $n$ and mixed characteristic $(0,p)$
+with residue field $\overline{\mathbb F}_p$ admitting no weakly lim
+Cohen--Macaulay sequence.
+\end{theorem}
+\begin{proof}
+Adjoin formal power series variables to the domain in
+Theorem~\ref{thm:mixed-transfer}. This preserves normality, completeness
+and the residue field. For one step, suppose $D$ is a complete local
+domain of dimension $d$, with parameters $\mathbf y$, and $M$ is a finite
+full-dimensional module over $D[[z]]$. Then $C=M/zM$ has full
+dimension over $D$ by support, and
+$\nu_D(C)=\nu_{D[[z]]}(M)$. Filter $M/(z,\mathbf y)^q M$ by powers of
+$z$. Its $i$-th layer is a quotient of $C/(\mathbf y)^{q-i}C$,
+for $0\le i<q$. Summing and comparing leading coefficients gives
+$e_{(z,\mathbf y)}(M)\le e_{(\mathbf y)}(C)$, so
+$\delta_{\mathbf y}(C)\le\delta_{(z,\mathbf y)}(M)$.
+By Lemma~\ref{lem:weak-parameters} any weak sequence over $D[[z]]$
+would therefore give one over $D$. Iterating contradicts the
+four-dimensional result.
+\end{proof}
+
+\section{General form of the argument}
+
+The proportionality of $K_Y$ and $H$ can be dropped. We record the
+uniform estimate and the resulting scope of the obstruction.
+Let $Y$ be a smooth connected projective complex surface, let $H$
+be ample and globally generated, and set
+\[
+ K=K_Y,\quad d=H^2,\quad \lambda=K\cdot H/d,\quad
+ \chi=\chi(\mathcal O_Y),\quad \sigma=K^2-8\chi.
+\]
+Again write $e(E)=c_1(E)\cdot H$ and normalize slopes by $d$.
+
+\begin{theorem}
+There is a constant $\mu_0$ depending only on $Y,H$ such that
+every torsion-free semistable sheaf $W$ of slope $\mu\ge\mu_0$
+and rank $r$ satisfies
+\[
+ \frac{h^0(W)}r\le\frac d2\left(\mu-\frac\lambda2\right)^2
+                             -\frac{\sigma}{8}.
+\]
+If $\sigma>d$, the completion of the full section ring at its
+irrelevant ideal has no weakly lim Cohen--Macaulay sequence.
+\end{theorem}
+\begin{proof}
+Put
+\[
+ \Psi(D)=\operatorname{ch}_2(D)+\tfrac12K\cdot c_1(D),\quad
+ \delta=(d\lambda^2-K^2)/8,\quad A(x)=\tfrac d2 x(x+\lambda)+\delta.
+\]
+Here $\delta\ge0$ by Hodge index and $\Psi(D)=\chi(D(K))-
+\mathrm{rk}(D)\chi$. Choose an integer $p\ge1$ with $pH$, $(p+1)H$ and $pH-K$ very
+ample. Take $V=W(-K)$ of slope $t=\mu-\lambda$ and use the same
+universal extension by $\mathcal O_Y^h$, $h=h^1(W)$, as in
+Theorem~\ref{thm:sharp-sections}. For its HN quotient $L$ of slopes
+below $1$ retain the notation $e,n,a,l,T$ from that proof.
+In particular $dtl\le e$. We have
+\[
+ h^1(T(K))\ge a,\quad h^2(T(K))=0,\quad
+ h^0(T(K))\le h^0(L(pH))-a h^0(\mathcal O_Y(pH))
+            \le l+(p+1)(e+pdl).
+\]
+For the first inequality on sections multiply by a general section
+of $pH-K$, and for the second restrict the evaluation image to a
+general curve in $|(p+1)H|$. The requisite vanishings are
+$H^1(\mathcal O_Y(pH))=H^1(\mathcal O_Y(-H))=0$.
+It follows that
+\[
+ \Psi(L)\le -n+
+ \left[p+1+\frac{p(p+1)+(2-\chi)_+/d}{t}\right] e
+ \le -n+\frac{A(t)+1}{dt}e
+\]
+for all sufficiently large $t$.
+
+For any other HN factor $D$ of rank $r_D$ and slope $1\le x\le t$,
+complete the square in $c_1(D)/r_D+K/2$ to obtain
+\[
+ \frac{\Psi(D)}{r_D}
+ \le\frac12\left(\frac{c_1(D)}{r_D}+\frac K2\right)^2
+        -\frac{K^2}8
+ \le A(x)
+ \le\frac{x}{t}A(t)-(1-x/t).
+\]
+The first step is Bogomolov's inequality, the second is Hodge index,
+and the last holds whenever $dt/2\ge\delta+1$. Thus
+$\Psi(V)\le r A(t)-h$ by additivity. Since $h^2(W)=0$, this gives
+$h^0(W)\le r(\chi+A(t))$ as claimed.
+
+For the last assertion, take a finite plane projection as before.
+The shift of slopes under the twisted pullback $f^!$ is $\lambda+3$,
+and the shift of average slope under pushforward is
+$-(\lambda+3)/2$. These follow from
+$f^!D=f^*D\otimes\omega_Y(3H)$ and Riemann--Roch.
+The jet construction and the ranks of $B$ and $B_{[0,b+1)}$
+are unchanged. Choose an integer $w\ge\max(1,\lambda+3)$ and an
+integer $j\ge\max(w,\mu_0)$. Use $j$ in place of $17$ in $\Phi$
+and in the section estimates, and width $w$ in place of $7$ in
+the upper cut. The gap per plane rank in Lemma~\ref{lem:push-gap}
+becomes $(\sigma-d)/(8d)$ by the section bound just proved.
+The same two exact sequences apply with the enlarged width, and
+the quadratic remainder bound is $w^2/2$. All error constants
+outside $O_b(s)$ stay independent of $b$. The proof of
+Theorem~\ref{thm:complex-gap} therefore applies.
+\end{proof}
+
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{Anghel} C. Anghel, Polarized varieties without arithmetically Cohen--Macaulay bundles and section rings without graded maximal Cohen--Macaulay modules in characteristic zero, \href{https://arxiv.org/abs/2609.15589v1}{arXiv:2609.15589v1}.
+\bibitem{Jiang} A. Jiang (contributor), Nonexistence of lim Cohen--Macaulay modules following [Che26] and [Ang26], \href{https://hexagonmath.org/2610.00465v1}{Hexagon 2610.00465v1}.
+\bibitem{AC} C. Anghel and F. Chindea, Geometric obstructions to lim Cohen--Macaulay sequences, \href{https://arxiv.org/abs/2611.41725v1}{arXiv:2611.41725v1}.
+\bibitem{ACweak} C. Anghel and F. Chindea, Nonexistence of weakly lim Cohen--Macaulay sequences, \href{https://arxiv.org/abs/2612.22899v1}{arXiv:2612.22899v1}.
+\bibitem{BHM} B. Bhatt, M. Hochster and L. Ma, Lim Cohen--Macaulay sequences of modules, \href{https://arxiv.org/abs/2410.18372v2}{arXiv:2410.18372v2}.
+\bibitem{Hochster} M. Hochster, \href{https://sites.lsa.umich.edu/hochster/wp-content/uploads/sites/1337/2024/08/DSlim2.pdf}{Homological conjectures and lim Cohen--Macaulay sequences}.
+\end{thebibliography}
+\end{document}

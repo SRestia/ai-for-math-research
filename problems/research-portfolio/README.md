@@ -1,4 +1,8 @@
-# 研究总览 · 2026 年 12 月 6 日
+# 研究总览
+
+**2026 年 12 月 16 日增补**　[弱 lim Cohen–Macaulay 猜想](../weak-lim-cm/)（94，5-high）新增截面计数候选稿。否定答案的优先权归 [Anghel 和 Chindea](https://arxiv.org/abs/2612.22899v1)。稿件已内部复核，待外审。[证明路线对照](proof-examples.md#弱-lim-cm-的截面计数路线)
+
+## 2026 年 12 月 6 日记录
 
 12 月 6 日发布了 Ball 弧界表中 $m_9(2,11)=89$ 的证明及有限算术复算程序。12 月 5 日发布了 **11.63** 的肯定证明，Lean 验证从列明的经典定理到原题的推导。12 月 4 日发布了三份覆盖 Kourovka 原题的解答。**9.71** 给出 Fomin 双传递群问题的反例。**18.105** 对每个素数给出 Wilson 所求的理想。**8.23** 用两个无限可解群给出 Kovács 问题的反例。此前，**Elizalde 6.2** 的单文件证明已通过本地运行的题库官方检查器。**Chen–Lin 6.2** 的原作者解出问题时已完成自己的 Lean 证明。本项目在不知情时独立得到同一结果，并自行编写、核验了另一份 Lean 证明。**Boyer #4b** 已由出资人公告解决，我们的数学论证和有限计算已归档，未得到具体方阵。其他赏金线保留到各自最后一个可核验的结论。[证明、归属与复算](proof-examples.md) · [Boyer 七题](boyer.md)
 
@@ -10,6 +14,7 @@
 
 | 研究线 | 本项目做到哪里 | 接手时读什么 |
 |---|---|---|
+| [弱 lim CM](../weak-lim-cm/) | 定理 5 通过一次上截断比较固定扭转处的截面数，定理 8、9 叙述混合特征反例。候选稿不计首解。 | [英文稿](../weak-lim-cm/candidate.pdf) · [复核顺序](../weak-lim-cm/#复核顺序) |
 | [Kourovka 17.78](https://github.com/SRestia/kourovka-17-78) | 对每个素数 p，用 17.79 的已知群构造所求的有限生成周期群。 | [英文论文](https://github.com/SRestia/kourovka-17-78/blob/6c29997b20cfccf98ac1de85e62aaa95fb2060a2/paper/macedonska-17-78.pdf) · [经典输入核验](https://github.com/SRestia/kourovka-17-78/blob/main/verification/review.md) |
 | [22 阶极大正交拉丁方对](https://github.com/SRestia/maximal-mols-22) | 给出一对不能添第三方的显式方阵。两段证书均已从空目录复算。 | [英文论文](https://github.com/SRestia/maximal-mols-22/blob/543ca2a0f8036f30a63227554eaf0dfba552e115/paper/maximal-mols-22.pdf) · [复算说明](https://github.com/SRestia/maximal-mols-22/blob/main/BUILD.md) |
 | [Ball 弧界表 · 十一阶射影平面的最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11) | 89 点构造已知。本文排除 90 点，将最大值确定为 89，等价地确定三重阻塞集的最小基数为 44。 | [英文论文](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/paper/ball-m9.pdf) · [中文证明](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/docs/proof.zh.md) · [有限算术复算](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/BUILD.md) · [既有文献](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/verification/literature.md) |
@@ -42,9 +47,15 @@
 
 - 想复用研究方法，可读各题的证明思路、查新漏报的纠正记录，以及单题交接模板。[研究流程](research-workflow.md)
 - 想核对具体定理，先跟随题目页中的短证书和固定提交。想接续失败路线，再取研究底稿快照；其中保留原来的目录、程序、证书、阶段日志和早期判断。历史百分比是当时对全题的估计。[底稿快照与校验方法](working-notes/README.md)
-- 11.63 的发布核验日期为 2026 年 12 月 5 日，其余条目的核验日期沿用 12 月 4 日。投稿、同行评议、上游合并与奖金兑付各以对应机构的记录为准。
+- 弱 lim CM 的公开版本核于 2026 年 12 月 16 日。12 月上旬记录中，11.63 核于 12 月 5 日，其他条目沿用 12 月 4 日的核验日期。投稿、同行评议、上游合并与奖金兑付各以对应机构的记录为准。
 
-## 本轮公开提交
+## 公开提交
+
+| 项目 | 2026 年 12 月 16 日增补 |
+|---|---|
+| 弱 lim CM | [公开版本](https://github.com/SRestia/weak-lim-cm/commit/5734668435539b1f990fb6a443cb4bc6f7fcb767) 含英文稿、源码、方法对照和内部核对记录。 |
+
+### 12 月上旬记录
 
 | 项目 | 已推送的内容 |
 |---|---|

@@ -18,7 +18,9 @@
 
 ## 研究成果
 
-2026 年 12 月 6 日更新的[全线研究总览](problems/research-portfolio/README.md)收录了 Ball 弧界表中最大 9-弧的精确值、Kourovka 17.78 的肯定解答、22 阶极大正交拉丁方对的存在性、孙智伟的 Jacobi 符号行列式猜想 5.1(ii)、(iii) 与错排积和猜想 4.8(i)、Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。[当前研究目标](GOAL.md)写明了选题标准、下一步和目标的演变。
+12 月 16 日新增[弱 lim Cohen–Macaulay 替代证明稿](problems/weak-lim-cm/)，否定答案的优先权归 [Anghel 和 Chindea](https://arxiv.org/abs/2612.22899v1)。详见下方[待外审的替代证明](#待外审的替代证明)。
+
+[全线研究总览](problems/research-portfolio/README.md)收录了 Ball 弧界表中最大 9-弧的精确值、Kourovka 17.78 的肯定解答、22 阶极大正交拉丁方对的存在性、孙智伟的 Jacobi 符号行列式猜想 5.1(ii)、(iii) 与错排积和猜想 4.8(i)、Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。[当前研究目标](GOAL.md)写明了选题标准、下一步和目标的演变。
 
 要接手尚未解决的题目，可以从 [Codex 与 Claude 的未完成研究](problems/research-portfolio/unfinished-problems.md) 找到每题的证明草稿、有限证书、核验范围和余下步骤。
 
@@ -90,6 +92,12 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 
 用时只说明我们这边花了多久，不进入难度分（难度只评题目本身）。LPW 问题 4 若第 1 版（2009）已列出，开放时长约 17 年，未核。
 
+## 待外审的替代证明
+
+| 题目 | 历史难度 | 证明路线与归属 | 材料 |
+|---|---|---|---|
+| [混合特征弱 lim Cohen–Macaulay 猜想 13.1](problems/weak-lim-cm/) | 94 · 5-high | [Cristian Anghel 和 Filip Chindea](https://arxiv.org/abs/2612.22899v1) 给出了否定答案。本稿尝试在固定扭转处比较全局截面数，覆盖深度一情形。AI 生成，内部复核，尚无外部同行评议或 Lean 核验。不主张优先权，不计入已验收题数及均分。 | [英文稿](problems/weak-lim-cm/candidate.pdf) · [源码](problems/weak-lim-cm/candidate.tex) · [公开库](https://github.com/SRestia/weak-lim-cm) · [方法对照](https://github.com/SRestia/weak-lim-cm/blob/5734668435539b1f990fb6a443cb4bc6f7fcb767/review/lit-final.md) |
+
 ## 推进中的题目
 
 | 题目 | [难度](#难度尺子与进度刻度) | 进度 | 现状 | 材料 |
@@ -124,7 +132,7 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 | 4-high | 74–80 | 专家多年，或超大规模计算 | Ball 表 m_9(2,11)（76）、m_10(2,11)（74） | 不存在 10 阶射影平面（Lam 等 1989）；Keller 猜想 7 维（2020） |
 | 5-low | 81–87 | 开放多年，顶尖团队突破 | LPW §26.1 问题 4（86） | Ringel 猜想（2020）；Kahn–Kalai 猜想（2022）；敏感度猜想（2019） |
 | 5-medium | 88–93 | 几十年名题 | — | 四色定理（1976）；开普勒猜想（1998）；Catalan 猜想（2002） |
-| 5-high | 94–100 | 几十年核心猜想的突破 | Levin–Luczak–Peres 猜想 1（94）；Pólya–Szegő 屈曲猜想（97） | 素数间隔有界（张益唐 2013）；Green–Tao 定理（2004）；弱哥德巴赫猜想（2013） |
+| 5-high | 94–100 | 几十年核心猜想的突破 | Levin–Luczak–Peres 猜想 1（94）；Pólya–Szegő 屈曲猜想（97）、[弱 lim CM](problems/weak-lim-cm/)（94，候选稿待外审） | 素数间隔有界（张益唐 2013）；Green–Tao 定理（2004）；弱哥德巴赫猜想（2013） |
 | 6-low | 101–107 | 半个世纪以上的中心问题 | Rayleigh 夹持板猜想（103） | Mordell 猜想（Faltings 1983）；Bieberbach 猜想（de Branges 1984） |
 | 6-medium | 108–113 | 百年级难题，一代人的里程碑 | — | 费马大定理（1994）；仍开放的孪生素数猜想、哥德巴赫猜想 |
 | 6-high | 114–120 | 千禧年难题级 | — | 庞加莱猜想（2003）；仍开放的黎曼猜想、P vs NP |
