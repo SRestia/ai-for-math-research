@@ -1,5 +1,7 @@
 # AI for Math 研究流水线 v2（第 5 层以上）
 
+> 历史版本，保留当时的流程、图稿与审稿记录。2026 年 12 月 18 日起，第六层研究使用 [v3-anti-layer6](v3-anti-layer6.md)。
+
 ![AI for Math 研究流水线 v2](./ai-for-math-pipeline-v2.png)
 
 [SVG](./ai-for-math-pipeline-v2.svg) · [GraphViz 源码](./ai-for-math-pipeline-v2.dot)

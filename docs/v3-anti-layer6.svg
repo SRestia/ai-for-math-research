@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 304" width="1080" height="304" role="img" aria-labelledby="title desc">
+  <title id="title">v3-anti-layer6 · 第六层研究路线</title>
+  <desc id="desc">核对出处和量词，独立试攻一小时，取得突破后集中攻坚，每小时复盘，最后独立验收证明及归属。</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".6">
+      <stop stop-color="#0c1b34"/><stop offset="1" stop-color="#194760"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1">
+      <stop stop-color="#17354e"/><stop offset="1" stop-color="#0a182d"/>
+    </linearGradient>
+    <g id="station" stroke="#8ae5d7" fill="#0e263f">
+      <circle r="10" stroke-width="2.5"/><circle r="4" fill="#8ae5d7" stroke="none"/>
+    </g>
+    <style>
+      text {font-family: 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f7fcff;font-size:28px;font-weight:700}
+      .sub text {font-size:20px;fill:#c1e4ea;font-weight:400}
+      .key {font: 700 16px Arial,sans-serif;letter-spacing:3px;fill:#97e8da}
+    </style>
+  </defs>
+  <rect width="1080" height="304" rx="14" fill="url(#sky)"/>
+  <g fill="#b4d8ea" opacity=".72">
+    <circle cx="73" cy="102" r="1.6"/><circle cx="246" cy="69" r="1.2"/><circle cx="363" cy="97" r="1"/>
+    <circle cx="454" cy="32" r="1.5"/><circle cx="524" cy="72" r="2"/><circle cx="720" cy="31" r="1.5"/>
+    <circle cx="909" cy="59" r="1.5"/><circle cx="1038" cy="99" r="1.2"/>
+  </g>
+  <circle cx="986" cy="56" r="32" fill="#ffdd98" opacity=".09"/>
+  <circle cx="986" cy="56" r="23" fill="#ffe4ad"/>
+  <path d="M0 194 111 152 152 168 260 119 345 159 445 94 525 136 640 57 713 105 776 80 873 116 968 85 1080 144V277H0Z" fill="#2b6178" opacity=".56"/>
+  <path d="M0 217 99 184 137 195 262 149 318 169 435 118 503 143 571 110 662 132 750 84 786 96 860 52 948 113 972 108 1080 164V276H0Z" fill="#194159"/>
+  <path d="M0 238 135 193 200 203 245 184 301 187 402 151 467 164 557 139 623 119 676 135 732 116 796 119 873 82 915 102 936 99 1080 164V290Q1080 304 1066 304H14Q0 304 0 290Z" fill="url(#ridge)"/>
+  <path d="M135 193 200 203 245 184 301 187 402 151 467 164 557 139 623 119 676 135 732 116 796 119 873 82" fill="none" stroke="#83e1d5" stroke-linejoin="round" stroke-width="3"/>
+  <use href="#station" x="135" y="193"/><use href="#station" x="402" y="151"/><use href="#station" x="623" y="119"/>
+  <circle cx="873" cy="82" r="10" stroke="#ffe4ad" stroke-width="2.5" fill="#0d253d"/>
+  <circle cx="873" cy="82" r="4" fill="#ffe4ad"/>
+  <text class="key" x="40" y="45">AI FOR MATH  /  LAYER 6</text>
+  <g text-anchor="middle">
+    <text x="135" y="242">核对原题</text>
+    <text x="402" y="204">一小时试攻</text>
+    <text x="623" y="172">集中攻坚</text>
+    <text x="873" y="142" style="fill:#ffe4ad">独立验收</text>
+    <g class="sub">
+      <text x="135" y="274">查出处与完整量词</text>
+      <text x="402" y="236">多题并行，独立探索</text>
+      <text x="623" y="204">突破后每小时复盘</text>
+      <text x="873" y="174">复核证明，核清归属</text>
+    </g>
+  </g>
+</svg>
