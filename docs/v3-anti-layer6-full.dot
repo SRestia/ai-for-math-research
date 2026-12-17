@@ -1,0 +1,252 @@
+digraph AIForMathV3 {
+  graph [rankdir=TB, fontname="Noto Sans CJK SC", newrank=true, compound=true, nodesep=0.32, ranksep=0.5, pad=0.4, labelloc=t, labeljust=c,
+         label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="28"><B>AI for Math · v3-anti-layer6</B></FONT></TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="16"><B>第六层研究流程</B></FONT></TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="17">并行试攻 · 集中攻坚 · 独立验收</FONT></TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="13" COLOR="#555555">每道题先试约一小时。出现实质突破后集中研究，完整候选可直接送审。</FONT></TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="13" COLOR="#555555">6-low、6-medium、6-high 均参与试攻。解出的希望相近时优先考虑更高档。</FONT></TD></TR></TABLE>>];
+  node  [shape=box, style="rounded,filled", fontname="Noto Sans CJK SC", fontsize=12, fillcolor="#FFFFFF", color="#555555", margin="0.16,0.08"];
+  edge  [fontname="Noto Sans CJK SC", fontsize=10.5, color="#555555", fontcolor="#333333"];
+
+  /* ================= 顶部：算力流动 + 三条工作线 ================= */
+  subgraph cluster_flow {
+    label=<<B>算力的流动（全图主线）</B>　线越粗 = 投入越集中　·　红色虚线：完整候选可从试攻直接送验收，不必走完中间各站>; fontsize=15; style="rounded,filled"; fillcolor="#FAFAFA"; color="#BBBBBB";
+    c1 [label="多题同时试\n一题一人 · 约 60 分钟", fillcolor="#E6F4F1", color="#5FA89A"];
+    c2 [label="少数题追加\n只给 3 档 · 1–2 小时 · 仅一次", fillcolor="#FFF1E0", color="#E0A060"];
+    c3 [label="2 档直接集中攻坚\n多家协作 · 每小时复盘", fillcolor="#FDE3D3", color="#D9733B", penwidth=2];
+    c4 [label="独立验收\n找错 · 整稿复核 · 归属核清", fillcolor="#FDECEC", color="#C94F4F", penwidth=2];
+    c5 [label="资源回到题库\n派下一题", fillcolor="#EEEEEE", color="#888888"];
+    c1 -> c2 [penwidth=1.4, color="#5FA89A"];
+    c2 -> c3 [penwidth=2.4, color="#E0A060"];
+    c3 -> c4 [penwidth=4.5, color="#D9733B"];
+    c4 -> c5 [penwidth=3, color="#C94F4F"];
+    c5 -> c1 [penwidth=2.5, color="#888888", style=dashed, constraint=false, label="下一批"];
+    c1 -> c4 [style=dashed, color="#C94F4F", penwidth=1.6, constraint=false];
+    lines [shape=note, fillcolor="#FFFFFF", color="#999999", fontsize=11.5, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="LEFT"><B>三条同时运行的工作线</B></TD></TR><TR><TD ALIGN="LEFT">· <B>题库不断补题</B>：老库存与 Atlas 新题汇合，去重后送开题核验；有题就开跑</TD></TR><TR><TD ALIGN="LEFT">· <B>研究者并行解题</B>：开始时一题一位独立研究者；证据出现后多家才集中到同一题</TD></TR><TR><TD ALIGN="LEFT">· <B>负责人每小时调度</B>：看全部在办题，先保补证、终审和真正的突破</TD></TR><TR><TD ALIGN="LEFT">　出现完整候选当即处理，不等整点</TD></TR></TABLE>>];
+    { rank=same; c1; c2; c3; c4; c5; lines; }
+  }
+
+  /* ================= ① 题库 ================= */
+  subgraph cluster_pool {
+    label=<<B>① 题库从哪里来</B>　（Layer 历史难度在这里定）>; fontsize=15; style="rounded,filled"; fillcolor="#EEF3FB"; color="#8EA9D8";
+    old   [label="旧库存\n合并历史筛选记录\n保留原题 · 别名 · 旧分 · 历次对突破口的判断"];
+    atlas [label="Atlas 持续扩库\n从可实际阅读的题集、专著、会议报告、综述、论文、作者问题页抽题\n保存出处 · 版本 · 题号 · 完整量词\n做开放状态快查 · 题面核对 · 历史难度初评", fillcolor="#F2F7FF", color="#8EA9D8"];
+    dedup [label="按数学内容去重\n同题异名、等价表述合并 · 旧定理已覆盖的不能当新题再派\n已试过的保留记录，不因在另一本书里找到就重花一小时\n读不到原题 → 记待补 · 低于第六层 → 转储备"];
+    sample[label="派题\n初期按「历史档位 × 旧判断（有突破口 / 弱 / 无）」交叉抽样\n流程稳定后覆盖全部符合条件的库存\n旧判断只用于分层及事后比较\n曾被判为无突破口的题同样可以拿到一小时", fillcolor="#DDE8F8", color="#5B7FC0", penwidth=1.6];
+    tier  [shape=note, fillcolor="#FFFFFF", color="#8EA9D8", label="第六层分档（完整问题在解决前的历史难度）\n6-low 101–107 · 6-medium 108–113 · 6-high 114–120\n新方法缩短最后一步、AI 很快解出，都不降原题分数\n当下剩余难度另记"];
+    atlasn[shape=note, fillcolor="#FFFFFF", color="#AAAAAA", fontcolor="#555555", fontsize=10.5, label="Atlas 建库参数（小注；不决定一次试攻是否值得继续）\n抽题与题意清晰度用强档把关；通过对照测试的低成本双评做初评\n均分 > 104 直接收为候选 · 97–104 或更低但单家 ≥101 → 三家强档复评\n复评均分 ≥ 101 才进第六层 · 其余转储备"];
+    old -> dedup; atlas -> dedup; dedup -> sample;
+    atlas -> atlasn [style=dotted, arrowhead=none, color="#AAAAAA"];
+    dedup -> tier [style=dotted, arrowhead=none, color="#8EA9D8"];
+  }
+
+  /* ================= ② 开题核验 ================= */
+  subgraph cluster_gate {
+    label=<<B>② 开题核验</B>　→ 进度 10%>; fontsize=15; style="rounded,filled"; fillcolor="#FFF9E8"; color="#D9A400";
+    gate [label="先写一句可判定成败的原题\n哪组对象 · 哪些量词 · 边界与等号情形 · 要求证明还是构造 · 什么反例足以结题\n核对最新进展：区分已知结果 · 未审声明 · 真正剩下的部分\n检索至少覆盖：论文及作者主页 · 问题维护页 · 预印本 · 公开代码与形式化仓库 · 近期 AI 稿件\n（如 arXiv · GitHub · openai/math · Hexagon · aiXiv）· 反查自己的旧成果\nAtlas 的快查不能代替这一步", fillcolor="#FFF4D6", color="#D9A400", penwidth=1.8];
+    solved [label="已有全解\n核实覆盖与时间\n退出首解队列，换下一题", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555"];
+    claim  [label="有人声称全解，尚未确认\n暂缓，独立核对全文及量词", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555"];
+    fixsrc [label="原文不全 · 歧义 · 疑似笔误 · 状态不明\n补材料、查勘误后回本关\n不把排版错误当成猜想的反例", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555"];
+    pack [shape=note, fillcolor="#FFFDF2", color="#B8A24A", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="LEFT"><B>放行包（试攻与评级都尽量独立）</B></TD></TR><TR><TD ALIGN="LEFT">给：原题 · 出处 · 必要文献现状 · 已知数学事实</TD></TR><TR><TD ALIGN="LEFT">隐去：历史评分 · 旧判缝 · 排名 · 其他人的可行性意见</TD></TR><TR><TD ALIGN="LEFT">只解决了部分的，准确写出尚缺的范围</TD></TR></TABLE>>];
+    gate -> solved [style=dashed, color="#999999", label="已有全解"];
+    gate -> claim  [style=dashed, color="#999999", label="声称全解"];
+    gate -> fixsrc [style=dashed, color="#999999", label="材料有问题"];
+    claim  -> gate [style=dashed, color="#999999", constraint=false, label="只覆盖特例或声明有误：回本关重判"];
+    fixsrc -> gate [style=dashed, color="#999999", constraint=false];
+    gate -> pack [label="仍开放，题面和交付物明确：记开题通过", penwidth=1.6];
+  }
+  sample -> gate [label="候选题", penwidth=1.4];
+
+  /* ================= ③ 并行盲试 ================= */
+  subgraph cluster_trial {
+    label=<<B>③ 一题一人，并行盲试约 60 分钟</B>　几道题同时进入各自的一小时，先各走各的>; fontsize=15; style="rounded,filled"; fillcolor="#EEF8F5"; color="#5FA89A";
+    tA [label="题 A · 一位独立研究者\n自己决定走几条路、何时换路\n证明还是找反例", fillcolor="#E6F4F1", color="#5FA89A"];
+    tB [label="题 B · 一位独立研究者\n自由探索", fillcolor="#E6F4F1", color="#5FA89A"];
+    tC [label="题 C … · 一位独立研究者\n自由探索", fillcolor="#E6F4F1", color="#5FA89A"];
+    trules [shape=note, fillcolor="#FFFFFF", color="#5FA89A", fontsize=11, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="LEFT"><B>计时内</B>：理解问题、推导、构造、试算、即时纠错</TD></TR><TR><TD ALIGN="LEFT">　代入简单例子、核对反例前提、用数值决定是否换路都属于研究</TD></TR><TR><TD ALIGN="LEFT">　随手存关键推导与计算，防止超时丢失</TD></TR><TR><TD ALIGN="LEFT"><B>计时外</B>：独立查新 · 完整复核 · 重放证书 · 润色 · 评级 · 汇报</TD></TR><TR><TD ALIGN="LEFT"><B>停手后作者只交三句</B>：得到什么 · 怎么得到 · 还有哪里没解决</TD></TR><TR><TD ALIGN="LEFT"><B>没有完整候选</B>就试到约一小时：不因名气大、看起来没办法而提前放弃</TD></TR></TABLE>>];
+    early [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>提前有完整候选</B>（例：第 18 分钟交卷）</TD></TR><TR><TD ALIGN="CENTER">立即交非作者快速找错</TD></TR><TR><TD ALIGN="CENTER">发现明确错误且原题仍开放 → 带意见用剩余约 42 分钟</TD></TR><TR><TD ALIGN="CENTER">（复核耗时不扣）· 原题有误先回② · 不能悄悄重置为新的一小时</TD></TR></TABLE>>, fillcolor="#FFFFFF", color="#C94F4F", penwidth=1.4];
+    { rank=same; tA; tB; tC; }
+    tA -> early [label="提前交卷", color="#C94F4F"];
+    tB -> trules [style=invis];
+    jt [label="真实阻断（缺原文等）→ 回② 补材料", shape=cds, style="filled", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555", fontsize=10.5, margin="0.08,0.04"];
+    tC -> jt [style=dashed, color="#999999"];
+    early -> tA [style=dashed, color="#5FA89A", constraint=false, label="剩余时间续攻"];
+  }
+  pack -> tA [penwidth=1.4, color="#5FA89A"];
+  pack -> tB [penwidth=1.4, color="#5FA89A"];
+  pack -> tC [penwidth=1.4, color="#5FA89A"];
+
+  /* ================= ④ 非作者评级 ================= */
+  subgraph cluster_grade {
+    label=<<B>④ 非作者评级 · 全图的主要分岔</B>　（试攻 1–5 档 = 下一小时值得怎么投）>; fontsize=15; style="rounded,filled"; fillcolor="#F6F3FB"; color="#9C8AD0";
+    grade [ordering=out, label="评级人读题面和实际推导；作者说「证完了」仍须看证明\n核对新方法究竟解决了哪一步，有没有被已知结果覆盖\n信息不足时写清疑点、保守判断 · 前两档都要指出最可能推翻结论的地方", fillcolor="#FFFFFF", color="#8A75C9", penwidth=1.8];
+    g1 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>1 档</B></TD></TR><TR><TD ALIGN="CENTER">覆盖全题的候选证明</TD></TR><TR><TD ALIGN="CENTER">严格反例或见证</TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">立即定点找错；站得住 →</FONT></TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">暂停其他高成本任务，直达⑦</FONT></TD></TR></TABLE>>, fillcolor="#FDECEC", color="#C94F4F", penwidth=1.6];
+    g2 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>2 档</B></TD></TR><TR><TD ALIGN="CENTER">核心障碍已突破</TD></TR><TR><TD ALIGN="CENTER">余下技术任务可以逐项列明</TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">→ ⑥ 集中攻到完整原题</FONT></TD></TR></TABLE>>, fillcolor="#FDE3D3", color="#D9733B", penwidth=1.6];
+    g3 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>3 档</B></TD></TR><TR><TD ALIGN="CENTER">有明确新办法，实际处理了</TD></TR><TR><TD ALIGN="CENTER">旧方法过不去的一步，尚未闭合</TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">→ ⑤ 仅限首次评为 3 档</FONT></TD></TR></TABLE>>, fillcolor="#FFF1E0", color="#E0A060"];
+    g4 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>4 档</B></TD></TR><TR><TD ALIGN="CENTER">只证出特殊情形、局部定理</TD></TR><TR><TD ALIGN="CENTER">或给出等价归约</TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">记有效范围 · 最关键缺口 · 重启条件</FONT></TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">→ 暂停档案；值得成文的可独立整理</FONT></TD></TR></TABLE>>, fillcolor="#F4F4F4", color="#999999"];
+    g5 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>5 档</B></TD></TR><TR><TD ALIGN="CENTER">没有实质进展</TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">本轮止损，简记试过的路线</FONT></TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">→ 释放资源给下一题</FONT></TD></TR></TABLE>>, fillcolor="#F4F4F4", color="#999999"];
+    b34 [shape=note, fillcolor="#FFFFFF", color="#9C8AD0", fontsize=11, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="LEFT"><B>3 档与 4 档的分界</B></TD></TR><TR><TD ALIGN="LEFT">假如眼前几件事全做成，原来最难的那一步还完整地留在那里吗？</TD></TR><TR><TD ALIGN="LEFT">换了表述、算了更多样本、只把缺口写得更精确，都不足以证明有新办法</TD></TR></TABLE>>];
+    { rank=same; g1; g2; g3; g4; g5; }
+
+    grade -> g1 [color="#C94F4F", penwidth=1.6];
+    grade -> g2 [color="#D9733B", penwidth=1.6];
+    grade -> g3 [color="#E0A060"];
+    grade -> g4 [color="#999999"];
+    grade -> g5 [color="#999999"];
+    g3 -> b34 [style=dotted, arrowhead=none, color="#9C8AD0"];
+    g4 -> b34 [style=dotted, arrowhead=none, color="#9C8AD0"];
+  }
+  tA -> grade [label="三句交付 + 原始推导", color="#5FA89A", penwidth=1.4];
+  tB -> grade [color="#5FA89A", penwidth=1.4];
+  tC -> grade [color="#5FA89A", penwidth=1.4];
+  jg1 [label="明确错误且还有首轮时间 → 回③\n否则按剩下的有效结果重评", shape=cds, style="filled", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555", fontsize=10.5, margin="0.08,0.04"];
+  g1 -> jg1 [style=dashed, color="#C94F4F"];
+
+  /* ================= 暂停档案 / 资源回收 ================= */
+  paused [shape=cylinder, fillcolor="#F4F4F4", color="#888888", label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>暂停档案</B></TD></TR><TR><TD ALIGN="CENTER">有效范围 · 最关键缺口 · 续攻点</TD></TR><TR><TD ALIGN="CENTER">回答「什么变化值得回来」</TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">新定理 · 新算法 · 反例线索 · 足以改变卡点的新能力出现</FONT></TD></TR><TR><TD ALIGN="CENTER"><FONT POINT-SIZE="10.5">→ 写明它改变了哪一步，回②重新核验</FONT></TD></TR></TABLE>>];
+  recycle [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>释放资源 → 回到题库</B></TD></TR><TR><TD ALIGN="CENTER">派下一题；不为等一批全员交卷而空转</TD></TR></TABLE>>, fillcolor="#EEEEEE", color="#888888", penwidth=1.6];
+  g4 -> paused [style=dashed, color="#999999"];
+  g5 -> recycle [style=dashed, color="#999999", penwidth=1.6];
+  jp [label="新变化出现 → 回② 重新核验", shape=cds, style="filled", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555", fontsize=10.5, margin="0.08,0.04"];
+  paused -> jp [style=dashed, color="#888888"];
+
+  /* ================= ⑤ 一次追加 ================= */
+  extra [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>⑤ 一次追加 1–2 小时</B>（只给 3 档）</TD></TR><TR><TD ALIGN="CENTER">开始前说明：哪一步若做成，就足以改变资源决定</TD></TR><TR><TD ALIGN="CENTER">追加后回④，由非作者看新证据</TD></TR><TR><TD ALIGN="CENTER">升 1 档 → ⑦ · 升 2 档 → ⑥ · 重评为 3、4、5 档 → 归档让位</TD></TR><TR><TD ALIGN="CENTER"><B>没有「3 档再次给 1–2 小时」的循环</B></TD></TR></TABLE>>, fillcolor="#FFF1E0", color="#E0A060", penwidth=1.8];
+  g3 -> extra [color="#E0A060", penwidth=2.2];
+  extra -> grade [color="#E0A060", penwidth=1.6, constraint=false, label="只重评，不再追加"];
+  extra -> paused [style=dashed, color="#999999", label="3、4、5 档归档"];
+
+  /* ================= ⑥ 集中攻坚 ================= */
+  subgraph cluster_focus {
+    label=<<B>⑥ 集中攻坚与每小时复盘</B>　资源向突破点集中>; fontsize=15; style="rounded,filled"; fillcolor="#FFF3EA"; color="#D9733B";
+    f1 [label="先把已证的部分和最后缺口写在一起\n确认剩下的命题合起来真的能推出原题\n需要时画引理依赖图", fillcolor="#FDE3D3", color="#D9733B"];
+    f2 [label="多家同时上，各有分工\n各自找证明 · 冲击最可能失败的步骤 · 构造反例 · 制作可复算证书\n研究负责人有权换路、拆分或合并任务，不必先把所有人召齐", fillcolor="#FDE3D3", color="#D9733B", penwidth=2];
+    hourly [shape=box, style="rounded,filled,bold", fillcolor="#FFFFFF", color="#D9733B", penwidth=2.2, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="LEFT"><B>每小时跨题复盘 · 四问</B></TD></TR><TR><TD ALIGN="LEFT">1　新增了什么可核查的事实？</TD></TR><TR><TD ALIGN="LEFT">2　假设正在做的事全部成功，离完整原题还差什么？</TD></TR><TR><TD ALIGN="LEFT">3　下一小时给哪道题、哪一步、谁来做？</TD></TR><TR><TD ALIGN="LEFT">4　什么结果会让我们改变决定？</TD></TR></TABLE>>];
+    sched [shape=note, fillcolor="#FFFFFF", color="#D9733B", fontsize=11, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="LEFT"><B>调度顺序</B></TD></TR><TR><TD ALIGN="LEFT">① 突破后的攻坚与终审　② 新一批试攻</TD></TR><TR><TD ALIGN="LEFT">③ Atlas 扩库　④ 方法统计</TD></TR><TR><TD ALIGN="LEFT">多题可在不同阶段同时进行</TD></TR><TR><TD ALIGN="LEFT">没有突破时继续派题，不空转</TD></TR></TABLE>>];
+    f1 -> f2 [color="#D9733B", penwidth=4];
+    f2 -> hourly [color="#D9733B", penwidth=4];
+    hourly -> f2 [color="#D9733B", penwidth=2.4, constraint=false, label="缺口实质缩小 → 更新任务，下一轮\n某条路失败、另有可检验途径 → 换路或换人"];
+    hourly -> sched [style=dotted, arrowhead=none, color="#D9733B"];
+  }
+  g2 -> f1 [color="#D9733B", penwidth=3.5];
+  extra -> f1 [color="#D9733B", penwidth=2.4, label="升至 2 档"];
+  hourly -> paused [style=dashed, color="#999999", constraint=false, label="仍有希望，但关键障碍原封未动，或别题更接近终局：\n暂停让位，保存续攻点（无需先证明整题无望）"];
+  jh [label="题意有误 · 已被覆盖 → 回②\n外部出现全解声明 → 回⑧ 核时间线", shape=cds, style="filled", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555", fontsize=10.5, margin="0.08,0.04"];
+  hourly -> jh [style=dashed, color="#999999"];
+
+  /* ================= ⑦ 证明验收 ================= */
+  subgraph cluster_accept {
+    label=<<B>⑦ 候选证明怎样通过验收</B>　→ 进度 75% / 90%>; fontsize=15; style="rounded,filled"; fillcolor="#FDF2F2"; color="#C94F4F";
+    a1 [label="快速找错\n判断值不值得立刻集中", fillcolor="#FDECEC", color="#C94F4F", penwidth=1.6];
+    a2 [label="补齐全稿与证书", fillcolor="#FDECEC", color="#C94F4F", penwidth=1.6];
+    a3 [label="非作者整稿复核\n由未参与证明的人通读全稿 · 关键步骤跨家检查\n逐步检查结论是否成立", fillcolor="#FDECEC", color="#C94F4F", penwidth=2];
+    a4 [label="修改与复验\n每条实质异议都有处置\n补证和受影响部分重新审过", fillcolor="#FDECEC", color="#C94F4F", penwidth=1.6];
+    a5 [label="终审", fillcolor="#FDECEC", color="#C94F4F", penwidth=2];
+    checks [shape=plain, label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF" COLOR="#D9A0A0">
+      <TR><TD COLSPAN="2" BGCOLOR="#F6DADA"><B>验收必须回答的问题</B></TD></TR>
+      <TR><TD><B>原题</B></TD><TD ALIGN="LEFT">覆盖全部量词、参数、边界和等号情形？反例满足全部前提？<BR ALIGN="LEFT"/>有没有偷换成一个更弱的题？<BR ALIGN="LEFT"/></TD></TR>
+      <TR><TD><B>论证</B></TD><TD ALIGN="LEFT">最危险的一步有没有独立检查？各引理合起来能否推出最终结论？<BR ALIGN="LEFT"/>修改会影响哪些下游结论？<BR ALIGN="LEFT"/></TD></TR>
+      <TR><TD><B>外部依赖</B></TD><TD ALIGN="LEFT">引用的版本、假设和适用范围是否一致？依赖未审新稿：关键证明须审读、补证并披露风险<BR ALIGN="LEFT"/>仍把未决猜想当前提 → 只能登记为条件结果<BR ALIGN="LEFT"/></TD></TR>
+      <TR><TD><B>计算</B></TD><TD ALIGN="LEFT">哪些是探索性数值、哪些构成证明？穷尽性、舍入误差、边界和证书<BR ALIGN="LEFT"/>能否由别人独立检查或重放？<BR ALIGN="LEFT"/></TD></TR>
+      <TR><TD><B>复验</B></TD><TD ALIGN="LEFT">未参与者通读、关键步骤跨家检查；每条实质异议有处置；补证与受影响部分重审<BR ALIGN="LEFT"/></TD></TR>
+    </TABLE>>];
+    a1 -> a2 -> a3 -> a4 -> a5 [color="#C94F4F", penwidth=3];
+    a3 -> checks [style=dotted, arrowhead=none, color="#C94F4F"];
+    a3 -> a2 [style=dashed, color="#C94F4F", constraint=false, label="局部缺口：回补证，再验受影响部分"];
+  }
+  early -> a1 [color="#C94F4F", penwidth=2.2, label="站得住：直达验收"];
+  g1 -> a1 [color="#C94F4F", penwidth=3.2, label="站得住：暂停其他高成本任务"];
+  extra -> a1 [color="#C94F4F", penwidth=2, label="升至 1 档"];
+  hourly -> a1 [color="#C94F4F", penwidth=4.5, label="有了全题候选：立即进⑦\n无需等下一次复盘"];
+  ja3 [label="核心论证被推翻 → 按尚存结果回④或⑥\n不能因已写成论文就维持「接近终局」的判断\n没有有效续攻点 → 暂停档案", shape=cds, style="filled", fillcolor="#F4F4F4", color="#999999", fontcolor="#555555", fontsize=10.5, margin="0.08,0.04"];
+  a3 -> ja3 [style=dashed, color="#C94F4F"];
+
+  /* ================= ⑧ 归属核对 ================= */
+  subgraph cluster_attr {
+    label=<<B>⑧ 在先工作和归属核对</B>>; fontsize=15; style="rounded,filled"; fillcolor="#F4F0FA"; color="#8A75C9";
+    when [label="三个时点：开题时查一次 · 研究中遇到新声明随时核对 · 对外发布前三家独立查新\n核对原文的实际结论 · 提交或公开时间 · 本方的独立推导记录\n先有相关论文 ≠ 已经解决同一道题", fillcolor="#EDE7F6", color="#8A75C9", penwidth=1.8];
+    attrtab [shape=plain, label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF" COLOR="#B3A3D9">
+      <TR><TD BGCOLOR="#E4DDF3"><B>查到的事实</B></TD><TD BGCOLOR="#E4DDF3"><B>去向与标注</B></TD></TR>
+      <TR><TD ALIGN="LEFT">只解决了相邻问题或部分范围</TD><TD ALIGN="LEFT">写清上游输入和本项目补上的那一步；继续核验是否完整覆盖原题</TD></TR>
+      <TR><TD ALIGN="LEFT">截至查新日、所查范围内<BR ALIGN="LEFT"/>未见更早的完整解答</TD><TD ALIGN="LEFT">留日期、范围与证据；满足⑦和终审后按查新结果登记<BR ALIGN="LEFT"/>（不保证不存在未公开工作）<BR ALIGN="LEFT"/></TD></TR>
+      <TR><TD ALIGN="LEFT">他人完成在先，本方有证据<BR ALIGN="LEFT"/>在接触其解答前已独立完成</TD><TD ALIGN="LEFT">通过验收后可以收藏，明确写<B>「独立重新发现」</B>，优先权归在先者</TD></TR>
+      <TR><TD ALIGN="LEFT">已读到完整解答后给出不同证明，<BR ALIGN="LEFT"/>或只是复现</TD><TD ALIGN="LEFT">单列<B>替代证明或复现</B>，不增加原题收藏格</TD></TR>
+      <TR><TD ALIGN="LEFT">他人已完整解决而本方未完成<BR ALIGN="LEFT"/>/ 归属暂时无法判清</TD><TD ALIGN="LEFT">前者退出首解队列；后者保留待核，不先宣称首解</TD></TR>
+    </TABLE>>];
+    cases [shape=note, fillcolor="#FFFFFF", color="#8A75C9", fontsize=11, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="LEFT"><B>两个实例</B></TD></TR><TR><TD ALIGN="LEFT"><B>Rayleigh</B>：检验「独立完成」与「首解归属」是否分开</TD></TR><TR><TD ALIGN="LEFT"><B>蜂窝格端距</B>：检验「允许零密度的例外长度」与「覆盖全部长度」是否分开</TD></TR><TR><TD ALIGN="LEFT">　依赖未经同行评审的上游预印本，说明中保留这一点</TD></TR></TABLE>>];
+    when -> attrtab [color="#8A75C9"];
+    attrtab -> cases [style=dotted, arrowhead=none, color="#8A75C9"];
+  }
+
+  /* ================= ⑨ 终局 ================= */
+  subgraph cluster_end {
+    label=<<B>⑨ 终局、收藏与返回队列</B>　→ 进度 100%>; fontsize=15; style="rounded,filled"; fillcolor="#EEF7EC"; color="#4E9A55";
+    done [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>项目内部 100%</B></TD></TR><TR><TD ALIGN="CENTER">完整原题有答案 · 关键依赖可核 · 没有遗留的未证假设 · 必要计算可重放</TD></TR><TR><TD ALIGN="CENTER">非作者整稿复核与修订复验通过 · 实质异议清零 · 在先工作与本方贡献核清</TD></TR><TR><TD ALIGN="CENTER">终审完成后登记版本和证据</TD></TR></TABLE>>, fillcolor="#E3F2E1", color="#4E9A55", penwidth=2.6];
+    album [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>收藏册</B>（以原题为单位）</TD></TR><TR><TD ALIGN="CENTER">符合条件的独立完成点亮一格 · 重新发现单列归属</TD></TR><TR><TD ALIGN="CENTER">多版本、多份证明、后续形式化不重复计数</TD></TR><TR><TD ALIGN="CENTER">局部、条件、待审结果存研究档案 · 99% 仍留空</TD></TR></TABLE>>, fillcolor="#FFFFFF", color="#4E9A55", penwidth=1.6];
+    pub [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>对外发布</B>（项目负责人决定）</TD></TR><TR><TD ALIGN="CENTER">发布前三家查新；有时间间隔或新声明就更新核对</TD></TR><TR><TD ALIGN="CENTER">同步论文 · 核验材料 · 主库成果表 · 归属</TD></TR><TR><TD ALIGN="CENTER">分别记录：项目已验收 / 已公开 / 已投稿 / 外部同行评审通过</TD></TR></TABLE>>, fillcolor="#FFFFFF", color="#8A75C9"];
+    lean [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>Lean</B>（单独注明覆盖范围）</TD></TR><TR><TD ALIGN="CENTER">原题陈述 · 关键引理 · 局部证书各覆盖到哪里</TD></TR><TR><TD ALIGN="CENTER">部分形式化不能写成全文通过</TD></TR><TR><TD ALIGN="CENTER">是否做完整形式化另行决定</TD></TR></TABLE>>, fillcolor="#FFFFFF", color="#4E9A55"];
+    post [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>事后纠错</B></TD></TR><TR><TD ALIGN="CENTER">发现实质漏洞：先撤回受影响的完成标记、查下游 → 回⑦修复复验</TD></TR><TR><TD ALIGN="CENTER">发现新的在先证据 → 回⑧更正归属</TD></TR><TR><TD ALIGN="CENTER">修复恢复不重复加一</TD></TR></TABLE>>, fillcolor="#F4F4F4", color="#999999"];
+    cont [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER"><B>研究继续</B></TD></TR><TR><TD ALIGN="CENTER">一题结题，释放资源回到下一题</TD></TR><TR><TD ALIGN="CENTER">一个批次的合格库存跑完：按历史档位 × 旧判断汇总</TD></TR><TR><TD ALIGN="CENTER">尝试 · 实质突破 · 最终解决，保留失败记录；新题进入下批</TD></TR><TR><TD ALIGN="CENTER">目标是第一道 6-medium，仍按实际进展决定是否继续</TD></TR></TABLE>>, fillcolor="#FFFFFF", color="#888888"];
+    done -> album [color="#4E9A55", penwidth=2.4];
+    done -> pub   [color="#8A75C9", penwidth=1.4];
+    done -> lean  [color="#4E9A55", style=dashed];
+    done -> cont  [color="#888888", penwidth=2.4];
+    pub  -> post  [style=dashed, color="#999999", label="之后发现问题"];
+  }
+  a5 -> done [color="#4E9A55", penwidth=3, label="数学复核通过"];
+  attrtab -> done [color="#8A75C9", penwidth=2, label="归属核清（两路汇合）"];
+  cont -> recycle [color="#888888", penwidth=3, style=dashed];
+  recycle -> sample [color="#888888", penwidth=3, style=dashed, constraint=false, label="资源回到题库"];
+
+  /* ================= 侧栏 ================= */
+  /* ================= 侧栏（左列，按 ① ② ③ ④ 的高度依次排） ================= */
+  side_scales [shape=plain, label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF" COLOR="#BBBBBB">
+      <TR><TD COLSPAN="3" BGCOLOR="#E8E8E8"><B>三种刻度要分开</B></TD></TR>
+      <TR><TD><B>刻度</B></TD><TD><B>回答什么</B></TD><TD><B>在图中哪里</B></TD></TR>
+      <TR><TD ALIGN="LEFT">Layer 历史难度</TD><TD ALIGN="LEFT">原题有多难</TD><TD ALIGN="LEFT">① 建库入口</TD></TR>
+      <TR><TD ALIGN="LEFT">试攻 1–5 档</TD><TD ALIGN="LEFT">下一小时值得怎么投</TD><TD ALIGN="LEFT">④ 非作者评级分岔</TD></TR>
+      <TR><TD ALIGN="LEFT">项目进度 10%–100%</TD><TD ALIGN="LEFT">已经通过了哪些数学检查</TD><TD ALIGN="LEFT">②⑦⑨ 验收与档案</TD></TR>
+      <TR><TD COLSPAN="3" BGCOLOR="#E8E8E8"><B>项目进度（依证据记录，可以回退）</B></TD></TR>
+      <TR><TD>10%</TD><TD COLSPAN="2" ALIGN="LEFT">开题核验通过</TD></TR>
+      <TR><TD>25%</TD><TD COLSPAN="2" ALIGN="LEFT">有明确路线与缺口</TD></TR>
+      <TR><TD>50%</TD><TD COLSPAN="2" ALIGN="LEFT">关键引理已证，或剩余情形已严格缩至有限范围</TD></TR>
+      <TR><TD>75%</TD><TD COLSPAN="2" ALIGN="LEFT">全题草稿或反例闭合、必要证书齐备，并已做一轮对抗找错</TD></TR>
+      <TR><TD>90%</TD><TD COLSPAN="2" ALIGN="LEFT">独立复核通过</TD></TR>
+      <TR><TD>100%</TD><TD COLSPAN="2" ALIGN="LEFT">最终验收及归属核清</TD></TR>
+      <TR><TD COLSPAN="3" ALIGN="LEFT"><FONT COLOR="#C94F4F">没有「试攻 1 档自动到 75%」的箭头 · 收藏册只看是否已完整验收，99% 仍留空</FONT></TD></TR>
+    </TABLE>>];
+  side_roles [shape=plain, label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF" COLOR="#BBBBBB">
+      <TR><TD COLSPAN="2" BGCOLOR="#E8E8E8"><B>谁做什么，留下什么</B>（按角色标注；具体厂商、版本、订阅、并发量会变）</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>项目负责人</B></TD><TD ALIGN="LEFT">选择想挑战的目标，掌握对外发布决定</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>研究负责人</B></TD><TD ALIGN="LEFT">自主调度、逐小时复盘、决定集中或让位，维护滚动日志与跨题状态</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>建库与开题核验者</B></TD><TD ALIGN="LEFT">保存题源、去重、评分，提供题面、公开状态和必要输入</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>试攻者与集中攻坚者</B></TD><TD ALIGN="LEFT">自主选择路线，交付原始推导、可重跑脚本、候选证明或精确缺口</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>非作者评级者</B></TD><TD ALIGN="LEFT">根据实质证据定档，指出疑似已知部分、最危险的一步、续攻点</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>独立审稿与查新者</B></TD><TD ALIGN="LEFT">核全文、依赖、证书和时间线，提出异议，复验修改，记录归属</TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT"><FONT COLOR="#C94F4F">给某一步实质证明的人，不能同时充当那一步的独立审稿人</FONT></TD></TR>
+    </TABLE>>];
+  side_records [shape=plain, label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF" COLOR="#BBBBBB">
+      <TR><TD COLSPAN="2" BGCOLOR="#E8E8E8"><B>最小记录</B></TD></TR>
+      <TR><TD ALIGN="LEFT"><B>题库</B></TD><TD ALIGN="LEFT">题面 · 来源 · 版本 · 别名 · 历史分 · 状态</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>试攻档案</B></TD><TD ALIGN="LEFT">推导 · 计算 · 三句交付</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>评级与滚动日志</B></TD><TD ALIGN="LEFT">投入 · 依据 · 最重要的缺口 · 下一步</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>暂停档案</B></TD><TD ALIGN="LEFT">回答「什么变化值得回来」</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>验收档案</B></TD><TD ALIGN="LEFT">证明 · 依赖 · 证书 · 查新时间线 · 修改复验 · 最终版本</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>收藏册</B></TD><TD ALIGN="LEFT">从上面取已验收的结果</TD></TR>
+    </TABLE>>];
+  side_v2v3 [shape=plain, label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="5" BGCOLOR="#FFFFFF" COLOR="#BBBBBB">
+      <TR><TD COLSPAN="2" BGCOLOR="#E8E8E8"><B>与 v2 的区别</B>（沿用：原题核对 · 相互独立的证明检查 · 计算证书 · 假设审计 · 诚实归属）</TD></TR>
+      <TR><TD BGCOLOR="#F2F2F2"><B>v2 的重心</B></TD><TD BGCOLOR="#F2F2F2"><B>v3 的做法</B></TD></TR>
+      <TR><TD ALIGN="LEFT">开始前先选看得见突破口的题</TD><TD ALIGN="LEFT">给不同先验判断的题实际试攻机会</TD></TR>
+      <TR><TD ALIGN="LEFT">选定一道后持续深攻，<BR ALIGN="LEFT"/>遇到必要节点卡住再集中</TD><TD ALIGN="LEFT">多题先独立试，见突破就集中，<BR ALIGN="LEFT"/>候选可以直接送审</TD></TR>
+      <TR><TD ALIGN="LEFT">要命中预设的整题失效条件才能停题</TD><TD ALIGN="LEFT">每小时比较下一步的价值，<BR ALIGN="LEFT"/>仍有希望也可以让位</TD></TR>
+      <TR><TD ALIGN="LEFT">先建完整路线蓝图，再按节点推进</TD><TD ALIGN="LEFT">第一小时允许自由探索，<BR ALIGN="LEFT"/>集中后按需要管理证明依赖</TD></TR>
+    </TABLE>>];
+  { rank=same; side_scales; dedup; }
+  { rank=same; side_roles; gate; }
+  { rank=same; side_records; tA; }
+  { rank=same; side_v2v3; grade; }
+  side_title [shape=plaintext, style="", fontsize=15, label=<<B>侧栏 · 三种刻度 · 角色 · 记录 · 与 v2 的区别</B>>];
+  { rank=same; side_title; old; }
+  side_title -> side_scales -> side_roles -> side_records -> side_v2v3 [style=invis];
+
+  /* ---------- 版面骨架（不可见，只控制上下顺序） ---------- */
+  c3 -> old [style=invis];
+  c3 -> atlas [style=invis];
+}
