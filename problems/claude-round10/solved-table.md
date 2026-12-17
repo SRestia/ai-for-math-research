@@ -1,6 +1,6 @@
-# 已完成题目总表与难度尺子（2026-12-06）
+# 已完成题目总表与难度尺子（2026-12-06，12-17 补充）
 
-本表汇总本项目（Codex/GPT 线与 Claude 线）到 2026-12-06 为止做到"项目 100%"的 11 道题。"项目 100%"指 GPT 终审接受；更严的完整标准还要求 Lean 4 原题陈述通过，下表的 Lean 列如实标出。所有结果都**未经外部同行评审**。
+本表汇总本项目（Codex/GPT 线与 Claude 线）到 2026-12-06 为止做到"项目 100%"的 11 道题，2026-12-17 补入此后完成的第 12–16 行（第 5、6 层）。"项目 100%"指 GPT 终审接受；更严的完整标准还要求 Lean 4 原题陈述通过，下表的 Lean 列如实标出。所有结果都**未经外部同行评审**。
 
 ## 一、已完成（项目 100%）
 
@@ -17,6 +17,11 @@
 | 9 | **Ball 弧界表 m_9(2,11)** | 有限几何（射影平面的弧与阻塞集） | **76** | PG(2,11) 中不存在 (90,9)-弧，即不存在 43 点三重阻塞集，所以 m_9(2,11) = 89 | **没有** | [独立仓库](https://github.com/SRestia/ball-m9-pg2-11)已公开 |
 | 10 | **Kourovka 17.78** | 群论（群簇） | **72** | 肯定：对每个素数 p，W_p = C_p wr H（H 取 17.79 的群）有限生成、周期，且 𝔄_p𝔄 ⊊ var(W_p) ⊊ 全体群。GPT 终审接受（2026-12-06） | **没有**（17.79 那条只能作显式假设） | [公开仓库](https://github.com/SRestia/kourovka-17-78) |
 | 11 | **22 阶极大正交拉丁方对 2-maxMOLS(22)** | 组合设计 | **64** | 存在：显式的一对 22 阶正交拉丁方，没有拉丁方与两者都正交。两段机检证书（无精确覆盖、清单完备性 968 个立方体）均经 drat-trim 检查；GPT 终审接受（2026-12-06） | **没有** | [公开仓库](https://github.com/SRestia/maximal-mols-22) |
+| 12 | [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)：传递图上 Ising 的弛豫与混合 | 概率（马尔可夫链混合） | 86 · 5-low | 连通点传递图上 t_rel=O(n) ⇔ t_mix=O(n log n) ⇔ sup χ<∞；反方向是新的 | 没有 | GitHub + Zenodo 10.5281/zenodo.25063356 |
+| 13 | [Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)：点传递图上 Ising 的 cutoff | 概率（马尔可夫链混合） | 94 · 5-high | 快速混合 ⇒ cutoff（依赖第 12 行） | 没有 | GitHub + Zenodo 10.5281/zenodo.25114386 |
+| 14 | [Pólya–Szegő 屈曲猜想](https://github.com/SRestia/polya-szego-buckling) | 谱几何 | 97 · 5-high | 全维体积比较与等号刻画；n≥48 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223647 |
+| 15 | [Rayleigh 夹持板猜想](https://github.com/SRestia/rayleigh-clamped-plate) | 谱几何 | 103 · 6-low | 全维体积比较与等号刻画；n≥6 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223605 |
+| 16 | [蜂窝格自避游走端距](https://github.com/SRestia/honeycomb-endpoint)：全部长度的 3/4 指数 | 概率 / 统计物理 | 102.7 · 6-low | 对每个 n 有 n^{3/4±γ}，各阶矩 n^{3p/4+o(1)}；依赖 OpenAI 未评审预印本 Uniform Thm 1.1（我方两家逐节核验） | 没有 | GitHub + Zenodo 10.5281/zenodo.25332946 |
 
 ## 二、做到 90%
 
