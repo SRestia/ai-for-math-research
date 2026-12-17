@@ -8,7 +8,7 @@
 | v2 · 12 月 7–17 日 | 从第 5 层开始。集中做一道题，拆解证明，只在关键引理上增派人手。12 月 10 日按 LPW 的经验修订 | [说明与审稿记录](ai-for-math-pipeline-v2.md) · [完整图](ai-for-math-pipeline-v2.png) · [SVG](ai-for-math-pipeline-v2.svg) · [源码](ai-for-math-pipeline-v2.dot) |
 | **v3-anti-layer6** · 12 月 18 日起 | 第 6 层。先并行试攻，由非作者判断进展，再集中攻坚，每小时复盘 | [现行方法与验收](v3-anti-layer6.md) · [完整图 SVG](v3-anti-layer6-full.svg) · [PNG](v3-anti-layer6-full.png) · [源码](v3-anti-layer6-full.dot) · [简图](v3-anti-layer6.svg) |
 
-三版完整图均提供 Graphviz 的 `.dot` 源码和 SVG、PNG 两种格式。v3 另有一张首页简图，直接维护 SVG。
+三版完整图均提供 Graphviz 的 `.dot` 源码和 SVG、PNG 两种格式。v3 的[首页插画](layer6-library.png)由 AI 生成，原来的[四步简图](v3-anti-layer6.svg)也保留在这里。
 
 ## 相关记录
 

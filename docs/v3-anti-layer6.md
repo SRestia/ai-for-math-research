@@ -8,7 +8,7 @@
 
 ## 完整框架图
 
-[放大查看 SVG](v3-anti-layer6-full.svg) · [高清 PNG](v3-anti-layer6-full.png) · [Graphviz 源码](v3-anti-layer6-full.dot) · [首页简图](v3-anti-layer6.svg)
+[放大查看 SVG](v3-anti-layer6-full.svg) · [高清 PNG](v3-anti-layer6-full.png) · [Graphviz 源码](v3-anti-layer6-full.dot) · [四步简图](v3-anti-layer6.svg)
 
 沿图中 ①–⑨ 阅读。④ 的五档按去向排布，按档号看即可。1 档直接送验，2 档集中攻坚，只有 3 档可以追加一次。追加后重新评级，仍落在 3、4、5 档的题归档，资源回到题库。⑦ 的数学复核和 ⑧ 的归属核对都通过，才能在 ⑨ 登记完成。
 
