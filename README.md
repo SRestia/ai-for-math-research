@@ -18,6 +18,8 @@
 
 ## 研究成果
 
+12 月 17 日新增[蜂窝格自避游走端距的全长度 3/4 指数](https://github.com/SRestia/honeycomb-endpoint)（6-low，102.7），依赖 OpenAI 未评审预印本 Uniform Thm 1.1，详见下方[已完成的证明](#已完成的证明)。
+
 12 月 16 日新增[弱 lim Cohen–Macaulay 替代证明稿](problems/weak-lim-cm/)，否定答案的优先权归 [Anghel 和 Chindea](https://arxiv.org/abs/2612.22899v1)。详见下方[待外审的替代证明](#待外审的替代证明)。
 
 [全线研究总览](problems/research-portfolio/README.md)收录了 Ball 弧界表中最大 9-弧的精确值、Kourovka 17.78 的肯定解答、22 阶极大正交拉丁方对的存在性、孙智伟的 Jacobi 符号行列式猜想 5.1(ii)、(iii) 与错排积和猜想 4.8(i)、Kourovka 11.63、9.71、18.105 和 8.23 的解答、Elizalde 6.2 的证明与 Chen–Lin 6.2 的独立再发现，也记录了 Erdős 和 Boyer 赏金题的进展。接手一个问题时可直接使用[研究流程与交接模板](problems/research-portfolio/research-workflow.md)。[当前研究目标](GOAL.md)写明了选题标准、下一步和目标的演变。
@@ -30,6 +32,7 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 
 | 题目 | [难度](#难度尺子与进度刻度) | 进度 | 结论 | 验证范围 |
 | --- | --- | --- | --- | --- |
+| [蜂窝格自避游走端距 · 全部长度的 3/4 指数](https://github.com/SRestia/honeycomb-endpoint) | 102.7 · 6-low | 100%，依赖未评审预印本，无 Lean | 蜂窝格上 n 步均匀自避游走的端距 R_n，对**每个** n 都有 n^{3/4±γ}（依概率），各阶矩 E R_n^p = n^{3p/4+o(1)}，p=2 即 Flory–Nienhuis 预测 E R_n² = n^{3/2+o(1)}。此前 OpenAI Family 237 只在密度一的长度集上证明端距律（Renewal Thm 8.2），其引言写明定长没有逐长度的精确抵消。唯一外部输入是 OpenAI Uniform 预印本 Thm 1.1 (1.1)–(1.3)，未经同行评审；Claude（Opus 5.5）与 GPT-6.3 Astra 两家逐节审读其 §2–§10，未发现错误，10 处省略由附录 A 和正文补写，补写经 Astra 三轮审稿闭合。新意是组合：极值切割保留两端余段与两次转折检验，在精确长度 N 或 N+1 用同一对余段造分母使尾权逐长度抵消，再用一块预留增量做长度–高度联合检验；极值桥、预留块长度检验等工具来自 Renewal。条件稿由 GPT 写成，12-17 两家审读、补证并发布。发布前 Claude、Astra、Neon 三家背靠背查新，均未见在先工作。更强的渐近式与 SLE_{8/3} 极限仍开放。**第一道归属清晰的第 6 层首解（据查新）** | [英文论文](https://github.com/SRestia/honeycomb-endpoint/blob/main/endpoint.pdf) · [附录 A：对依赖的补写](https://github.com/SRestia/honeycomb-endpoint/blob/main/appA.tex) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25332946) · [核验记录](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md) |
 | [Rayleigh 夹持板猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/rayleigh-clamped-plate) | 103 · 6-low | 100%，无 Lean | 对每个 n≥2，有限正体积开集的夹持板第一特征值不小于等体积球的值。**v2 第 6 节定理 2** 给出等号的充要条件。局部 Lipschitz 区域中只有球取等号。一般开集可以从球中去掉相对闭的零 H² 容量集合，取等时第一特征值单重。Rayleigh 于 1877 年提出平面问题，n=2、3 于 1995 年解决，n=4、5 已有 Suragan 和 Dai–Sun–Zhang 的工作。n≥6（含等号刻画）由 Dai–Sun–Zhang 先完成：[arXiv:2612.19965](https://arxiv.org/abs/2612.19965)，2026-12-12 提交，早于我们约一天；我们的证明是在其预印本公开前独立得到的，属**独立重新发现**，不主张优先权。统一重证低维。v1 由 GPT-6.3 从球上模态重建非线性能量，1–1500 维用 Arb 逐维验证，n≥1500 用两份统一证书。Claude（Opus 5.5）两路复核覆盖 v1。v2 由 GPT 利用局部平方余项确定球心，沿用原证书，经 GPT 内部复核和第三路 Claude 独立审稿，结论闭合无缺口。尚未同行评审。**第一道第 6 层结果（独立重新发现）** | [英文论文 v3](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rayleigh.pdf) · [等号证明](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rigidity.tex) · [Zenodo v3](https://doi.org/10.5281/zenodo.25223605) · [Zenodo v2](https://doi.org/10.5281/zenodo.25166087) · [Zenodo v1](https://doi.org/10.5281/zenodo.25164964) · [核验记录](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/verification/README.md) |
 | [LPW §26.1 问题 4 · 传递图上 Ising 的弛豫与混合](https://github.com/SRestia/lpw-q4-ising-transitive) | 86 · 5-low | 100%，无 Lean | 肯定：在所有连通点传递图上（温度、度数可任意变化），t_rel = O(n)、t_mix = O(n log n)、磁化率有界三者等价；另给定量下界 t^c_mix ≥ (½−o(1))·log(2χ)/log 9·log n。正向接近谱独立性一线的已知结果，新的是逆向（v1.1 补充了与先行工作的关系，v1.2 去掉了 β·deg(G) 有界的限制）。第一道第 5 层结果 | [英文论文](https://github.com/SRestia/lpw-q4-ising-transitive/blob/main/paper/lpw-q4-ising.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25030288) · [复核记录](https://github.com/SRestia/lpw-q4-ising-transitive/blob/main/verification/review.md) |
 | [Levin–Luczak–Peres 猜想 1 · 点传递图上 Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive) | 94 · 5-high | 100%，无 Lean | 肯定：有限点传递图上零场铁磁 Ising 热浴 Glauber 若 t_mix = O(n log n)，则有最坏初态 TV cutoff（离散窗口 O(n)，连续时间窗口 O(1)；度数、耦合可变，允许不连通；常数不可构造）。证明由 GPT-6.3 写。核心经两家非作者厂商三路独立核验；整稿分五段由不带作者上下文的 6.3 新会话复核，neon 另核两段，每路埋雷全被抓，此外只有小问题，已改。文献逐条核对无误，假设审计认定完整覆盖原猜想，引用追踪查新（约 460 条）未见在先证明。最后一步用到的 Pedrotti–Salez 定理特例已在附录 B 自证并另行埋雷复核。未同行评审，唯一未评审的依赖是本方 LPW §26.1 问题 4 v1.2 预印本。第二道第 5 层结果 | [英文论文](https://github.com/SRestia/peres-cutoff-ising-transitive/blob/main/paper/peres-cutoff-ising.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25114386) · [核验记录](https://github.com/SRestia/peres-cutoff-ising-transitive/blob/main/verification/README.md) |
@@ -64,6 +67,7 @@ Claude 线第十轮（12 月 5 日至 6 日）的进度另见 [第十轮总览�
 
 | 题目 | 提出 | 开放时长 | 我们用时（→75%；→100%） | 可信度 |
 | --- | --- | --- | --- | --- |
+| 蜂窝格自避游走端距（全部长度） | 1982（Nienhuis 预测）；密度一限制自 2026-09（Family 237） | 约 44 年；全长度缺口约 3 个月 | 条件稿 GPT 于 12-13 至 12-14 写成（起点未记录）；12-17 两家审读、10 处补写与发布约 12 小时 | 粗略 |
 | Rayleigh 夹持板（所有维数） | 1877（n≥4 自 1995 年起） | 约 149 年；n≥4 约 30 年 | v1 约 30 分钟，含两路 AI 复核约 1 小时（不含 v2 等号扩展） | 精确 |
 | Pólya–Szegő 屈曲（所有维数） | 1951 | 约 75 年；n≥48 不到 1 个月 | 约 2.8 小时，含复核约 6.5 小时（并行另 3 题，不含 v3 等号扩展） | 精确 |
 | Levin–Luczak–Peres 猜想 1 | 2007 | 约 19 年 | 约 7.3 小时；约 14.5 小时 | 精确 |
