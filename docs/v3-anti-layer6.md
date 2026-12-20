@@ -8,11 +8,11 @@
 
 ## 完整框架图
 
-[单独打开 SVG 放大阅读](https://raw.githubusercontent.com/SRestia/ai-for-math-research/main/docs/v3-anti-layer6-full.svg) · [高清 PNG](v3-anti-layer6-full.png) · [Graphviz 源码](v3-anti-layer6-full.dot) · [四步简图](v3-anti-layer6.svg)
+[单独打开 SVG 放大阅读](v3-anti-layer6-full.svg) · [高清 PNG](v3-anti-layer6-full.png) · [Graphviz 源码](v3-anti-layer6-full.dot) · [四步简图](v3-anti-layer6.svg)
 
 沿图中 ①–⑨ 阅读。④ 的五档按去向排布，按档号看即可。确认实际贡献仍符合选题目标后，1 档直接送验，2 档集中攻坚，只有 3 档可以追加一次。追加后重新评级，仍落在 3、4、5 档的题归档，资源回到题库。⑦ 的数学复核和 ⑧ 的归属核对都通过，才能在 ⑨ 登记完成。
 
-[![从建库、开题、并行试攻到独立评级、追加、集中攻坚、证明验收、归属和收藏的九个环节，以及暂停和重启的条件](v3-anti-layer6-full.svg)](https://raw.githubusercontent.com/SRestia/ai-for-math-research/main/docs/v3-anti-layer6-full.svg)
+[![从建库、开题、并行试攻到独立评级、追加、集中攻坚、证明验收、归属和收藏的九个环节，以及暂停和重启的条件](v3-anti-layer6-full.svg)](v3-anti-layer6-full.svg)
 
 ## 1　让第六层的题有机会上场
 
