@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 304" width="1080" height="304" role="img" aria-labelledby="title desc">
   <title id="title">v3-anti-layer6 · 第六层研究路线</title>
-  <desc id="desc">核对出处和量词，独立试攻一小时，取得突破后集中攻坚，每小时复盘，最后独立验收证明及归属。</desc>
+  <desc id="desc">派题前核对在先成果和剩余难点，准备最多 10 分钟，独立主攻 60 分钟。非作者评级，突破后集中攻坚，完整候选可直接验收。</desc>
   <defs>
     <linearGradient id="sky" x2="1" y2=".6">
       <stop stop-color="#0c1b34"/><stop offset="1" stop-color="#194760"/>
@@ -34,13 +34,13 @@
   <circle cx="873" cy="82" r="4" fill="#ffe4ad"/>
   <text class="key" x="40" y="45">AI FOR MATH  /  LAYER 6</text>
   <g text-anchor="middle">
-    <text x="135" y="242">核对原题</text>
-    <text x="402" y="204">一小时试攻</text>
+    <text x="135" y="242">开题核验</text>
+    <text x="402" y="204">独立试攻</text>
     <text x="623" y="172">集中攻坚</text>
     <text x="873" y="142" style="fill:#ffe4ad">独立验收</text>
     <g class="sub">
-      <text x="135" y="274">查出处与完整量词</text>
-      <text x="402" y="236">多题并行，独立探索</text>
+      <text x="135" y="274">查在先成果与难点</text>
+      <text x="402" y="236">准备 ≤10 分钟，主攻 60 分钟</text>
       <text x="623" y="204">突破后每小时复盘</text>
       <text x="873" y="174">复核证明，核清归属</text>
     </g>
