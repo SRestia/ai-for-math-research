@@ -1,0 +1,89 @@
+digraph V3Coordination {
+  graph [rankdir=TB, newrank=true, fontname="Noto Sans CJK SC", bgcolor="#FFFFFF",
+         pad="0.5,0.45", nodesep=0.5, ranksep=0.6, labelloc=t, labeljust=c,
+         label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="28" COLOR="#22304A"><B>v3 分工与交接</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="16" COLOR="#6B7280">统一协调 · 两组并行 · 送验后继续试攻</FONT></TD></TR><TR><TD> </TD></TR></TABLE>>];
+  node  [shape=box, style="rounded,filled", fontname="Noto Sans CJK SC", fontsize=16,
+         margin="0.22,0.1", penwidth=1.8, color="#555555", fillcolor="#FFFFFF", fontcolor="#1F2937"];
+  edge  [fontname="Noto Sans CJK SC", fontsize=13.5, penwidth=1.7, arrowsize=0.85,
+         color="#6B7280", fontcolor="#374151"];
+
+  /* ---------- 战略层 ---------- */
+  S [fillcolor="#22304A", color="#22304A", fontcolor="#FFFFFF", margin="0.34,0.12",
+     label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="21"><B>S · 项目负责人</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="14" COLOR="#D6DEEB">定目标与资源上限 · 决定集中长攻、正式终审、发布</FONT></TD></TR></TABLE>>];
+
+  /* ---------- 经营层 ---------- */
+  coord [fillcolor="#FFF6DD", color="#C9971C", penwidth=2.4, margin="0.34,0.12",
+         label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="21"><B>总协调</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="15" COLOR="#8A6410"><B>每小时分别查两组</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="13.5" COLOR="#4B5563">调配空缺 · 处理异常 · 判断是否暂缓新批</FONT></TD></TR></TABLE>>];
+
+  S -> coord [label="  目标 · 上限 · 决定", color="#22304A", fontcolor="#22304A"];
+  S -> coord [dir=back, label="  新证据 · 风险 · 待选事项", color="#C9971C", fontcolor="#8A6410"];
+
+  /* ---------- 前线 ---------- */
+  subgraph cluster_front {
+    label=<<FONT POINT-SIZE="19" COLOR="#1F7A70"><B>前线试攻组</B></FONT><FONT POINT-SIZE="16" COLOR="#1F7A70">　1 + 10</FONT>>;
+    style="rounded,filled"; fillcolor="#EEF7F5"; color="#2A9D8F"; penwidth=2; margin=16;
+
+    fpat [fillcolor="#FFFFFF", color="#2A9D8F", penwidth=1.4, fontcolor="#1F7A70", margin="0.12,0.06",
+          label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD><FONT POINT-SIZE="14"><B>每 20 分钟</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="13">静默巡检</FONT></TD></TR></TABLE>>];
+    fl [fillcolor="#FFFFFF", color="#2A9D8F",
+        label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><B>前线负责人</B></TD></TR><TR><TD><FONT POINT-SIZE="13.5" COLOR="#4B5563">派题前核原题 · 在先声明 · 独立贡献</FONT></TD></TR></TABLE>>];
+    fa [shape=plain, label=<<TABLE BORDER="2" COLOR="#2A9D8F" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" BGCOLOR="#FFFFFF" STYLE="ROUNDED">
+          <TR><TD COLSPAN="2"><B>10 名试攻者 · 一人一题</B></TD></TR>
+          <TR><TD BGCOLOR="#D7EFEB"><FONT POINT-SIZE="14">准备 ≤ 10 分钟</FONT></TD><TD BGCOLOR="#2A9D8F"><FONT POINT-SIZE="14" COLOR="#FFFFFF"><B>主攻 60 分钟</B></FONT></TD></TR>
+        </TABLE>>];
+    fr [fillcolor="#FFFFFF", color="#2A9D8F",
+        label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><B>封存原稿 · 非作者初评</B></TD></TR><TR><TD><FONT POINT-SIZE="13.5" COLOR="#4B5563">值得查的写入送验单</FONT></TD></TR></TABLE>>];
+
+    fpat -> fl [arrowhead=none, color="#2A9D8F", penwidth=1.2];
+    fl -> fa [label="  派题", color="#2A9D8F", fontcolor="#1F7A70"];
+    fa -> fr [label="  交卷", color="#2A9D8F", fontcolor="#1F7A70"];
+    fr -> fa [constraint=false, color="#2A9D8F", fontcolor="#1F7A70", penwidth=1.4, label="送验后照常推进  "];
+  }
+
+  /* ---------- 后方 ---------- */
+  subgraph cluster_back {
+    label=<<FONT POINT-SIZE="19" COLOR="#A8432F"><B>后方验收组</B></FONT><FONT POINT-SIZE="16" COLOR="#A8432F">　1 + 3</FONT>>;
+    style="rounded,filled"; fillcolor="#FBEFEB"; color="#C8553D"; penwidth=2; margin=16;
+
+    bl [fillcolor="#FFFFFF", color="#C8553D",
+        label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><B>后方负责人</B></TD></TR><TR><TD><FONT POINT-SIZE="13.5" COLOR="#4B5563">审视争议 · 写总表 · 给出建议</FONT></TD></TR><TR><TD><FONT POINT-SIZE="13.5" COLOR="#C8553D"><B>初查通过 ≠ 正式终审</B></FONT></TD></TR></TABLE>>];
+    bpat [fillcolor="#FFFFFF", color="#C8553D", penwidth=1.4, fontcolor="#A8432F", margin="0.12,0.06",
+          label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD><FONT POINT-SIZE="14"><B>每 20 分钟</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="13">静默巡检</FONT></TD></TR></TABLE>>];
+    bv [shape=plain, label=<<TABLE BORDER="2" COLOR="#C8553D" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" BGCOLOR="#FFFFFF" STYLE="ROUNDED">
+          <TR><TD><B>3 名核验者 · 一人一题</B></TD></TR>
+          <TR><TD BGCOLOR="#C8553D"><FONT POINT-SIZE="14" COLOR="#FFFFFF"><B>最多 60 分钟 · 含负责人复核</B></FONT></TD></TR>
+        </TABLE>>];
+    bq [fillcolor="#FFFFFF", color="#C8553D",
+        label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><B>接收 · 去重 · 空席接题</B></TD></TR><TR><TD><FONT POINT-SIZE="13.5" COLOR="#4B5563">三席满时新稿排队</FONT></TD></TR></TABLE>>];
+
+    bl -> bpat [arrowhead=none, color="#C8553D", penwidth=1.2];
+    bl -> bv [dir=back, label="  结论 · 证据", color="#C8553D", fontcolor="#A8432F"];
+    bv -> bq [dir=back, label="  接题", color="#C8553D", fontcolor="#A8432F"];
+  }
+
+  /* ---------- 小时协调与回报 ---------- */
+  coord -> fl [label="每小时查  ", color="#C9971C", fontcolor="#8A6410", penwidth=2];
+  coord -> bl [label="  每小时查", color="#C9971C", fontcolor="#8A6410", penwidth=2];
+  coord -> bl [dir=back, color="#C8553D", fontcolor="#A8432F", penwidth=2.6,
+               label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="LEFT"><B>核验结论 · 暂缓建议</B></TD></TR><TR><TD ALIGN="LEFT"><FONT POINT-SIZE="12.5">归属清晰才考虑暂缓新批</FONT></TD></TR></TABLE>>];
+
+  /* ---------- 送验：两组之间的交接单 ---------- */
+  slip [shape=note, style="filled", fillcolor="#FFFFFF", color="#C8553D", penwidth=2, fontcolor="#A8432F", margin="0.16,0.08",
+        label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="2"><TR><TD><FONT POINT-SIZE="16"><B>送验单</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="12.5" COLOR="#4B5563">完整候选</FONT></TD></TR><TR><TD><FONT POINT-SIZE="12.5" COLOR="#4B5563">核心突破</FONT></TD></TR><TR><TD><FONT POINT-SIZE="12.5" COLOR="#4B5563">关键分歧</FONT></TD></TR></TABLE>>];
+  fr -> slip [color="#C8553D", penwidth=2.6, weight=20];
+  slip -> bq [color="#C8553D", penwidth=2.6, weight=20];
+  coord -> slip [style=invis, weight=8];
+  fa -> slip [style=invis, weight=5];
+  bv -> slip [style=invis, weight=5];
+
+  /* ---------- 本批小注 ---------- */
+  foot [shape=plaintext, style="", fontsize=12.5, fontcolor="#9CA3AF",
+        label="本批小注：累计 50 个名额复盘 · 70 个名额停止派题"];
+  fr -> foot [style=invis];
+  bq -> foot [style=invis];
+
+  /* ---------- 版面约束 ---------- */
+  { rank=same; fpat; fl; bl; bpat; }
+  { rank=same; fa; bv; }
+  { rank=same; fr; slip; bq; }
+}

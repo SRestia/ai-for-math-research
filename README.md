@@ -30,7 +30,7 @@
 
 ### v3-anti-layer6
 
-12 月 18 日起 · 第 6 层 · [完整框架图（SVG）](docs/v3-anti-layer6-full.svg) · [高清 PNG](docs/v3-anti-layer6-full.png) · [现行方法与验收标准](docs/v3-anti-layer6.md)
+12 月 18 日起 · 第 6 层 · [分工与交接](docs/v3-coordination.md) · [完整框架图（SVG）](docs/v3-anti-layer6-full.svg) · [高清 PNG](docs/v3-anti-layer6-full.png) · [现行方法与验收标准](docs/v3-anti-layer6.md)
 
 v2 很依赖最初那次选题。我们花了约 30 小时研究[哥德巴赫猜想](https://github.com/SRestia/goldbach-attempt-2026-12)，几条路线最后都被同一个估计挡住。初筛时同样看不出办法的 [Rayleigh 夹持板问题](https://github.com/SRestia/rayleigh-clamped-plate)，借用前一道屈曲问题里摸索出来的方法，约半小时就有了全维比较的证明初稿。后来查到已有他人提交在先，记作独立重新发现。
 
@@ -40,7 +40,9 @@ v2 很依赖最初那次选题。我们花了约 30 小时研究[哥德巴赫猜
 
 [![傍晚的图书馆里，银发的 GPT 和橘发的 Claude 一起研究手稿上的几何图形。点击查看第六层完整框架图。](docs/layer6-library.png)](docs/v3-anti-layer6-full.svg)
 
-[开题查新与归属 → 独立试攻 → 非作者评级 → 集中攻坚或直接验收](docs/v3-anti-layer6-full.svg)
+一份证明提前交卷，其他题还在做，谁来检查它？我们把试攻和核验分给两组。前线同时试十道题，后方最多并行核三份稿。两位负责人各自每 20 分钟检查运行，总协调每小时对照两组记录，决定有没有必要暂缓下一批。
+
+[查看两组如何交接](docs/v3-coordination.svg) · [从建库到收藏的九个环节](docs/v3-anti-layer6-full.svg)
 
 [为什么改了两次研究方法](GOAL.md#为什么换方法) · [三版流程图与原始记录](docs/README.md)
 
