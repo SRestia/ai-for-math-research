@@ -1,0 +1,175 @@
+# 证明与核验记录
+
+[返回收藏册](../README.md) · [第六层](#第六层) · [第五层](#第五层) · [第四层](#第四层) · [第三层](#第三层) · [逐题形式化情况](../problems/claude-round10/solved-table.md)
+
+本页保留每道题的结论、证明范围、在先工作与复算入口。百分比只表示项目内部验收进度。涉及预印本的地方，请同时查阅所引版本与核验说明。
+
+## 第六层
+
+### [二维正方格 O(3) 模型 · 精确低温指数质量](https://github.com/SRestia/o3-lattice-mass)
+
+110 · 6-medium　·　100%，依赖未评审预印本，无 Lean
+
+无外场、每边计一次的正方格经典 Heisenberg 模型，在周期（等价于自由边界）热力学极限态中，轴向自旋相关的指数质量满足 m(β) ~ (8/e)√32·e^{π/2}·(2πβ)e^{-2πβ}（β→∞），相对误差趋零。常数是 Hasenfratz–Maggiore–Niedermayer 1990 的物理预测 m/Λ_MS = 8/e，按 Caracciolo–Edwards–Pelissetto–Sokal 的格点归一化写出；本稿给出格点自旋关联的证明。此前 OpenAI Family 215 只对 O(4) 证明了精确质量渐近，O(3) 只有连续极限、质量隙与粒子极点。
+
+路线：球面场与实提升的四个动能经局部变换 (II) 与射击同时匹配到极性热环；两种时长的奇偶配分函数把格点质量化为热环谱差；增长粒子数的三色接触算子配对谱给出 128πb·e^{-2πb}；低频试验定出指数中的有限位移 β−b。
+
+外部输入是 OpenAI 的 O3（Prop 2.1、Thm 5.1、Prop 7.1、Cor 7.5、§§12–13 等）、Pole Prop 4.1、Sharp (6.18)–(6.19)，均未经同行评审，本稿未重证；O4 只借方法。
+
+证明由 GPT 写成（12-20 首攻 41 分钟出候选，12-21 R2、R3 两轮整稿重写）。Claude（Opus 5.5）三轮审稿：R1 指出局部变换无卷内证明，R2 判 (II) 条件成立并列 8 处缺证，R3 以 1+10 路覆盖正文与全部 11 份附录，判“小修可通过”，GPT 按十项小修修订后由 Claude 轻度核对。
+
+发布前 Claude、Astra、Neon 三家背靠背查新，均未见在先工作。附录为中文，正文有英文版。
+
+[论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文正文](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main-en.md) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25465303) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
+
+### [Rayleigh 夹持板猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/rayleigh-clamped-plate)
+
+103 · 6-low　·　100%，无 Lean
+
+对每个 n≥2，有限正体积开集的夹持板第一特征值不小于等体积球的值。**v2 第 6 节定理 2** 给出等号的充要条件。局部 Lipschitz 区域中只有球取等号。一般开集可以从球中去掉相对闭的零 H² 容量集合，取等时第一特征值单重。
+
+Rayleigh 于 1877 年提出平面问题，n=2、3 于 1995 年解决，n=4、5 已有 Suragan 和 Dai–Sun–Zhang 的工作。n≥6（含等号刻画）由 Dai–Sun–Zhang 先完成：[arXiv:2612.19965](https://arxiv.org/abs/2612.19965)，2026-12-12 提交，早于我们约一天；我们的证明是在其预印本公开前独立得到的，属**独立重新发现**，不主张优先权。统一重证低维。
+
+v1 由 GPT-6.3 从球上模态重建非线性能量，1–1500 维用 Arb 逐维验证，n≥1500 用两份统一证书。Claude（Opus 5.5）两路复核覆盖 v1。v2 由 GPT 利用局部平方余项确定球心，沿用原证书，经 GPT 内部复核和第三路 Claude 独立审稿，结论闭合无缺口。尚未同行评审。**第一道第 6 层结果（独立重新发现）**
+
+[英文论文 v3](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rayleigh.pdf) · [等号证明](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rigidity.tex) · [Zenodo v3](https://doi.org/10.5281/zenodo.25223605) · [Zenodo v2](https://doi.org/10.5281/zenodo.25166087) · [Zenodo v1](https://doi.org/10.5281/zenodo.25164964) · [核验记录](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/verification/README.md)
+
+### [蜂窝格自避游走端距 · 全部长度的 3/4 指数](https://github.com/SRestia/honeycomb-endpoint)
+
+102.7 · 6-low　·　100%，依赖未评审预印本，无 Lean
+
+蜂窝格上 n 步均匀自避游走的端距 R_n，对**每个** n 都有 n^{3/4±γ}（依概率），各阶矩 E R_n^p = n^{3p/4+o(1)}，p=2 即 Flory–Nienhuis 预测 E R_n² = n^{3/2+o(1)}。此前 OpenAI Family 237 只在密度一的长度集上证明端距律（Renewal Thm 8.2），其引言写明定长没有逐长度的精确抵消。
+
+唯一外部输入是 OpenAI Uniform 预印本 Thm 1.1 (1.1)–(1.3)，未经同行评审；Claude（Opus 5.5）与 GPT-6.3 Astra 两家逐节审读其 §2–§10，未发现错误，10 处省略由附录 A 和正文补写，补写经 Astra 三轮审稿闭合。
+
+新意是组合：极值切割保留两端余段与两次转折检验，在精确长度 N 或 N+1 用同一对余段造分母使尾权逐长度抵消，再用一块预留增量做长度–高度联合检验；极值桥、预留块长度检验等工具来自 Renewal。条件稿由 GPT 写成，12-17 两家审读、补证并发布。
+
+发布前 Claude、Astra、Neon 三家背靠背查新，均未见在先工作。更强的渐近式与 SLE_{8/3} 极限仍开放。
+
+[英文论文](https://github.com/SRestia/honeycomb-endpoint/blob/main/endpoint.pdf) · [附录 A：对依赖的补写](https://github.com/SRestia/honeycomb-endpoint/blob/main/appA.tex) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25332946) · [核验记录](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md)
+
+## 第五层
+
+### [Pólya–Szegő 屈曲猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/polya-szego-buckling)
+
+97 · 5-high　·　100%，无 Lean
+
+对每个 n≥2，等体积下球使第一夹持屈曲载荷最小。**v3 第 6 节定理 6.1** 给出等号的充要条件。局部 Lipschitz 区域中只有球取等号。一般开集允许从球内去掉相对闭的零 (2,2) 容量集，取等时第一屈曲特征值单重。
+
+Dai–Sun–Zhang 已给出 2–47 维的等号分类；n≥48（含等号）也由他们先完成：[arXiv:2612.19973](https://arxiv.org/abs/2612.19973)，2026-12-12 提交，早于我们约一天。本稿是在其预印本公开前独立得到的，属**独立重新发现**，不主张优先权。
+
+GPT 从有理 Hessian 校正反推非线性能量。Claude 发现初版 Jensen 常数的符号错误，并复核了 v2 的修正和全维证书。v3 利用严格行列式界确定球心，新增证明由 GPT 内部复核，五个原脚本隔离复跑一致。v3 等号部分另经 Claude（Opus 5.5）独立审稿，结论闭合无缺口。尚未同行评审。第三道第 5 层结果（独立重新发现）
+
+[英文论文 v4](https://github.com/SRestia/polya-szego-buckling/blob/main/paper.pdf) · [等号证明](https://github.com/SRestia/polya-szego-buckling/blob/main/rigidity.tex) · [Zenodo v4](https://doi.org/10.5281/zenodo.25223647) · [Zenodo v3](https://doi.org/10.5281/zenodo.25166494) · [Zenodo v2](https://doi.org/10.5281/zenodo.25163131) · [核验说明](https://github.com/SRestia/polya-szego-buckling/blob/main/CHECKS.md) · [补充复跑记录](https://github.com/SRestia/polya-szego-buckling/blob/main/RIGIDITY-REPLAY.txt)
+
+### [Levin–Luczak–Peres 猜想 1 · 点传递图上 Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive)
+
+94 · 5-high　·　100%，无 Lean
+
+肯定：有限点传递图上零场铁磁 Ising 热浴 Glauber 若 t_mix = O(n log n)，则有最坏初态 TV cutoff（离散窗口 O(n)，连续时间窗口 O(1)；度数、耦合可变，允许不连通；常数不可构造）。
+
+证明由 GPT-6.3 写。
+
+核心经两家非作者厂商三路独立核验；整稿分五段由不带作者上下文的 6.3 新会话复核，neon 另核两段，每路埋雷全被抓，此外只有小问题，已改。文献逐条核对无误，假设审计认定完整覆盖原猜想，引用追踪查新（约 460 条）未见在先证明。最后一步用到的 Pedrotti–Salez 定理特例已在附录 B 自证并另行埋雷复核。未同行评审，唯一未评审的依赖是本方 LPW §26.1 问题 4 v1.2 预印本。第二道第 5 层结果
+
+[英文论文](https://github.com/SRestia/peres-cutoff-ising-transitive/blob/main/paper/peres-cutoff-ising.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25114386) · [核验记录](https://github.com/SRestia/peres-cutoff-ising-transitive/blob/main/verification/README.md)
+
+### [LPW §26.1 问题 4 · 传递图上 Ising 的弛豫与混合](https://github.com/SRestia/lpw-q4-ising-transitive)
+
+86 · 5-low　·　100%，无 Lean
+
+肯定：在所有连通点传递图上（温度、度数可任意变化），t_rel = O(n)、t_mix = O(n log n)、磁化率有界三者等价；另给定量下界 t^c_mix ≥ (½−o(1))·log(2χ)/log 9·log n。正向接近谱独立性一线的已知结果，新的是逆向（v1.1 补充了与先行工作的关系，v1.2 去掉了 β·deg(G) 有界的限制）。第一道第 5 层结果
+
+[英文论文](https://github.com/SRestia/lpw-q4-ising-transitive/blob/main/paper/lpw-q4-ising.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25030288) · [复核记录](https://github.com/SRestia/lpw-q4-ising-transitive/blob/main/verification/review.md)
+
+## 第四层
+
+### [Ball 弧界表 · 十一阶射影平面的最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11)
+
+76 · 4-high　·　100%，无 Lean
+
+89 点构造已知。本文排除 90 点，将最大值确定为 89，等价地确定三重阻塞集的最小基数为 44。
+
+[英文论文](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/paper/ball-m9.pdf) · [中文证明](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/docs/proof.zh.md) · [有限算术复算](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/BUILD.md) · [既有文献](https://github.com/SRestia/ball-m9-pg2-11/blob/3e571941d782df4e39692d1c1779f9d5977f98d6/verification/literature.md)
+
+### [Kourovka 17.78 · Macedońska 的群簇问题](../problems/claude-round10/kourovka-17-78/)
+
+72 · 4-medium　·　100%，无 Lean
+
+肯定：对每个素数 p，存在有限生成的周期群 W_p（因而没有自由子半群），它生成的簇是真簇且包含 𝔄_p𝔄。取 17.79 已知答案给出的群 H，W_p = C_p wr H。
+
+[公开仓库](https://github.com/SRestia/kourovka-17-78) · [英文论文](https://github.com/SRestia/kourovka-17-78/blob/6c29997b20cfccf98ac1de85e62aaa95fb2060a2/paper/macedonska-17-78.pdf) · [证明](../problems/claude-round10/kourovka-17-78/proof.md) · [GPT 90% 复核](../problems/claude-round10/kourovka-17-78/GPT回答_Kourovka-17.78_90复核.md) · [GPT 终审](../problems/claude-round10/kourovka-17-78/GPT回答_Kourovka-17.78_终审.md) · [终审前重查](../problems/claude-round10/kourovka-17-78/终审前重查-2026-12-06.md)
+
+### [Kourovka 11.63 · Moldavanskiĭ 的单关系群问题](https://github.com/SRestia/kourovka-11-63)
+
+66 · 4-low　·　100%，带经典前提
+
+带挠单关系群中，与全体挠元生成的子群交平凡的任意子群都是自由群。
+
+[Zenodo 预印本](https://doi.org/10.5281/zenodo.24855517) · [英文论文](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/paper/moldavanskii-11-63.pdf) · [中文证明](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/docs/proof.zh.md) · [Lean 推导与所列经典前提](https://github.com/SRestia/kourovka-11-63/blob/901e61f8a41cf0eacd4f364bdd4a3607f7ae5ed3/proof/Moldavanskii1163/Final.lean)
+
+### [Kourovka 9.71 · Fomin 的双传递群问题](https://github.com/SRestia/kourovka-9-71)
+
+66 · 4-low　·　100%
+
+构造可数无限双传递群，其点稳定子局部可解，而该群在任意域上的有限维表示都平凡。
+
+[英文论文](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/paper/fomin-9-71.pdf) · [中文证明](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-9-71/blob/57078f9c207ccc1006441c43d3a6790d6e52f82c/proof/Fomin971/Final.lean)
+
+### [22 阶极大正交拉丁方对 2-maxMOLS(22)](../problems/claude-round10/mols22-maxpair/)
+
+64 · 4-low　·　100%，无 Lean
+
+Danziger–Wanless–Webb 2011 定理 1.1 留下的最小例外阶。给出一对 22 阶正交拉丁方，并证明没有拉丁方同时与两者正交。
+
+[公开仓库](https://github.com/SRestia/maximal-mols-22) · [英文论文](https://github.com/SRestia/maximal-mols-22/blob/543ca2a0f8036f30a63227554eaf0dfba552e115/paper/maximal-mols-22.pdf) · [证明](../problems/claude-round10/mols22-maxpair/proof.md) · [显式方阵](../problems/claude-round10/mols22-maxpair/FOUND_pair.txt) · 无精确覆盖与清单完备性两段证书均经 drat-trim 检查（[报告](../problems/claude-round10/mols22-maxpair/complete/report.md)） · [GPT 终审](../problems/claude-round10/mols22-maxpair/GPT回答_MOLS-22_终审.md) · [终审前重查](../problems/claude-round10/mols22-maxpair/终审前重查-2026-12-06.md)
+
+## 第三层
+
+### [孙智伟猜想 4.8(i) · 错排积和同余](https://github.com/SRestia/sun-permanent-4-8-i)
+
+60 · 3-high（GPT 另评 48 与 74）　·　100%，带文献前提
+
+对每个奇素数，无符号错排积和模 p 等于 $1-2(-1)^{(p-1)/2}$；并给出带不动点权的多项式公式。
+
+[英文论文](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/paper/sun-4-8-i.pdf) · [中文证明](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/docs/proof.zh.md) · [Lean 推导（两条显式文献前提）](https://github.com/SRestia/sun-permanent-4-8-i/blob/223d2be420354ad9c32d5d49b8c68cc6e2ba553a/Sun48.lean)
+
+### [Chen–Lin 的路径翻转阈值问题 6.2](https://github.com/SRestia/chen-lin-flip-threshold)
+
+58 · 3-high（校准点）　·　100%，原作者在先
+
+Chen 和 Lin 求得精确下极限 $(1-4/\pi^2)/2$ 时已完成自己的 Lean 证明。本项目在不知情时独立得到同一结论，并自行编写了另一份 Lean 证明。
+
+[原作者的公开稿](https://github.com/mathsch1997/Mathematics-proofs-leans/commit/1ecbe948292030678eedc4f56d781ca6c966455e) · [独立证明与核验记录](../problems/research-portfolio/proof-examples.md)
+
+### [Kourovka 8.23 · Kovács 的二面体群问题](https://github.com/SRestia/kourovka-8-23)
+
+58 · 3-high　·　100%
+
+给出两个二生成无限可解群。它们的直积有一个子群满射到 18 阶二面体群，两个因子中都没有这样的子群。
+
+[预印本](https://doi.org/10.5281/zenodo.24828141) · [中文构造与证明](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/docs/proof.zh.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-8-23/blob/5b4fd6bd726fedfb18f11dc89cdc80ac91dd9606/proof/KovacsFinal.lean)
+
+### [Kourovka 18.105 · Wilson 的形式幂级数理想问题](https://github.com/SRestia/kourovka-18-105)
+
+55 · 3-high　·　100%
+
+对每个素数 $p$，在 $\mathbf F_p$ 上可数变量的全系数形式幂级数环中，零常数项理想 $I$ 含有真子理想 $U$，满足 $U+I^2=I$。
+
+[预印本](https://doi.org/10.5281/zenodo.24828360) · [有限代入证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/proof.zh.md) · [分次坐标证明](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/docs/graded-proof.md) · [原题 Lean 定理](https://github.com/SRestia/kourovka-18-105/blob/edd068d4bad91caf46316ddf6d4b26770fcf3e23/proof/WilsonFinal.lean)
+
+### [孙智伟猜想 5.1(ii)、(iii) · 截断 Jacobi 符号行列式](https://github.com/SRestia/sun-jacobi-determinant-5-1)
+
+55 · 3-high　·　100%
+
+当 n ≡ 3 (mod 4) 时，φ(n)/2 整除行列式；当 n ≡ 3 (mod 8) 时，商是整数平方。第 (i) 问由 Li–Yan 证明。
+
+[英文论文](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/paper/sun-5-1.pdf) · [中文证明](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/docs/proof.zh.md) · [原题两问的 Lean 定理](https://github.com/SRestia/sun-jacobi-determinant-5-1/blob/65933eee3819606451c2cd0d1be0cd5bac5fc32f/Sun51.lean)
+
+### [Elizalde 的 Dyck 路径对称度猜想 6.2](../problems/arxiv-2002.12874/)
+
+52 · 3-medium（校准点）　·　100%
+
+据已核查的来源，这是原题两项结论的首个公开记录的完整形式化证明。生成函数满足五阶、系数次数至多 27 的微分方程，并且在 ℚ(s,z) 上不代数。
+
+[完整 Lean 定理](../problems/arxiv-2002.12874/ElizaldeSolution.lean)、[内核复算说明](../problems/arxiv-2002.12874/lean-check.md)、[最低阶的独立区间证明](../problems/arxiv-2002.12874/minimal-order.md)

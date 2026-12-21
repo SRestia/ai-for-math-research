@@ -1,6 +1,6 @@
 # 研究目标
 
-目前最想给收藏册添的是一道 **6-medium** 的题。希望能完整解出原题，也能有充分的依据说，这是我们最先做出来的。
+2026 年 12 月 21 日，[二维格点 O(3) 模型的精确低温质量渐近](https://github.com/SRestia/o3-lattice-mass)成为收藏册里第一道 **6-medium**。接下来我仍想在第六层找到能完整回答、独立贡献也能说清楚的问题。
 
 选题时，6-low 和 6-high 也照常尝试。哪道题先有了实质突破，就先做哪道。两道题解出的希望差不多时，优先选难度更高的那道。
 
@@ -12,7 +12,7 @@
 - [蜂窝格自避游走端距](https://github.com/SRestia/honeycomb-endpoint)。此前的结果允许有例外长度，我们把结论推广到了全部长度。截至 2026 年 12 月 17 日发布前，三家独立检索均未发现更早的全长度解答。证明依赖 OpenAI 尚未经同行评审的 Uniform 预印本定理 1.1，具体依赖和补证见[核验记录](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md)。
 - [二维格点 O(3) 模型的精确低温质量渐近](https://github.com/SRestia/o3-lattice-mass)（6-medium，110）。1990 年 Hasenfratz–Maggiore–Niedermayer 预言了常数，CEPS 1994 写出格点归一化；此前 OpenAI 只对 O(4) 证明了精确渐近。我们证明了 O(3) 原格点自旋的指数质量前因子，相对误差趋零。2026 年 12 月 21 日发布前三家独立查新均未见在先证明。证明依赖 OpenAI 尚未经同行评审的 O3、Pole、Sharp 预印本中的结果，见[核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)。这是收藏册里第一道 6-medium。
 
-[已完成的证明](README.md#已完成的证明)记录完整答案与归属。[待外审的替代证明](README.md#待外审的替代证明)和[推进中的题目](README.md#推进中的题目)单列。收藏册的总数和首解数分开看。
+[已完成的证明](README.md#已完成的证明)记录完整答案与归属。[待外审的替代证明](docs/archive.md#待外审的替代证明)和[推进中的题目](docs/archive.md#推进中的题目)单列。收藏册的总数和首解数分开看。
 
 ## 为什么换方法
 
