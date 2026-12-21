@@ -6,28 +6,40 @@
 
 **已收录 18 道**　·　第六层 4 道　·　第五层 3 道　·　第四层 5 道　·　第三层 6 道
 
-[代表性证明](#已完成的证明) · [全部证明与核验记录](docs/results.md) · [研究方法](#研究方法的演变) · [研究档案](#研究档案)
+[研究方法](#研究方法的演变) · [代表性证明](#已完成的证明) · [全部证明与核验记录](docs/results.md) · [研究档案](#研究档案)
+
+## 研究方法的演变
+
+**[v1 · 独立核验](docs/ai-for-math-pipeline.png)**　最初几道题的难点在于判断计算有没有遗漏。做 22 阶拉丁方时，三套程序找到了相同的 3,196 条公共横截线。我们又把“清单之外还有没有”分成 968 个分支，逐一检查[完备性证书](problems/claude-round10/mols22-maxpair/complete/report.md)。从这一阶段起，写证明和检查证明分开进行。
+
+**[v2 · 集中解决关键步骤](docs/ai-for-math-pipeline-v2.md)**　到了第五层，一条局部结论可能很难证明，却对回答原题帮助有限。我们先写出从已有定理通向完整结论所缺的步骤，再集中处理其中决定成败的一步。LPW 问题 4 的逆向推导后来也用在了 cutoff 猜想上。
+
+**[v3-anti-layer6 · 并行探索](docs/v3-anti-layer6.md)**　第六层很难在动笔前判断哪道题有机会。我们先查在先工作和可独立贡献的部分，再让多道题各自获得一小时的探索时间。由未参与推导的模型评估实际进展，决定哪些值得继续。完整候选另交独立核验，最后核对证明范围与归属。
+
+[![图书馆里共同研究几何手稿的 GPT 与 Claude。点击查看 v3 完整框架图。](docs/layer6-library.png)](docs/v3-anti-layer6-full.svg)
+
+[研究目标](GOAL.md) · [三版流程图](docs/README.md) · [v3 分工与交接](docs/v3-coordination.md) · [周记录](docs/weekly/README.md)
 
 ## 难度尺子与进度刻度
 
 满分 120 分，分为六层。按原题解决前的历史难度估分，后来的新工具和解题用时不影响分数。估计误差约 ±10 分，经典参照仅作示意。
 
-| 档位 | 分数 | 收藏册 | 经典参照 |
-|:---|:---|:---|:---|
-| 6-high | 114–120 | — | 黎曼猜想 |
-| **6-medium** | 108–113 | **[二维格点 O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass)（110）** | 费马大定理 |
-| **6-low** | 101–107 | [三维 Heisenberg 铁磁体磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)（104.7）<br>[Rayleigh 夹持板](https://github.com/SRestia/rayleigh-clamped-plate)（103）<br>[蜂窝格自避游走端距指数](https://github.com/SRestia/honeycomb-endpoint)（102.7） | Mordell 猜想 |
-| 5-high | 94–100 | [Pólya–Szegő 屈曲](https://github.com/SRestia/polya-szego-buckling)（97）<br>[Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)（94） | 有界素数间隔 |
-| 5-medium | 88–93 | — | 四色定理 |
-| 5-low | 81–87 | [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)（86） | 敏感度猜想 |
-| 4-high | 74–80 | [Ball 弧界表](https://github.com/SRestia/ball-m9-pg2-11)（76） | 10 阶射影平面不存在 |
-| 4-medium | 68–73 | [Kourovka 17.78](problems/claude-round10/kourovka-17-78/proof.md)（72） | R(4, 5) = 25 |
-| 4-low | 61–67 | [Kourovka 11.63](https://github.com/SRestia/kourovka-11-63)（66）、[Kourovka 9.71](https://github.com/SRestia/kourovka-9-71)（66）<br>[22 阶极大正交拉丁方对](problems/claude-round10/mols22-maxpair/proof.md)（64） | 36 军官问题 |
-| 3-high | 54–60 | [孙智伟 4.8(i)](https://github.com/SRestia/sun-permanent-4-8-i)（60）、[Chen–Lin 6.2](https://github.com/SRestia/chen-lin-flip-threshold)（58）<br>[Kourovka 8.23](https://github.com/SRestia/kourovka-8-23)（58）、[Kourovka 18.105](https://github.com/SRestia/kourovka-18-105)（55）<br>[孙智伟 5.1(ii)(iii)](https://github.com/SRestia/sun-jacobi-determinant-5-1)（55） | 专业问题集中的猜想 |
-| 3-medium | 48–53 | [Elizalde 6.2](problems/arxiv-2002.12874/)（52） | 期刊问题栏难题 |
-| 3-low | 41–47 | — | 论文末尾的小问题 |
-| 2 | 21–40 | — | 竞赛题 |
-| 1 | 1–20 | — | 课程习题 |
+| 档位 | 分数 | 大致投入 | 收藏册 | 经典参照 |
+|:---|:---|:---|:---|:---|
+| 6-high | 114–120 | 千禧年难题级 | — | 黎曼猜想 |
+| **6-medium** | 108–113 | 百年级难题，一代人的里程碑 | **[二维格点 O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass)（110）** | 费马大定理 |
+| **6-low** | 101–107 | 半个世纪以上的中心问题 | [三维 Heisenberg 铁磁体磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)（104.7）<br>[Rayleigh 夹持板](https://github.com/SRestia/rayleigh-clamped-plate)（103）<br>[蜂窝格自避游走端距指数](https://github.com/SRestia/honeycomb-endpoint)（102.7） | Mordell 猜想 |
+| 5-high | 94–100 | 几十年核心猜想的突破 | [Pólya–Szegő 屈曲](https://github.com/SRestia/polya-szego-buckling)（97）<br>[Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)（94） | 有界素数间隔 |
+| 5-medium | 88–93 | 几十年名题 | — | 四色定理 |
+| 5-low | 81–87 | 开放多年，顶尖团队突破 | [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)（86） | 敏感度猜想 |
+| 4-high | 74–80 | 专家多年，或超大规模计算 | [Ball 弧界表](https://github.com/SRestia/ball-m9-pg2-11)（76） | 10 阶射影平面不存在 |
+| 4-medium | 68–73 | 专家一到几年，或大规模计算 | [Kourovka 17.78](problems/claude-round10/kourovka-17-78/proof.md)（72） | R(4, 5) = 25 |
+| 4-low | 61–67 | 专家几个月到一年 | [Kourovka 11.63](https://github.com/SRestia/kourovka-11-63)（66）、[Kourovka 9.71](https://github.com/SRestia/kourovka-9-71)（66）<br>[22 阶极大正交拉丁方对](problems/claude-round10/mols22-maxpair/proof.md)（64） | 36 军官问题 |
+| 3-high | 54–60 | 专家几个月 | [孙智伟 4.8(i)](https://github.com/SRestia/sun-permanent-4-8-i)（60）、[Chen–Lin 6.2](https://github.com/SRestia/chen-lin-flip-threshold)（58）<br>[Kourovka 8.23](https://github.com/SRestia/kourovka-8-23)（58）、[Kourovka 18.105](https://github.com/SRestia/kourovka-18-105)（55）<br>[孙智伟 5.1(ii)(iii)](https://github.com/SRestia/sun-jacobi-determinant-5-1)（55） | 专业问题集中的猜想 |
+| 3-medium | 48–53 | 强博士生几周到几个月 | [Elizalde 6.2](problems/arxiv-2002.12874/)（52） | 期刊问题栏难题 |
+| 3-low | 41–47 | 强博士生几周 | — | 论文末尾的小问题 |
+| 2 | 21–40 | 竞赛高手几小时到几天 | — | 竞赛题 |
+| 1 | 1–20 | 课程习题 | — | 教科书习题 |
 
 **收录口径**　有评分、完整回答所列问题并通过内部验收。18 道中包括独立重新发现，优先权逐题注明。项目验收不等同于外部同行评审。
 
@@ -70,18 +82,6 @@
 ### 第三、四层
 
 [第四层的 5 道题](docs/results.md#第四层)包括把十一阶射影平面中 9-弧的最大点数确定为 **89**，以及构造一对 **22 阶**正交拉丁方并证明无法再加入第三个。[第三层的 6 道题](docs/results.md#第三层)涉及组合计数、群论、环论与数论。其中 Chen–Lin 6.2 的原作者已先得到答案和 Lean 证明，我们独立得到了同一结果。
-
-## 研究方法的演变
-
-**[v1 · 独立核验](docs/ai-for-math-pipeline.png)**　最初几道题的难点在于判断计算有没有遗漏。做 22 阶拉丁方时，三套程序找到了相同的 3,196 条公共横截线。我们又把“清单之外还有没有”分成 968 个分支，逐一检查[完备性证书](problems/claude-round10/mols22-maxpair/complete/report.md)。从这一阶段起，写证明和检查证明分开进行。
-
-**[v2 · 集中解决关键步骤](docs/ai-for-math-pipeline-v2.md)**　到了第五层，一条局部结论可能很难证明，却对回答原题帮助有限。我们先写出从已有定理通向完整结论所缺的步骤，再集中处理其中决定成败的一步。LPW 问题 4 的逆向推导后来也用在了 cutoff 猜想上。
-
-**[v3-anti-layer6 · 并行探索](docs/v3-anti-layer6.md)**　第六层很难在动笔前判断哪道题有机会。我们先查在先工作和可独立贡献的部分，再让多道题各自获得一小时的探索时间。由未参与推导的模型评估实际进展，决定哪些值得继续。完整候选另交独立核验，最后核对证明范围与归属。
-
-[![图书馆里共同研究几何手稿的 GPT 与 Claude。点击查看 v3 完整框架图。](docs/layer6-library.png)](docs/v3-anti-layer6-full.svg)
-
-[研究目标](GOAL.md) · [三版流程图](docs/README.md) · [v3 分工与交接](docs/v3-coordination.md) · [周记录](docs/weekly/README.md)
 
 ## 研究档案
 
