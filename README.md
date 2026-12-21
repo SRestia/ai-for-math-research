@@ -4,7 +4,7 @@
 
 我把完整解答编成一份「收藏册」。每道题都尽量写清前人走到了哪里，我们补上了哪一步。
 
-**已收录 17 道**　·　第六层 3 道　·　第五层 3 道　·　第四层 5 道　·　第三层 6 道
+**已收录 18 道**　·　第六层 4 道　·　第五层 3 道　·　第四层 5 道　·　第三层 6 道
 
 [代表性证明](#已完成的证明) · [全部证明与核验记录](docs/results.md) · [研究方法](#研究方法的演变) · [研究档案](#研究档案)
 
@@ -16,7 +16,7 @@
 |:---|:---|:---|:---|
 | 6-high | 114–120 | — | 黎曼猜想 |
 | **6-medium** | 108–113 | **[二维格点 O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass)（110）** | 费马大定理 |
-| **6-low** | 101–107 | [Rayleigh 夹持板](https://github.com/SRestia/rayleigh-clamped-plate)（103）<br>[蜂窝格自避游走端距指数](https://github.com/SRestia/honeycomb-endpoint)（102.7） | Mordell 猜想 |
+| **6-low** | 101–107 | [三维 Heisenberg 铁磁体磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)（104.7）<br>[Rayleigh 夹持板](https://github.com/SRestia/rayleigh-clamped-plate)（103）<br>[蜂窝格自避游走端距指数](https://github.com/SRestia/honeycomb-endpoint)（102.7） | Mordell 猜想 |
 | 5-high | 94–100 | [Pólya–Szegő 屈曲](https://github.com/SRestia/polya-szego-buckling)（97）<br>[Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)（94） | 有界素数间隔 |
 | 5-medium | 88–93 | — | 四色定理 |
 | 5-low | 81–87 | [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)（86） | 敏感度猜想 |
@@ -29,9 +29,9 @@
 | 2 | 21–40 | — | 竞赛题 |
 | 1 | 1–20 | — | 课程习题 |
 
-**收录口径**　有评分、完整回答所列问题并通过内部验收。17 道中包括独立重新发现，优先权逐题注明。项目验收不等同于外部同行评审。
+**收录口径**　有评分、完整回答所列问题并通过内部验收。18 道中包括独立重新发现，优先权逐题注明。项目验收不等同于外部同行评审。
 
-**形式化**　6 道有完整 Lean 证明，2 道的 Lean 证明带显式前提，9 道未形式化。
+**形式化**　6 道有完整 Lean 证明，2 道的 Lean 证明带显式前提，10 道未形式化。
 
 [完整分档与进度标准](problems/claude-round10/solved-table.md#三难度尺子) · [逐题查看 Lean 覆盖与发表状态](problems/claude-round10/solved-table.md)
 
@@ -43,11 +43,15 @@
 
 指数质量衡量相隔很远的自旋之间的相关性衰减得有多快。1990 年，Hasenfratz、Maggiore 和 Niedermayer 预言了质量公式中的常数。我们在原格点模型上推导出低温下轴向指数质量的完整首项，确定了前因子，相对误差趋于零。证明引用了 OpenAI 的 O3、Pole 和 Sharp 三份未经同行评审的预印本。
 
+**三维量子 Heisenberg 铁磁体 · 磁化的 Dyson T⁴ 项**　[论文](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/paper/heisenberg-dyson-t4.pdf) · [核验](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25503021)
+
+低温下，三维铁磁体的磁化偏离饱和值，首项是 Bloch 的 T^{3/2} 律，由互不相干的自旋波给出。1956 年 Dyson 预言，自旋波之间的相互作用最早在 **T⁴** 阶才影响磁化，并算出了系数。我们对简单立方晶格、每个固定自旋证明了这一项：扣除完整的晶格自由磁振子密度后，余下部分除以 T⁴ 的极限正是 Dyson 系数，余项为 o(T⁴)。证明的正文引用 OpenAI 两份未经同行评审的预印本（P、O），附录另给出不依赖 P 定理的钉扎输入证明。
+
 **蜂窝格自避游走 · 全部长度的 3/4 指数**　[论文](https://github.com/SRestia/honeycomb-endpoint/blob/main/endpoint.pdf) · [核验](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25332946)
 
 从蜂窝格上所有起点固定、走 n 步且不重复经过顶点的路径中等概率选一条，起点和终点的典型距离随 n 的 **3/4 次幂**增长（指数意义下）。此前的证明允许排除密度为零的一组长度，其中可能有无穷多个例外。我们把结论推广到全部长度，并得到各阶正矩的指数。证明依赖 OpenAI 未经同行评审的 Uniform 预印本定理 1.1。
 
-这两份稿件各自发布前的独立检索均未发现更早的同范围证明。查新范围和外部依赖见各自的核验记录。
+这三份稿件各自发布前的独立检索均未发现更早的同范围证明。查新范围和外部依赖见各自的核验记录。
 
 **Rayleigh 夹持板猜想 · 全维比较与等号条件**　[论文](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rayleigh.pdf) · [核验](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25223605)
 

@@ -22,6 +22,18 @@
 
 [论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文正文](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main-en.md) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25465303) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
 
+### [三维量子 Heisenberg 铁磁体 · 磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)
+
+104.7 · 6-low　·　100%，依赖未评审预印本，无 Lean
+
+简单立方最近邻量子 Heisenberg 铁磁体，每条边计一次，固定自旋 S。先取热力学极限，再取零场右导数定义自发磁化 m_S(T)，最后降温。扣除精确晶格色散的完整理想磁振子密度 ρ_free 后，lim [S−m_S(T)−ρ_free]/T⁴ = 3ζ(3/2)ζ(5/2)/(512π³S⁵)·(1+α/(3S)+4Γ/(3(2S−Γ)))，α、Γ 为格点 Green 函数常数（S=1/2 时括号 1.6473926582…）。这是 Dyson 1956 预言的首个自旋波相互作用项；系数与按 Dyson 散射方程保留格点积分精确求解所得相同，Dyson 文中的 1.68 来自舍入输入。
+
+外部输入是 OpenAI 的 P（自发磁化，2026-09-24）与 O（Bloch 定律首个格点修正，2026-10-05）中列明的命题，均未经同行评审；附录 A 与 §2.4a 另证 P 的钉扎输入，两条路线互不依赖。
+
+证明由 GPT 写成。GPT 与 Claude 各自独立终审：GPT 判通过，Claude 判小修可通过；GPT 按 Claude 的 11 组小修修订，Claude 轻度核对后发布。发布前 GPT、Claude 两家查新未见在先严格证明；Goel（2026-12-17）明列 T⁴ 磁化项为开放问题。稿件为中文。
+
+[论文 PDF](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/paper/heisenberg-dyson-t4.pdf) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25503021) · [核验记录](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/verification/README.md)
+
 ### [Rayleigh 夹持板猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/rayleigh-clamped-plate)
 
 103 · 6-low　·　100%，无 Lean

@@ -1,6 +1,6 @@
 # 已完成题目总表与难度尺子
 
-截至 2026 年 12 月 21 日，[收藏册](../../README.md)收录 17 道有评分、通过项目验收的题目。前 11 道于 12 月 6 日前后完成，第 12–17 行为此后补入的第五、六层结果。项目 100% 指内部验收通过。外部同行评审、形式化覆盖和优先权各自单列。
+截至 2026 年 12 月 22 日，[收藏册](../../README.md)收录 18 道有评分、通过项目验收的题目。前 11 道于 12 月 6 日前后完成，第 12–18 行为此后补入的第五、六层结果。项目 100% 指内部验收通过。外部同行评审、形式化覆盖和优先权各自单列。
 
 ## 一、已完成（项目 100%）
 
@@ -23,6 +23,7 @@
 | 15 | [Rayleigh 夹持板猜想](https://github.com/SRestia/rayleigh-clamped-plate) | 谱几何 | 103 · 6-low | 全维体积比较与等号刻画；n≥6 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223605 |
 | 16 | [蜂窝格自避游走端距](https://github.com/SRestia/honeycomb-endpoint)：全部长度的 3/4 指数 | 概率 / 统计物理 | 102.7 · 6-low | 对每个 n 有 n^{3/4±γ}，各阶矩 n^{3p/4+o(1)}；依赖 OpenAI 未评审预印本 Uniform Thm 1.1（我方两家逐节核验） | 没有 | GitHub + Zenodo 10.5281/zenodo.25332946 |
 | 17 | [二维格点 O(3) 模型](https://github.com/SRestia/o3-lattice-mass) | 数学物理 | 110 · 6-medium | 原格点轴向自旋相关的指数质量，给出低温渐近首项与精确前因子。依赖 OpenAI 未经同行评审的 O3、Pole、Sharp 预印本 | 没有 | [GitHub](https://github.com/SRestia/o3-lattice-mass) · [Zenodo](https://doi.org/10.5281/zenodo.25465303) |
+| 18 | [三维量子 Heisenberg 铁磁体](https://github.com/SRestia/heisenberg-dyson-t4)：磁化的 Dyson T⁴ 项 | 数学物理 | 104.7 · 6-low | 简单立方、每个固定自旋，S−m_S(T)−ρ_free 除以 T⁴ 的极限等于 Dyson（1956）未舍入的相互作用系数。正文依赖 OpenAI 未经同行评审的 P、O 预印本，附录另证钉扎输入 | 没有 | [GitHub](https://github.com/SRestia/heisenberg-dyson-t4) · [Zenodo](https://doi.org/10.5281/zenodo.25503021) |
 
 ## 二、其他记录
 
