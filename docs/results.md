@@ -22,6 +22,30 @@
 
 [论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文正文](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main-en.md) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25465303) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
 
+### [三维稀薄玻色气体 · 固定密度下的基态凝聚（B13）](https://github.com/SRestia/bose-condensation-singular-potentials)
+
+109.3 · 6-medium　·　100%，无 Lean
+
+三维周期盒中 N 个玻色子，两体势 v 非负、径向、有限程，散射长度 a>0。v 可以不可积，可以含硬核，也可以是硬核外加非零尾。对每个固定的 v，存在 ε₀、c₀>0，使得当 0<ρa³<ε₀、N,L→∞、N/L³→ρ 时，任意玻色基态的常数轨道占据比下极限不小于 c₀，因此单体密度矩阵的最大本征值至少为常数乘 N。这回答了 [Open Quantum Problems B13](https://openquantumproblems.com/p/B13) 的现行题面。
+
+此前 OpenAI 的两份预印本处理了硬球（2026-09-24）和有界势（2026-09-27）。本稿沿用其路径空间方法，用到的各步重新证明，不以两篇的凝聚定理为前提。新增部分是一般奇异势的强制性估计、浴内仍有奇异相互作用时的相位控制，以及允许两体权取值于 [0,1] 的比较。不包括凝聚比的极限存在、定量耗竭、正温和非径向势。
+
+Claude（Opus 5.6）写出原证明，GPT 独立终审通过并写出修订稿。发布前 GPT、Claude、Gemini 三家查新均未见覆盖全部势类的在先证明。评分为三家均值（GPT 109、Claude 108、Gemini 111）。稿件为中文，附英文摘要。
+
+[论文 PDF](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/paper/bose-condensation-singular-potentials.pdf) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25513180) · [核验记录](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/verification/README.md)
+
+### [三维拟正则映射 · 锐高阶可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)
+
+105 · 6-low　·　100%，无 Lean
+
+设 f∈W^{1,3}_loc 几乎处处满足 |Df|³ ≤ K det Df（算子范数）。对每个 p<3K/(K−1) 有 f∈W^{1,p}_loc，不要求单射。指数最优，端点一般不成立。这是 [arXiv:2210.14141](https://arxiv.org/abs/2210.14141) 式 (1.6) 所列外伸缩猜想的三维情形，二维由 Astala 于 1994 年证明。
+
+方法把 [arXiv:2609.28311](https://arxiv.org/abs/2609.28311) 的二维 L² 投影推广到三个分量同时投影，并与余子式配对。不包括 Gehring 1973 年按最大伸缩表述的指数、Martin 综述中低于 3 的初始指数，以及四维以上。
+
+Claude（Opus 5.6）找到路线并写出原证明，GPT 独立终审通过并写出修订稿，关键矩阵引理的恒等式另有符号验算。发布前三家查新均未见在先证明。105 是筛选分。稿件为中文，附英文摘要。
+
+[论文 PDF](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/paper/quasiregular-sharp-integrability-3d.pdf) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25513162) · [核验记录](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/verification/README.md)
+
 ### [三维量子 Heisenberg 铁磁体 · 磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)
 
 104.7 · 6-low　·　100%，依赖未评审预印本，无 Lean
@@ -61,6 +85,20 @@ v1 由 GPT-6.3 从球上模态重建非线性能量，1–1500 维用 Arb 逐维
 [英文论文](https://github.com/SRestia/honeycomb-endpoint/blob/main/endpoint.pdf) · [附录 A：对依赖的补写](https://github.com/SRestia/honeycomb-endpoint/blob/main/appA.tex) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25332946) · [核验记录](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md)
 
 ## 第五层
+
+### [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)
+
+90 · 5-medium　·　100%，计算机辅助，无 Lean
+
+任意平移中心集下，四面体的最大堆积密度为 18/49，立方八面体为 45/49，两者均由格堆积达到。对应宗传明 2012 年的猜想（[arXiv:1208.0420](https://arxiv.org/abs/1208.0420)）。2018 年 Conjecture A 的正八面体一项（18/19）、允许转动的堆积和最优结构的唯一性不在范围内。
+
+证明给出一个紧支撑函数，由三次 B 样条平移组成，按对称性计有 420 个有理系数，使 Cohn–Elkies 线性规划界取等。两项符号条件由两个精确整数程序验证。此前最强上界是 Houlberg 2026-12-21 的 0.367565074 与 0.918912684。
+
+Claude（Opus 5.6）找到函数与证书并写出原证明，GPT 独立终审，把原稿中依赖浮点估计的两处检查换成精确程序，并写出修订稿，Claude 在发布前重跑通过。三家查新均未见在先的精确结果。
+
+评分取三家均值（GPT 102、Claude 86、Gemini 83），分歧较大。题库原先只有 GPT 一家的 102 分，标为 6-low，补齐后归入 5-medium。
+
+[论文 PDF](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/paper/translative-tetrahedron-packing.pdf) · [证书与验证程序](https://github.com/SRestia/translative-tetrahedron-packing/tree/main/certificate) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25513164) · [核验记录](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/verification/README.md)
 
 ### [Pólya–Szegő 屈曲猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/polya-szego-buckling)
 

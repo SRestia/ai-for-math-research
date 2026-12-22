@@ -1,6 +1,6 @@
 # 已完成题目总表与难度尺子
 
-截至 2026 年 12 月 22 日，[收藏册](../../README.md)收录 18 道有评分、通过项目验收的题目。前 11 道于 12 月 6 日前后完成，第 12–18 行为此后补入的第五、六层结果。项目 100% 指内部验收通过。外部同行评审、形式化覆盖和优先权各自单列。
+截至 2026 年 12 月 22 日，[收藏册](../../README.md)收录 21 道有评分、通过项目验收的题目。前 11 道于 12 月 6 日前后完成，第 12–21 行为此后补入的第五、六层结果。项目 100% 指内部验收通过。外部同行评审、形式化覆盖和优先权各自单列。
 
 ## 一、已完成（项目 100%）
 
@@ -24,6 +24,9 @@
 | 16 | [蜂窝格自避游走端距](https://github.com/SRestia/honeycomb-endpoint)：全部长度的 3/4 指数 | 概率 / 统计物理 | 102.7 · 6-low | 对每个 n 有 n^{3/4±γ}，各阶矩 n^{3p/4+o(1)}；依赖 OpenAI 未评审预印本 Uniform Thm 1.1（我方两家逐节核验） | 没有 | GitHub + Zenodo 10.5281/zenodo.25332946 |
 | 17 | [二维格点 O(3) 模型](https://github.com/SRestia/o3-lattice-mass) | 数学物理 | 110 · 6-medium | 原格点轴向自旋相关的指数质量，给出低温渐近首项与精确前因子。依赖 OpenAI 未经同行评审的 O3、Pole、Sharp 预印本 | 没有 | [GitHub](https://github.com/SRestia/o3-lattice-mass) · [Zenodo](https://doi.org/10.5281/zenodo.25465303) |
 | 18 | [三维量子 Heisenberg 铁磁体](https://github.com/SRestia/heisenberg-dyson-t4)：磁化的 Dyson T⁴ 项 | 数学物理 | 104.7 · 6-low | 简单立方、每个固定自旋，S−m_S(T)−ρ_free 除以 T⁴ 的极限等于 Dyson（1956）未舍入的相互作用系数。正文依赖 OpenAI 未经同行评审的 P、O 预印本，附录另证钉扎输入 | 没有 | [GitHub](https://github.com/SRestia/heisenberg-dyson-t4) · [Zenodo](https://doi.org/10.5281/zenodo.25503021) |
+| 19 | [三维拟正则映射](https://github.com/SRestia/quasiregular-sharp-integrability-3d)：锐高阶可积指数 | 几何函数论 / 偏微分方程 | 105 · 6-low | f∈W^{1,3}_loc 且外伸缩不超过 K 时，对每个 p<3K/(K−1) 有 f∈W^{1,p}_loc，指数最优。方法承自 arXiv:2609.28311 | 没有 | [GitHub](https://github.com/SRestia/quasiregular-sharp-integrability-3d) · [Zenodo](https://doi.org/10.5281/zenodo.25513162) |
+| 20 | [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing) | 离散几何 | 90 · 5-medium（GPT 102、Claude 86、Gemini 83） | 任意平移堆积的最大密度为 18/49 与 45/49。420 个有理系数的证书，两个精确整数程序验证 | 没有 | [GitHub](https://github.com/SRestia/translative-tetrahedron-packing) · [Zenodo](https://doi.org/10.5281/zenodo.25513164) |
+| 21 | [三维稀薄玻色气体](https://github.com/SRestia/bose-condensation-singular-potentials)：固定密度基态凝聚（B13） | 数学物理 | 109.3 · 6-medium | 对全部非负径向有限程势（含不可积奇异势、硬核加尾），稀薄时凝聚比有正下界。方法承自 OpenAI 两份未经同行评审的预印本，各步重证 | 没有 | [GitHub](https://github.com/SRestia/bose-condensation-singular-potentials) · [Zenodo](https://doi.org/10.5281/zenodo.25513180) |
 
 ## 二、其他记录
 
