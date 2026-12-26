@@ -20,7 +20,7 @@
 
 发布前 Claude、Astra、Neon 三家背靠背查新，均未见在先工作。附录为中文，正文有英文版。
 
-[论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文正文](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main-en.md) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25465303) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
+[论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文稿（Markdown）](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main.md) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665905) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
 
 ### [三维稀薄玻色气体 · 固定密度下的基态凝聚（B13）](https://github.com/SRestia/bose-condensation-singular-potentials)
 
@@ -32,7 +32,7 @@
 
 Claude（Opus 5.6）写出原证明，GPT 独立终审通过并写出修订稿。发布前 GPT、Claude、Gemini 三家查新均未见覆盖全部势类的在先证明。评分为三家均值（GPT 109、Claude 108、Gemini 111）。稿件为中文，附英文摘要。
 
-[论文 PDF](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/paper/bose-condensation-singular-potentials.pdf) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25513180) · [核验记录](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/verification/README.md)
+[论文 PDF](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/paper/bose-condensation-singular-potentials.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665909) · [核验记录](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/verification/README.md)
 
 ### [三维拟正则映射 · 锐高阶可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)
 
@@ -44,7 +44,7 @@ Claude（Opus 5.6）写出原证明，GPT 独立终审通过并写出修订稿�
 
 Claude（Opus 5.6）找到路线并写出原证明，GPT 独立终审通过并写出修订稿，关键矩阵引理的恒等式另有符号验算。发布前三家查新均未见在先证明。105 是筛选分。稿件为中文，附英文摘要。
 
-[论文 PDF](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/paper/quasiregular-sharp-integrability-3d.pdf) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25513162) · [核验记录](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/verification/README.md)
+[论文 PDF](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/paper/quasiregular-sharp-integrability-3d.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665910) · [核验记录](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/verification/README.md)
 
 ### [三维量子 Heisenberg 铁磁体 · 磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)
 
@@ -56,7 +56,7 @@ Claude（Opus 5.6）找到路线并写出原证明，GPT 独立终审通过并�
 
 证明由 GPT 写成。GPT 与 Claude 各自独立终审：GPT 判通过，Claude 判小修可通过；GPT 按 Claude 的 11 组小修修订，Claude 轻度核对后发布。发布前 GPT、Claude 两家查新未见在先严格证明；Goel（2026-12-17）明列 T⁴ 磁化项为开放问题。稿件为中文。
 
-[论文 PDF](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/paper/heisenberg-dyson-t4.pdf) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25503021) · [核验记录](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/verification/README.md)
+[论文 PDF](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/paper/heisenberg-dyson-t4.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665908) · [核验记录](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/verification/README.md)
 
 ### [Rayleigh 夹持板猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/rayleigh-clamped-plate)
 
