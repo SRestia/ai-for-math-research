@@ -41,28 +41,45 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 截至 2026 年 12 月 30 日，**收藏册收录 21 道题**。第三层 6 道，第四、五、六层各 5 道。每道题通过项目内部审阅后计一次，包含独立重新发现。外部同行评审、优先权和证明依赖逐题注明。
 
-[逐题核验](docs/results.md)　·　[发表与形式化记录](problems/claude-round10/solved-table.md)　·　[研究目标](GOAL.md)
+[逐题核验](docs/results.md)　·　[用时记录](docs/archive.md#用时与开放时长)　·　[发表与形式化记录](problems/claude-round10/solved-table.md)　·　[研究目标](GOAL.md)
+
+用时按北京时间粗计。首稿指第一份候选证明，后续从交稿算到验收或首次公开，含审阅、补证和等待。早期只记了总用时的题，标为“合计”。
 
 <details>
 <summary><strong>Layer 6　·　5 道</strong>　O(3)、蜂窝格、玻色气体、铁磁体、拟正则映射</summary>
 
 **[二维正方格 O(3) 模型 · 精确低温质量渐近](https://github.com/SRestia/o3-lattice-mass)**　[论文](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [核验](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25665905)
 
+**12 月 20 日首稿，21 日公开**　·　首稿 40 分钟 · 后续 8 个半小时<br>
+GPT-6.3 主笔并两次重写，Claude Opus 5.5 三轮审阅。
+
 指数质量衡量相隔很远的自旋之间的相关性衰减得有多快。1990 年，Hasenfratz、Maggiore 和 Niedermayer 预言了质量公式中的常数。我们在原格点模型上推导出低温下轴向指数质量的完整首项，确定了前因子，相对误差趋于零。证明引用了 OpenAI 的 O3、Pole 和 Sharp 三份未经同行评审的预印本。
 
 **[蜂窝格自避游走 · 全部长度的 3/4 指数](https://github.com/SRestia/honeycomb-endpoint)**　[论文](https://github.com/SRestia/honeycomb-endpoint/blob/main/endpoint.pdf) · [核验](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25332946)
+
+**12 月 13–14 日条件稿，17 日公开**　·　首稿用时未记 · 17 日审读、补证和发布约 12 小时<br>
+GPT 写条件稿，Claude Opus 5.5 和 GPT-6.3 分别审读，补写了 10 处论证。
 
 从蜂窝格上所有起点固定、走 n 步且不重复经过顶点的路径中等概率选一条，起点和终点的典型距离随 n 的 **3/4 次幂**增长（指数意义下）。此前的证明允许排除密度为零的一组长度，其中可能有无穷多个例外。我们把结论推广到全部长度，并得到各阶正矩的指数。证明依赖 OpenAI 未经同行评审的 Uniform 预印本定理 1.1。
 
 **[三维稀薄玻色气体 · 固定密度下的基态凝聚（B13）](https://github.com/SRestia/bose-condensation-singular-potentials)**　[论文](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/paper/bose-condensation-singular-potentials.pdf) · [核验](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25665909)
 
+**12 月 22 日首稿并公开**　·　首稿不到 10 分钟 · 后续近 5 小时<br>
+Claude Opus 5.6 写出原证明，GPT-6.3 终审并修订。
+
 足够稀薄的玻色气体在绝对零度时，是否总有固定比例的粒子处在同一个量子态里？OpenAI 此前对硬球和有界势给出了肯定回答。我们沿用他们的方法，把结论推广到全部非负、径向、有限程的相互作用，包括不可积的奇异势和带尾巴的硬核，回答了开放量子问题集现行的 B13。证明给出凝聚比例的正下界，没有证明该比例收敛。所依方法来自两份未经同行评审的预印本，用到的各步都在文中重新证明。
 
 **[三维量子 Heisenberg 铁磁体 · 磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)**　[论文](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/paper/heisenberg-dyson-t4.pdf) · [核验](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25665908)
 
+**12 月 21 日首稿，22 日公开**　·　首稿 35 分钟 · 后续 14 个半小时<br>
+GPT-6.3 主笔，GPT 和 Claude Opus 5.5 独立终审，GPT 据此修订。
+
 低温下，三维铁磁体的磁化偏离饱和值，首项是 Bloch 的 T^{3/2} 律，由互不相干的自旋波给出。1956 年 Dyson 预言，自旋波之间的相互作用最早在 **T⁴** 阶才影响磁化，并算出了系数。我们对简单立方晶格、每个固定自旋证明了这一项：扣除完整的晶格自由磁振子密度后，余下部分除以 T⁴ 的极限正是 Dyson 系数，余项为 o(T⁴)。证明的正文引用 OpenAI 两份未经同行评审的预印本（P、O），附录另给出不依赖 P 定理的钉扎输入证明。
 
 **[三维拟正则映射 · 锐高阶可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)**　[论文](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/paper/quasiregular-sharp-integrability-3d.pdf) · [核验](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25665910)
+
+**12 月 22 日首稿并公开**　·　首稿不到 10 分钟 · 后续 6 个多小时<br>
+Claude Opus 5.6 写出原证明，GPT-6.3 终审并修订。
 
 若一个三维映射的外伸缩不超过 K，它的导数能有多高的可积性？我们证明对每个 **p < 3K/(K−1)** 都成立，这个上界不能再改进，也不要求映射是单射。二维情形由 Astala 在 1994 年证明，这里解决的是三维、从自然指数 3 出发的外伸缩猜想。Gehring 1973 年用最大伸缩表述的版本不在范围内。
 
@@ -75,17 +92,36 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 **Pólya–Szegő 屈曲猜想**　[论文与计算证书](https://github.com/SRestia/polya-szego-buckling) · [Zenodo](https://doi.org/10.5281/zenodo.25223647)
 
+**12 月 13 日完成体积比较**　·　首稿近 3 小时 · 复核和修正约 4 小时<br>
+GPT 主笔，Claude 指出符号错误并复核修正。14 日另补等号证明，未计入上述用时。
+
 等体积下，球使第一夹持屈曲载荷最小。证明覆盖 n ≥ 2，并给出等号条件。n ≥ 48 的结论由 [Dai–Sun–Zhang](https://arxiv.org/abs/2612.19973) 先完成，本项目记为独立重新发现。
 
-**传递图上的 Ising 模型**　[LPW 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive) · [Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)
+**[LPW 问题 4 · 传递图上 Ising 的弛豫与混合](https://github.com/SRestia/lpw-q4-ising-transitive)**
 
-在连通点传递图上，我们证明了弛豫时间为 O(n)、混合时间为 O(n log n) 和磁化率有界三者等价。第一篇的主要贡献是逆向推导。第二篇用到第一篇的结果，证明在有限点传递图上，零场铁磁 Ising 模型的热浴动力学若快速混合，便会在短时间窗口内从远离平衡过渡到接近平衡，即出现 cutoff。
+**12 月 10 日初版**　·　首稿 9 小时 · 后续约 1 个半小时至验收<br>
+Claude Fable 5.2 和 Opus 5.5 完成第一部分并整稿，GPT-6.2 攻下第二部分，Gemini 4 参与归约和审阅。
+
+在连通点传递图上，我们证明了弛豫时间为 O(n)、混合时间为 O(n log n) 和磁化率有界三者等价。主要贡献是从快速混合反推磁化率有界。12 月 11 日的修订去掉了初版对逆温度与度数乘积的额外限制。
+
+**[Levin–Luczak–Peres 猜想 1 · Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive)**
+
+**12 月 12 日完成**　·　首稿 7 个多小时 · 后续约 7 小时至验收<br>
+GPT-6.3 写主证明，GPT-6.2 补上顶点度数较大的情形，Claude Opus 5.5 和 Gemini 4 参与复核。
+
+利用 LPW 问题 4 的结论，我们证明在有限点传递图上，零场铁磁 Ising 模型的热浴动力学若快速混合，便会在短时间窗口内从远离平衡过渡到接近平衡，即出现 cutoff。
 
 **[四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)**　[论文](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/paper/translative-tetrahedron-packing.pdf) · [核验](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25513164)
+
+**12 月 22 日首稿并公开**　·　首稿 50 分钟 · 后续 6 个半小时<br>
+Claude Opus 5.6 找到证书并主笔，GPT-6.3 终审并重写验证程序，Claude 复算。
 
 只许平移、不许转动时，四面体最多能填满空间的 **18/49**，立方八面体最多 **45/49**，摆法不必成格，也不必有周期。这是宗传明 2012 年提出的猜想。我们找到一个含 420 个有理系数的显式函数，使线性规划上界恰好取等，两项符号条件由整数精确运算验证，任何人都可以重跑。
 
 **[Rayleigh 夹持板猜想 · 全维比较与等号条件](https://github.com/SRestia/rayleigh-clamped-plate)**　[论文](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rayleigh.pdf) · [核验](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25223605)
+
+**12 月 14 日完成体积比较**　·　首稿半小时 · 复核约半小时<br>
+GPT-6.3 写证明和证书，Claude Opus 5.5 两路复核。后补的等号证明另计。
 
 在体积固定时，球使夹持板的第一特征值最小。我们给出了所有维数 n ≥ 2 的统一证明，并刻画取等情形。n ≥ 6 的结果由 [Dai–Sun–Zhang](https://arxiv.org/abs/2612.19965) 先完成，本项目记为独立重新发现。
 
@@ -98,13 +134,13 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 另一道题确定了十一阶射影平面中 9-弧的最大点数为 **89**。
 
-| 问题 | 旧分 | 分档 |
-|:---|---:|:---|
-| [Ball 弧界表 · 最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11) | 76 | 4-high |
-| [Kourovka 17.78 · 群簇](https://github.com/SRestia/kourovka-17-78) | 72 | 4-medium |
-| [Kourovka 11.63 · 单关系群](https://github.com/SRestia/kourovka-11-63) | 66 | 4-low |
-| [Kourovka 9.71 · 双传递群](https://github.com/SRestia/kourovka-9-71) | 66 | 4-low |
-| [22 阶极大正交拉丁方对](https://github.com/SRestia/maximal-mols-22) | 64 | 4-low |
+| 问题与 v1 评级 | 完成日 | 首稿 | 首稿后至验收 | 模型分工 |
+|:---|:---|:---|:---|:---|
+| [Ball 弧界表 · 最大 9-弧](https://github.com/SRestia/ball-m9-pg2-11)<br>76 · 4-high | 12/06 | 30–50 分 | 约 1 小时 | GPT 提出反证，Claude 补证，GPT 复核 |
+| [Kourovka 17.78 · 群簇](https://github.com/SRestia/kourovka-17-78)<br>72 · 4-medium | 12/05–06 | 10 分 | 约 27 小时，含过夜 | Claude 主证，Gemini 补论证，GPT 终审 |
+| [Kourovka 11.63 · 单关系群](https://github.com/SRestia/kourovka-11-63)<br>66 · 4-low | 12/05 | 15 分 | 约 1 小时 40 分 | Claude Fable 5.2 证明及 Lean，GPT 复核 |
+| [Kourovka 9.71 · 双传递群](https://github.com/SRestia/kourovka-9-71)<br>66 · 4-low | 12/04 | 不到 20 分 | 约 40–60 分 | Claude Fable 5.2 构造及 Lean，GPT 审读 |
+| [22 阶极大正交拉丁方对](https://github.com/SRestia/maximal-mols-22)<br>64 · 4-low | 12/06 | 2–3 小时 | 12–13 小时，含暂停 | Claude 主导计算和证明，GPT 参与并终审 |
 
 [第四层核验记录](docs/results.md#第四层)　·　[早期证明稿](problems/claude-round10/kourovka-17-78/proof.md)（Kourovka 17.78）　·　[22 阶拉丁方证明](problems/claude-round10/mols22-maxpair/proof.md)　·　[v1 分档](problems/claude-round10/solved-table.md#三难度尺子)
 
@@ -115,14 +151,14 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 **Chen–Lin 6.2**　原作者已先得到答案和 Lean 证明。我们独立得到了同一结果。
 
-| 问题 | 旧分 | 分档 |
-|:---|---:|:---|
-| [孙智伟 4.8(i) · 错排积和](https://github.com/SRestia/sun-permanent-4-8-i) | 60 | 3-high |
-| [Chen–Lin 6.2 · 路径翻转阈值](https://github.com/SRestia/chen-lin-flip-threshold) | 58 | 3-high |
-| [Kourovka 8.23 · 二面体群](https://github.com/SRestia/kourovka-8-23) | 58 | 3-high |
-| [Kourovka 18.105 · 形式幂级数环](https://github.com/SRestia/kourovka-18-105) | 55 | 3-high |
-| [孙智伟 5.1(ii)(iii) · Jacobi 行列式](https://github.com/SRestia/sun-jacobi-determinant-5-1) | 55 | 3-high |
-| [Elizalde 6.2 · Dyck 路径](https://github.com/SRestia/elizalde-conjecture-6-2) | 52 | 3-medium |
+| 问题与 v1 评级 | 完成日 | 首稿 | 首稿后至验收 | 模型分工 |
+|:---|:---|:---|:---|:---|
+| [孙智伟 4.8(i) · 错排积和](https://github.com/SRestia/sun-permanent-4-8-i)<br>60 · 3-high | 12/05 | 10 分 | 约 2 小时 | Claude 写证明和 Lean，GPT 补移位论证并复核 |
+| [Chen–Lin 6.2 · 路径翻转阈值](https://github.com/SRestia/chen-lin-flip-threshold)<br>58 · 3-high | 12/03 | 未分记 | 合计约 11 小时，跨夜 | GPT 主攻，含 Lean 证明 |
+| [Kourovka 8.23 · 二面体群](https://github.com/SRestia/kourovka-8-23)<br>58 · 3-high | 12/04 | 20 分 | 约 20 分 | GPT 构造及 Lean，Claude 复核 |
+| [Kourovka 18.105 · 形式幂级数环](https://github.com/SRestia/kourovka-18-105)<br>55 · 3-high | 12/04 | 十多分钟 | 约 1 小时 | GPT 证明及 Lean，Claude 独立复算 |
+| [孙智伟 5.1(ii)(iii) · Jacobi 行列式](https://github.com/SRestia/sun-jacobi-determinant-5-1)<br>55 · 3-high | 12/05 | 10 分 | 约 50 分 | GPT 提出分块思路并终审，Claude 写证明和 Lean |
+| [Elizalde 6.2 · Dyck 路径](https://github.com/SRestia/elizalde-conjecture-6-2)<br>52 · 3-medium | 12/02 | 未分记 | 合计约 4 小时 | GPT 主攻，含 Lean 核验 |
 
 [第三层核验记录](docs/results.md#第三层)　·　[Elizalde 猜想早期证明](problems/arxiv-2002.12874/)　·　[v1 分档](problems/claude-round10/solved-table.md#三难度尺子)
 
