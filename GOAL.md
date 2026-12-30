@@ -1,8 +1,10 @@
 # 研究目标
 
-2026 年 12 月 21 日，[二维格点 O(3) 模型的精确低温质量渐近](https://github.com/SRestia/o3-lattice-mass)成为收藏册里第一道 **6-medium**。接下来我仍想在第六层找到能完整回答、独立贡献也能说清楚的问题。
+我希望完整回答有原始出处的数学问题，把同行需要复查的论证和计算公开，并能准确说明我们在前人工作的基础上推进了哪一步。
 
-选题时，6-low 和 6-high 也照常尝试。哪道题先有了实质突破，就先做哪道。两道题解出的希望差不多时，优先选难度更高的那道。
+2026 年 12 月 21–22 日，[二维格点 O(3)](https://github.com/SRestia/o3-lattice-mass) 和[稀薄玻色气体凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials) 先后收入 6-medium。**截至 12 月 30 日，收藏册还没有 6-high 的完整解答。** 现阶段先核清这个档位有哪些由作者明确提出、仍然开放的原题，再根据可检验的数学进展决定投入方向。
+
+[收藏册](docs/results.md) · [怎样核对原题](docs/v3-high.md) · [框架复盘](docs/what-the-framework-optimizes.md) · [未解案例](docs/archive.md#强宇宙监督猜想)
 
 ## 收藏册里怎么记
 
@@ -91,7 +93,7 @@ v2 当时担心的是过早放弃。LPW 和 Levin–Luczak–Peres 的关键进�
 
 ### v3-anti-layer6 · 第 6 层，让实际尝试参与选题
 
-**12 月 18 日起**　[完整框架图](docs/v3-anti-layer6-full.svg) · [现行试攻、复盘与验收规则](docs/v3-anti-layer6.md)
+**12 月 18 日起**　[完整框架图](docs/v3-anti-layer6-full.svg) · [原始 v3 试攻、复盘与验收规则](docs/v3-anti-layer6.md)
 
 #### 两次方向相反的误判
 
@@ -107,7 +109,7 @@ v2 当时担心的是过早放弃。LPW 和 Levin–Luczak–Peres 的关键进�
 
 12 月 20 日，我们把两个判断提前到了派题之前。有一道题，我们查了近几天的进展，却漏掉了更早放在作者主页上的一篇论文。另一次，我们找到了相邻情形的证明，却到交卷后才仔细分辨，原文已经给出了多少关键构造。前一种情况要回头查更早的版本，后一种要翻到证明里去读。
 
-现在，负责人先核对在先声明，再写下已有方法还没解决的具体困难。试攻者可以先用最多 10 分钟独立思考和查资料，准备好就开始，另有 60 分钟解题。代入小例子、检查反例的前提、写程序试验都算解题。完整复核、整理文稿和评级另排时间。假如主攻第 18 分钟就有了候选证明，马上交卷，保存原始推导和分证。
+按 12 月 20 日的规则，负责人先核对在先声明，再写下已有方法还没解决的具体困难。试攻者可以先用最多 10 分钟独立思考和查资料，准备好就开始，另有 60 分钟解题。代入小例子、检查反例的前提、写程序试验都算解题。完整复核、整理文稿和评级另排时间。假如主攻第 18 分钟就有了候选证明，马上交卷，保存原始推导和分证。
 
 v1 和 v3 看起来都在同时做很多题。区别在于，v1 的几道题已经选定，各自朝着完整答案做下去。v3 把第一小时也算作选题的一部分。试完交给没参与证明的模型直接读推导。负责人再对照实际用过的工具，确认哪一步是我们补上的，然后决定下一小时怎么分。
 
@@ -133,11 +135,21 @@ v1 和 v3 看起来都在同时做很多题。区别在于，v1 的几道题已�
 
 这项工作还依赖 OpenAI 尚未经同行评审的 Uniform 预印本。两家逐节审读了所用的证明，补写省略步骤，修改后再复验。发布前另做三家独立查新。具体补了什么、哪些风险仍在，见[核验记录](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md)。这一套核对办法也留给了 v3。
 
-回看 LPW，当时把一个辅助过程引进来，原先要证的命题还没证完，下一步却一下子具体了。既然波动已有办法控制，能否估计平均值下降的速度？今天我们希望，即使一份草稿只够评到 4 档，这样的问题也能随它一起留下来。
+回看 LPW，当时把一个辅助过程引进来，原先要证的命题还没证完，下一步却一下子具体了。既然波动已有办法控制，能否估计平均值下降的速度？这也是后来要求 4 档草稿尽量留下一道具体问题的原因。
 
-我们还不知道一小时会漏掉多少慢热的好题。它只是目前愿意给每道题的初次试攻时间。以后要看，当初被低估的题里有多少真能带来突破，追加时间后哪些题走到了终局，又有哪些停下来的题被后来的工作证明值得早一点重试。这些记录会影响下一次调整。
+后来，O(3) 和 Dyson 的整稿都只评到了 3 档。两份稿子都因有具体争议可核而继续审查，最后收入收藏册。我们仍然不知道，一小时会漏掉多少需要更长时间才能写出首稿的好题。详见[分批记录](docs/weekly/2026-12-08_12-30.md)。
 
-[执行方法与验收](docs/v3-anti-layer6.md) · [难度分档](README.md#难度尺子与进度刻度) · [周记录](docs/weekly/README.md) · [换版前的任务表与优先权记录](https://github.com/SRestia/ai-for-math-research/blob/a7b74b73acec7db3f8f78db0638ec25ae2fb6aa9/GOAL.md)
+### v3.1 和 v3.2 · 先核对究竟在做哪一道题
+
+**12 月 24–30 日**　[标准轮、复评与原题核对](docs/v3-high.md)
+
+原有题表把文献原题、改写的变体和项目自行拟的题放在一起，适合找线索。想知道究竟有多少道文献里的 6-high 问题仍然开放，就必须回到原始出处。一个有用的检查是删掉我们补写的条件，看作者是否还明确提出了同一个问题。
+
+[强宇宙监督猜想](https://github.com/SRestia/strong-cosmic-censorship)就碰到了两种不同的限制。原文没有固定泛型所用的拓扑，研究稿需要明说采用的约定。即使按这份约定，近 Kerr 的局部条件结论也还不能推出一般初值的结论。前一项靠核对题面澄清，后一项需要新的数学论证。
+
+因此我们分别记录完整原题的历史难度、依据现有文献还剩下的障碍和项目自己的贡献。只有第一项决定 Layer。后两项用来判断下一步是否值得做，以及最后能对外声明什么。
+
+[研究方法与图稿](docs/README.md) · [难度分档](README.md#难度尺子与进度刻度) · [分期记录](docs/weekly/README.md) · [换版前的任务表与优先权记录](https://github.com/SRestia/ai-for-math-research/blob/a7b74b73acec7db3f8f78db0638ec25ae2fb6aa9/GOAL.md)
 
 ## 目标的演变
 
@@ -149,4 +161,6 @@ v1 和 v3 看起来都在同时做很多题。区别在于，v1 的几道题已�
 | 12 月 6 日起 | 新题难度 ≥ 68 | Ball 弧界表 m_9(2,11) = 89、Kourovka 17.78、22 阶极大正交拉丁方对完成 |
 | 12 月 7 日起 | 新题难度 ≥ 81（第 5 层），只做终局结果；流水线换成 v2 | 12 月 10 日完成第一道：[LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)（86），从开题到 100% 不到一天；v2 依实战修订。12 月 12 日第二道 [Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)（94）当天到 100%：先以证明稿公开，再补整稿复核与清单（同一厂商不带作者上下文的新会话也算独立核验），未同行评审 |
 | 12 月 13 日至 17 日 | 第六层的完整解答与归属核查 | Rayleigh 全维证明归为独立重新发现。蜂窝格端距全长度结果发布，查新未见在先全解，依赖未评审预印本 |
-| 12 月 18 日起 | 启用 [v3-anti-layer6](docs/v3-anti-layer6.md)，争取第一张 6-medium | 从第六层题库并行试攻，按实际突破决定集中方向。12 月 21 日第一张 6-medium：[二维格点 O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass)（110），首攻 41 分钟出候选，三轮重写与 Claude 审稿后约 9 小时发布。12 月 22 日 [Dyson T⁴ 磁化项](https://github.com/SRestia/heisenberg-dyson-t4)（104.7，6-low），首攻 35 分钟出候选，两家独立终审后约 15 小时发布。同日还发布了[稀薄玻色气体凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials)（109.3，6-medium）、[三维拟正则映射锐可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)（105，6-low）和[四面体最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)（90，5-medium），Claude 主攻，GPT 终审并修订 |
+| 12 月 18 日起 | 启用 [v3-anti-layer6](docs/v3-anti-layer6.md)，争取第一张 6-medium | 从第六层题库并行试攻，按实际突破决定集中方向。12 月 21 日第一张 6-medium：[二维格点 O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass)（110），首攻 41 分钟出候选，经 Claude 三轮审稿和 GPT 两轮整稿重写、小修后约 9 小时发布。12 月 22 日 [Dyson T⁴ 磁化项](https://github.com/SRestia/heisenberg-dyson-t4)（104.7，6-low），首攻 35 分钟出候选，两家独立终审后约 15 小时发布。同日还发布了[稀薄玻色气体凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials)（109.3，6-medium）、[三维拟正则映射锐可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)（105，6-low）和[四面体最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)（90，5-medium），Claude 主攻，GPT 终审并修订 |
+| 12 月 24–26 日 | 试行 6-high 专项，再按完整原题复评 | 52 题中 28 道保留在 6-high。首批 10 题保留旧记录，后 42 题按 GPT 标准轮实交 33 份，其中 23 份仍在高档。 |
+| 12 月 27–30 日 | 更新公开稿与未解档案，核查高档题源 | 4 份第六层论文发布英文 v1.1。强宇宙监督保留条件结果和撤回记录。v3.2 开始从原始出处核对新题，分别记录两方判断。 |

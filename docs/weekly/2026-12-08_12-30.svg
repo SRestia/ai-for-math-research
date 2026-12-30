@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="467" viewBox="0 0 1200 467" role="img" aria-labelledby="title desc">
+  <title id="title">从开题到首次公开的墙钟用时和五篇稿件的分工</title>
+  <desc id="desc">Claude 主攻前三篇，GPT 核验修订。GPT 主攻后两篇，Claude 审阅 O(3)，GPT 和 Claude 分别终审 Dyson。条首实色表示开题至候选，灰色表示其后到公开的时间。两段均非个人工时。</desc>
+  <rect width="1200" height="467" rx="14" fill="#f7f8fa"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" fill="#182e39">
+    <text x="30" y="47" text-anchor="start" font-size="28" fill="#182e39" font-weight="bold">从开题到首次公开</text>
+    <text x="298" y="45" text-anchor="start" font-size="18" fill="#475e68">2026 年 12 月 21–22 日</text>
+    <rect x="738" y="29" width="17" height="17" fill="#105C47"/>
+    <text x="765" y="44" text-anchor="start" font-size="18" fill="#182e39">GPT 主攻</text>
+    <rect x="875" y="29" width="17" height="17" fill="#D77551"/>
+    <text x="902" y="44" text-anchor="start" font-size="18" fill="#182e39">Claude 主攻</text>
+    <rect x="1044" y="29" width="17" height="17" fill="#d9e1e5"/>
+    <text x="1071" y="44" text-anchor="start" font-size="18" fill="#182e39">首稿后</text>
+    <rect x="30" y="67" width="1140" height="1" fill="#cfd9de"/>
+    <text x="30" y="101" text-anchor="start" font-size="18" fill="#475e68">论文</text>
+    <text x="161" y="101" text-anchor="start" font-size="18" fill="#475e68">主攻</text>
+    <text x="319" y="101" text-anchor="end" font-size="18" fill="#475e68">到首稿</text>
+    <text x="1169" y="101" text-anchor="end" font-size="18" fill="#475e68">总用时</text>
+    <text x="349.0" y="101" text-anchor="middle" font-size="18" fill="#475e68">0</text>
+    <rect x="349" y="117" width="1" height="275" fill="#cfd9de"/>
+    <text x="514.6" y="101" text-anchor="middle" font-size="18" fill="#475e68">4 小时</text>
+    <rect x="514.6" y="117" width="1" height="275" fill="#cfd9de"/>
+    <text x="680.2" y="101" text-anchor="middle" font-size="18" fill="#475e68">8 小时</text>
+    <rect x="680.2" y="117" width="1" height="275" fill="#cfd9de"/>
+    <text x="845.8" y="101" text-anchor="middle" font-size="18" fill="#475e68">12 小时</text>
+    <rect x="845.8" y="117" width="1" height="275" fill="#cfd9de"/>
+    <text x="1011.4" y="101" text-anchor="middle" font-size="18" fill="#475e68">16 小时</text>
+    <rect x="1011.4" y="117" width="1" height="275" fill="#cfd9de"/>
+    <text x="30" y="147" text-anchor="start" font-size="20" fill="#182e39" font-weight="bold">B13</text>
+    <text x="161" y="147" text-anchor="start" font-size="19" fill="#A5401D" font-weight="bold">Claude</text>
+    <text x="319" y="147" text-anchor="end" font-size="19" fill="#182e39">7 分</text>
+    <rect x="349" y="121" width="4.83" height="38" fill="#D77551"/>
+    <rect x="353.83" y="121" width="198.72" height="38" fill="#e1e8eb"/>
+    <text x="365.83" y="146" text-anchor="start" font-size="17" fill="#105C47" font-weight="bold">GPT 终审及修订</text>
+    <text x="1169" y="147" text-anchor="end" font-size="19" fill="#182e39">4 小时 55 分</text>
+    <text x="30" y="204" text-anchor="start" font-size="20" fill="#182e39" font-weight="bold">三维拟正则</text>
+    <text x="161" y="204" text-anchor="start" font-size="19" fill="#A5401D" font-weight="bold">Claude</text>
+    <text x="319" y="204" text-anchor="end" font-size="19" fill="#182e39">8 分</text>
+    <rect x="349" y="178" width="5.52" height="38" fill="#D77551"/>
+    <rect x="354.52" y="178" width="257.37" height="38" fill="#e1e8eb"/>
+    <text x="366.52" y="203" text-anchor="start" font-size="17" fill="#105C47" font-weight="bold">GPT 终审及修订</text>
+    <text x="1169" y="204" text-anchor="end" font-size="19" fill="#182e39">6 小时 21 分</text>
+    <text x="30" y="261" text-anchor="start" font-size="20" fill="#182e39" font-weight="bold">四面体</text>
+    <text x="161" y="261" text-anchor="start" font-size="19" fill="#A5401D" font-weight="bold">Claude</text>
+    <text x="319" y="261" text-anchor="end" font-size="19" fill="#182e39">49 分</text>
+    <rect x="349" y="235" width="33.81" height="38" fill="#D77551"/>
+    <rect x="382.81" y="235" width="273.93" height="38" fill="#e1e8eb"/>
+    <text x="394.81" y="260" text-anchor="start" font-size="17" fill="#105C47" font-weight="bold">GPT 终审并改用精确验证</text>
+    <text x="1169" y="261" text-anchor="end" font-size="19" fill="#182e39">7 小时 26 分</text>
+    <text x="30" y="318" text-anchor="start" font-size="20" fill="#182e39" font-weight="bold">O(3)</text>
+    <text x="161" y="318" text-anchor="start" font-size="19" fill="#105C47" font-weight="bold">GPT</text>
+    <text x="319" y="318" text-anchor="end" font-size="19" fill="#182e39">41 分</text>
+    <rect x="349" y="292" width="28.29" height="38" fill="#105C47"/>
+    <rect x="377.29" y="292" width="354.66" height="38" fill="#e1e8eb"/>
+    <text x="389.29" y="317" text-anchor="start" font-size="17" fill="#A5401D" font-weight="bold">Claude 三轮审稿</text>
+    <text x="546.29" y="317" text-anchor="start" font-size="17" fill="#105C47" font-weight="bold">GPT 两轮重写</text>
+    <text x="1169" y="318" text-anchor="end" font-size="19" fill="#182e39">9 小时 15 分</text>
+    <text x="30" y="375" text-anchor="start" font-size="20" fill="#182e39" font-weight="bold">Dyson</text>
+    <text x="161" y="375" text-anchor="start" font-size="19" fill="#105C47" font-weight="bold">GPT</text>
+    <text x="319" y="375" text-anchor="end" font-size="19" fill="#182e39">35 分</text>
+    <rect x="349" y="349" width="24.15" height="38" fill="#105C47"/>
+    <rect x="373.15" y="349" width="598.92" height="38" fill="#e1e8eb"/>
+    <text x="385.15" y="374" text-anchor="start" font-size="17" fill="#105C47" font-weight="bold">GPT</text>
+    <text x="430.15" y="374" text-anchor="start" font-size="17" fill="#475e68">和</text>
+    <text x="457.15" y="374" text-anchor="start" font-size="17" fill="#A5401D" font-weight="bold">Claude</text>
+    <text x="528.15" y="374" text-anchor="start" font-size="17" fill="#182e39">分别终审，GPT 按意见修订</text>
+    <text x="1169" y="375" text-anchor="end" font-size="19" fill="#182e39">15 小时 03 分</text>
+    <text x="30" y="436" text-anchor="start" font-size="18" fill="#475e68">条长按自然时间计。灰段含核验、查新、修改、等待和发布，段内标明主要分工，未按模型拆分工时。</text>
+  </g>
+</svg>

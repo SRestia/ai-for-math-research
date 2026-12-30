@@ -2,7 +2,9 @@
 
 [返回收藏册](../README.md) · [第六层](#第六层) · [第五层](#第五层) · [第四层](#第四层) · [第三层](#第三层) · [逐题形式化情况](../problems/claude-round10/solved-table.md)
 
-本页保留每道题的结论、证明范围、在先工作与复算入口。百分比只表示项目内部验收进度。涉及预印本的地方，请同时查阅所引版本与核验说明。
+截至 2026 年 12 月 30 日，共 **21 道**。按完整回答的题目计数，其中包括独立重新发现。百分比只表示项目内部验收进度。优先权、外部评审、所用预印本和 Lean 覆盖范围均须逐题查看。
+
+12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文的英文 v1.1 发布，数学内容不变。早期候选档位与首次公开用时见[分批记录](weekly/2026-12-08_12-30.md)。尚无完整解答的题目见[研究档案](archive.md)。
 
 ## 第六层
 
@@ -18,7 +20,7 @@
 
 证明由 GPT 写成（12-20 首攻 41 分钟出候选，12-21 R2、R3 两轮整稿重写）。Claude（Opus 5.5）三轮审稿：R1 指出局部变换无卷内证明，R2 判 (II) 条件成立并列 8 处缺证，R3 以 1+10 路覆盖正文与全部 11 份附录，判“小修可通过”，GPT 按十项小修修订后由 Claude 轻度核对。
 
-发布前 Claude、Astra、Neon 三家背靠背查新，均未见在先工作。附录为中文，正文有英文版。
+发布前 Claude、Astra、Neon 三家背靠背查新，均未见在先工作。v1.1 补齐了 11 份附录的英译，正文与附录均为英文。
 
 [论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文稿（Markdown）](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main.md) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665905) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
 
@@ -30,7 +32,7 @@
 
 此前 OpenAI 的两份预印本处理了硬球（2026-09-24）和有界势（2026-09-27）。本稿沿用其路径空间方法，用到的各步重新证明，不以两篇的凝聚定理为前提。新增部分是一般奇异势的强制性估计、浴内仍有奇异相互作用时的相位控制，以及允许两体权取值于 [0,1] 的比较。不包括凝聚比的极限存在、定量耗竭、正温和非径向势。
 
-Claude（Opus 5.6）写出原证明，GPT 独立终审通过并写出修订稿。发布前 GPT、Claude、Gemini 三家查新均未见覆盖全部势类的在先证明。评分为三家均值（GPT 109、Claude 108、Gemini 111）。稿件为中文，附英文摘要。
+Claude（Opus 5.6）写出原证明，GPT 独立终审通过并写出修订稿。发布前 GPT、Claude、Gemini 三家查新均未见覆盖全部势类的在先证明。评分为三家均值（GPT 109、Claude 108、Gemini 111）。v1.0 是中文稿，v1.1 为英文版。
 
 [论文 PDF](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/paper/bose-condensation-singular-potentials.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665909) · [核验记录](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/verification/README.md)
 
@@ -42,7 +44,7 @@ Claude（Opus 5.6）写出原证明，GPT 独立终审通过并写出修订稿�
 
 方法把 [arXiv:2609.28311](https://arxiv.org/abs/2609.28311) 的二维 L² 投影推广到三个分量同时投影，并与余子式配对。不包括 Gehring 1973 年按最大伸缩表述的指数、Martin 综述中低于 3 的初始指数，以及四维以上。
 
-Claude（Opus 5.6）找到路线并写出原证明，GPT 独立终审通过并写出修订稿，关键矩阵引理的恒等式另有符号验算。发布前三家查新均未见在先证明。105 是筛选分。稿件为中文，附英文摘要。
+Claude（Opus 5.6）找到路线并写出原证明，GPT 独立终审通过并写出修订稿，关键矩阵引理的恒等式另有符号验算。发布前三家查新均未见在先证明。105 是筛选分。v1.0 是中文稿，v1.1 为英文版。
 
 [论文 PDF](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/paper/quasiregular-sharp-integrability-3d.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665910) · [核验记录](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/verification/README.md)
 
@@ -54,7 +56,7 @@ Claude（Opus 5.6）找到路线并写出原证明，GPT 独立终审通过并�
 
 外部输入是 OpenAI 的 P（自发磁化，2026-09-24）与 O（Bloch 定律首个格点修正，2026-10-05）中列明的命题，均未经同行评审；附录 A 与 §2.4a 另证 P 的钉扎输入，两条路线互不依赖。
 
-证明由 GPT 写成。GPT 与 Claude 各自独立终审：GPT 判通过，Claude 判小修可通过；GPT 按 Claude 的 11 组小修修订，Claude 轻度核对后发布。发布前 GPT、Claude 两家查新未见在先严格证明；Goel（2026-12-17）明列 T⁴ 磁化项为开放问题。稿件为中文。
+证明由 GPT 写成。GPT 与 Claude 各自独立终审：GPT 判通过，Claude 判小修可通过；GPT 按 Claude 的 11 组小修修订，Claude 轻度核对后发布。发布前 GPT、Claude 两家查新未见在先严格证明；Goel（2026-12-17）明列 T⁴ 磁化项为开放问题。v1.0 是中文稿，v1.1 为英文版。
 
 [论文 PDF](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/paper/heisenberg-dyson-t4.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665908) · [核验记录](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/verification/README.md)
 
