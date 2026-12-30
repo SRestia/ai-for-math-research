@@ -4,6 +4,8 @@
 
 ## 一、已完成（项目 100%）
 
+**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
+
 第 12–21 行对应收藏卡 S12–S21，按 2026 年 12 月 30 日的[标尺 v2](../../docs/scoring-v2.md)重评，贴线题的分数写在相邻两档之间，下一行注明正式归档。括号内保留旧标尺 v1 的分。第 1–11 行仍是 v1 分。两套分数不能直接比较。
 
 | # | 题 | 领域 | 难度 | 结论 | Lean | 对外状态 |
@@ -19,8 +21,8 @@
 | 9 | **Ball 弧界表 m_9(2,11)** | 有限几何（射影平面的弧与阻塞集） | **76** | PG(2,11) 中不存在 (90,9)-弧，即不存在 43 点三重阻塞集，所以 m_9(2,11) = 89 | **没有** | [独立仓库](https://github.com/SRestia/ball-m9-pg2-11)已公开 |
 | 10 | **Kourovka 17.78** | 群论（群簇） | **72** | 肯定：对每个素数 p，W_p = C_p wr H（H 取 17.79 的群）有限生成、周期，且 𝔄_p𝔄 ⊊ var(W_p) ⊊ 全体群。GPT 终审接受（2026-12-06） | **没有**（17.79 那条只能作显式假设） | [公开仓库](https://github.com/SRestia/kourovka-17-78) |
 | 11 | **22 阶极大正交拉丁方对 2-maxMOLS(22)** | 组合设计 | **64** | 存在：显式的一对 22 阶正交拉丁方，没有拉丁方与两者都正交。两段机检证书（无精确覆盖、清单完备性 968 个立方体）均经 drat-trim 检查；GPT 终审接受（2026-12-06） | **没有** | [公开仓库](https://github.com/SRestia/maximal-mols-22) |
-| 12 | [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)：传递图上 Ising 的弛豫与混合 | 概率（马尔可夫链混合） | 5-low ─ **87.7** ─ 5-medium<br>贴线，归 5-low（v1：86） | 连通点传递图上 t_rel=O(n) ⇔ t_mix=O(n log n) ⇔ sup χ<∞；反方向是新的 | 没有 | GitHub + Zenodo 10.5281/zenodo.25063356 |
-| 13 | [Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)：点传递图上 Ising 的 cutoff | 概率（马尔可夫链混合） | 5-medium ─ **92.1** ─ 5-high<br>贴线，归 5-medium（v1：94） | 快速混合 ⇒ cutoff（依赖第 12 行） | 没有 | GitHub + Zenodo 10.5281/zenodo.25114386 |
+| 12 | [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive) · 传递图上 Ising 的弛豫与混合（Pure） | 概率（马尔可夫链混合） | 5-low ─ **87.7** ─ 5-medium<br>贴线，归 5-low（v1：86） | 连通点传递图上 t_rel=O(n) ⇔ t_mix=O(n log n) ⇔ sup χ<∞；反方向是新的 | 没有 | GitHub + Zenodo 10.5281/zenodo.25063356 |
+| 13 | [Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive) · 点传递图上 Ising 的 cutoff（Pure） | 概率（马尔可夫链混合） | 5-medium ─ **92.1** ─ 5-high<br>贴线，归 5-medium（v1：94） | 快速混合 ⇒ cutoff（依赖第 12 行） | 没有 | GitHub + Zenodo 10.5281/zenodo.25114386 |
 | 14 | [Pólya–Szegő 屈曲猜想](https://github.com/SRestia/polya-szego-buckling) | 谱几何 | 5-medium ─ **94.8** ─ 5-high<br>贴线，归 5-high（v1：97） | 全维体积比较与等号刻画；n≥48 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223647 |
 | 15 | [Rayleigh 夹持板猜想](https://github.com/SRestia/rayleigh-clamped-plate) | 谱几何 | 5-low ─ **89.2** ─ 5-medium<br>贴线，归 5-medium（v1：103） | 全维体积比较与等号刻画；n≥6 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223605 |
 | 16 | [蜂窝格自避游走端距](https://github.com/SRestia/honeycomb-endpoint)：全部长度的 3/4 指数 | 概率 / 统计物理 | 6-low ─ **109.3** ─ 6-medium<br>贴线，归 6-medium（v1：102.7） | 对每个 n 有 n^{3/4±γ}，各阶矩 n^{3p/4+o(1)}；依赖 OpenAI 未评审预印本 Uniform Thm 1.1（我方两家逐节核验） | 没有 | GitHub + Zenodo 10.5281/zenodo.25332946 |

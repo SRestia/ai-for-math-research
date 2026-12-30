@@ -41,6 +41,8 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 截至 2026 年 12 月 30 日，**收藏册收录 21 道题**。第三层 6 道，第四、五、六层各 5 道。每道题通过项目内部审阅后计一次，包含独立重新发现。外部同行评审、优先权和证明依赖逐题注明。
 
+**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
+
 [逐题核验](docs/results.md)　·　[用时记录](docs/archive.md#用时与开放时长)　·　[发表与形式化记录](problems/claude-round10/solved-table.md)　·　[研究目标](GOAL.md)
 
 用时按北京时间粗计。首稿指第一份候选证明，后续从交稿算到验收或首次公开，含审阅、补证和等待。早期只记了总用时的题，标为“合计”。
@@ -97,19 +99,19 @@ GPT 主笔，Claude 指出符号错误并复核修正。14 日另补等号证明
 
 等体积下，球使第一夹持屈曲载荷最小。证明覆盖 n ≥ 2，并给出等号条件。n ≥ 48 的结论由 [Dai–Sun–Zhang](https://arxiv.org/abs/2612.19973) 先完成，本项目记为独立重新发现。
 
-**[LPW 问题 4 · 传递图上 Ising 的弛豫与混合](https://github.com/SRestia/lpw-q4-ising-transitive)**
+**[LPW 问题 4 · 传递图上 Ising 的弛豫与混合](https://github.com/SRestia/lpw-q4-ising-transitive)（Pure）**
 
 **12 月 10 日初版**　·　首稿 9 小时 · 后续约 1 个半小时至验收<br>
 Claude Fable 5.2 和 Opus 5.5 完成第一部分并整稿，GPT-6.2 攻下第二部分，Gemini 4 参与归约和审阅。
 
-在连通点传递图上，我们证明了弛豫时间为 O(n)、混合时间为 O(n log n) 和磁化率有界三者等价。主要贡献是从快速混合反推磁化率有界。12 月 11 日的修订去掉了初版对逆温度与度数乘积的额外限制。
+在连通点传递图上，我们证明了弛豫时间为 O(n)、混合时间为 O(n log n) 和磁化率有界三者等价。我们引入随机钉扎链，从快速混合反推出磁化率有界，补上了等价关系中最难的逆向推论。12 月 11 日的修订去掉了初版对逆温度与度数乘积的额外限制。
 
-**[Levin–Luczak–Peres 猜想 1 · Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive)**
+**[Levin–Luczak–Peres 猜想 1 · Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive)（Pure）**
 
 **12 月 12 日完成**　·　首稿 7 个多小时 · 后续约 7 小时至验收<br>
 GPT-6.3 写主证明，GPT-6.2 补上顶点度数较大的情形，Claude Opus 5.5 和 Gemini 4 参与复核。
 
-利用 LPW 问题 4 的结论，我们证明在有限点传递图上，零场铁磁 Ising 模型的热浴动力学若快速混合，便会在短时间窗口内从远离平衡过渡到接近平衡，即出现 cutoff。
+在 LPW 的基础上，我们估计初始自旋的影响随时间衰减得有多快，进而证明了反向 Poincaré 不等式。由此得到，有限点传递图上的零场铁磁 Ising 热浴动力学只要混合得足够快，就会在很短的时间窗口内从远离平衡过渡到接近平衡，即出现 cutoff。
 
 **[四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)**　[论文](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/paper/translative-tetrahedron-packing.pdf) · [核验](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25513164)
 

@@ -4,6 +4,8 @@
 
 截至 2026 年 12 月 30 日，共 **21 道**。每道题只计一次，包含独立重新发现。100% 表示项目内部验收通过。外部评审、优先权、预印本依赖和 Lean 覆盖范围逐题列出。
 
+**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
+
 **按题名找证明**　[第五、六层的 10 道题](../README.md#难度尺子与进度刻度)用[新标尺 v2](scoring-v2.md)，第三、四层的 11 道沿用 v1。题目下的数字表示难度。论文版号与评分版本各自独立。
 
 **按日期查进展**　12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
@@ -94,7 +96,7 @@ GPT 从有理 Hessian 校正反推非线性能量。Claude 发现初版 Jensen �
 
 [英文论文 v4](https://github.com/SRestia/polya-szego-buckling/blob/main/paper.pdf) · [等号证明](https://github.com/SRestia/polya-szego-buckling/blob/main/rigidity.tex) · [Zenodo v4](https://doi.org/10.5281/zenodo.25223647) · [Zenodo v3](https://doi.org/10.5281/zenodo.25166494) · [Zenodo v2](https://doi.org/10.5281/zenodo.25163131) · [核验说明](https://github.com/SRestia/polya-szego-buckling/blob/main/CHECKS.md) · [补充复跑记录](https://github.com/SRestia/polya-szego-buckling/blob/main/RIGIDITY-REPLAY.txt)
 
-### [Levin–Luczak–Peres 猜想 1 · 点传递图上 Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive)
+### [Levin–Luczak–Peres 猜想 1 · 点传递图上 Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive)（Pure）
 
 [v2 · S13](scoring-v2.md#收藏册怎样读)　**92.1** · 5-medium（贴 94 线）　·　100%，无 Lean
 
@@ -132,7 +134,7 @@ v1 由 GPT-6.3 从球上模态重建非线性能量，1–1500 维用 Arb 逐维
 
 [英文论文 v3](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rayleigh.pdf) · [等号证明](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rigidity.tex) · [Zenodo v3](https://doi.org/10.5281/zenodo.25223605) · [Zenodo v2](https://doi.org/10.5281/zenodo.25166087) · [Zenodo v1](https://doi.org/10.5281/zenodo.25164964) · [核验记录](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/verification/README.md)
 
-### [LPW §26.1 问题 4 · 传递图上 Ising 的弛豫与混合](https://github.com/SRestia/lpw-q4-ising-transitive)
+### [LPW §26.1 问题 4 · 传递图上 Ising 的弛豫与混合](https://github.com/SRestia/lpw-q4-ising-transitive)（Pure）
 
 [v2 · S12](scoring-v2.md#收藏册怎样读)　**87.7** · 5-low（贴 88 线）　·　100%，无 Lean
 

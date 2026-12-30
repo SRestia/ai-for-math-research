@@ -31,6 +31,8 @@
 
 ### 逐题对照
 
+**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
+
 空心圆表示贴线。v1 一列保留原收藏分，Claude 和 GPT 两列是本轮 v2 的分数。
 
 | 卡号 | 题目 | v1 | Claude | GPT | v2 | 归档 |
@@ -41,10 +43,10 @@
 | S18 | [Dyson 磁化 T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4) | 104.7 | 105.9 | 105.0 | **105.5** | 6-low |
 | S19 | [三维拟正则映射](https://github.com/SRestia/quasiregular-sharp-integrability-3d) | 105 | 105.2 | 102.5 | **103.8** | 6-low |
 | S14 | [Pólya–Szegő 屈曲](https://github.com/SRestia/polya-szego-buckling) | 97 | 95.4 | 94.1 | **94.8** | 5-high ○ |
-| S13 | [Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive) | 94 | 92.3 | 91.9 | **92.1** | 5-medium ○ |
+| S13 | [Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive)（Pure） | 94 | 92.3 | 91.9 | **92.1** | 5-medium ○ |
 | S20 | [四面体平移堆积](https://github.com/SRestia/translative-tetrahedron-packing) | 90 | 91.1 | 89.2 | **90.2** | 5-medium |
 | S15 | [Rayleigh 夹持板](https://github.com/SRestia/rayleigh-clamped-plate) | 103 | 92.1 | 86.4 | **89.2** | 5-medium ○ |
-| S12 | [LPW 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive) | 86 | 88.4 | 86.9 | **87.7** | 5-low ○ |
+| S12 | [LPW 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)（Pure） | 86 | 88.4 | 86.9 | **87.7** | 5-low ○ |
 
 [逐题结论、形式化与归属](../problems/claude-round10/solved-table.md)　·　[原题与证明范围](results.md)
 
