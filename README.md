@@ -23,6 +23,14 @@
 | **[v2](docs/ai-for-math-pipeline-v2.md)** | 12 月 7–17 日 | 从原题结论倒推，集中攻克关键引理 | 5 道，首次进入第六层 |
 | **[v3](docs/v3-anti-layer6.md)** | 12 月 18 日起 | 多题并行试攻，经独立评阅再集中研究 | 5 道，其中 2 道为 6-medium |
 
+### 为什么更新框架
+
+**v1 · 怎样确认计算没有遗漏？**　做 22 阶正交拉丁方时，三套程序都找到了 3,196 条公共横截线。要证明无法再加第三张方阵，还得证明清单没有漏掉任何一条。我们把这一步拆成 968 个分支，逐一核对[完备性证书](problems/claude-round10/mols22-maxpair/complete/report.md)。v1 把推导和核验分开，就是为了让另一方专门检查这类遗漏。
+
+**v1 → v2 · 下一步最值得证明什么？**　[Ball 弧界表](problems/claude-round10/README.md)里，相邻两格用了相似的计算。一格排除 90 点就确定了答案，另一格排除 102 点后，仍分不清是 100 还是 101。到了第五层，我们先从原题倒推，找出决定结论的关键一步，再集中研究。我们在 [LPW 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive) 中得到的逆向推导，后来又用在了 [cutoff 猜想](https://github.com/SRestia/peres-cutoff-ising-transitive) 上。
+
+**v2 → v3 · 下一小时给哪道题？**　[哥德巴赫猜想](https://github.com/SRestia/goldbach-attempt-2026-12)做了约 30 小时，几条路线仍卡在同一个估计上。起初看不出突破口的 [Rayleigh 夹持板问题](https://github.com/SRestia/rayleigh-clamped-plate)，借用屈曲问题中的构造后，很快就有了全维比较初稿。于是 v3 把第一小时也用来选题，让多道题并行试攻，等独立评阅人核对实际进展后，再决定集中攻哪一道。
+
 [![图书馆里共同研究几何手稿的 GPT 与 Claude。点击查看 v3 完整框架图。](docs/layer6-library.png)](docs/v3-anti-layer6-full.svg)
 
 [为什么换方法](GOAL.md#为什么换方法) · [历版流程图](docs/README.md) · [试攻与选题规则](docs/v3-high.md) · [分期记录](docs/weekly/README.md)
