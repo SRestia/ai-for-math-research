@@ -28,10 +28,12 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 原题难度分六层，层数越高，题目越难。第五层从 81 分起，第六层从 101 分起。图中是按 v2 重评的 10 道收藏。虚线分档，空心圆表示距分界线不超过 2 分。
 
+**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
+
 <p>
 <picture>
-  <source media="(max-width: 700px)" srcset="docs/ratings-v2-mobile.svg">
-  <img width="100%" src="docs/ratings-v2.svg" alt="第五、六层各 5 道。贴线的 7 道中，O(3) 靠近 114，蜂窝格和 B13 靠近 108，屈曲与 cutoff 靠近 94，夹持板与 LPW 靠近 88。">
+  <source media="(max-width: 700px)" srcset="docs/ratings-v2-pure-mobile.svg">
+  <img width="100%" src="docs/ratings-v2-pure.svg" alt="第五、六层各 5 道。Ising 的 cutoff 和 LPW 混合问题标为 Pure。贴线的 7 道中，O(3) 靠近 114，蜂窝格和 B13 靠近 108，屈曲与 cutoff 靠近 94，夹持板与 LPW 靠近 88。">
 </picture>
 </p>
 
@@ -40,8 +42,6 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 ## 已完成的证明
 
 截至 2026 年 12 月 30 日，**收藏册收录 21 道题**。第三层 6 道，第四、五、六层各 5 道。每道题通过项目内部审阅后计一次，包含独立重新发现。外部同行评审、优先权和证明依赖逐题注明。
-
-**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
 
 [逐题核验](docs/results.md)　·　[用时记录](docs/archive.md#用时与开放时长)　·　[发表与形式化记录](problems/claude-round10/solved-table.md)　·　[研究目标](GOAL.md)
 

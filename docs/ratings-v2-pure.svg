@@ -112,7 +112,7 @@ text{fill:#eef3fa}.page{fill:#151c25}.axis{stroke:#455363}.tick{stroke:#8293a8}
 <title>Levin–Luczak–Peres 猜想 1（Pure） · 92.1 · 5-medium，贴线</title>
 <circle class="mark" cx="162" cy="248.88" r="5.1"/>
 <circle class="page" cx="162" cy="248.88" r="2.5"/>
-<text class="problem" x="188" y="245.38" text-anchor="start">Ising 的 cutoff (Pure)</text>
+<text class="problem" x="188" y="245.38" text-anchor="start">Ising 的 cutoff<tspan class="accent" font-size="14" font-weight="650">（Pure）</tspan></text>
 <text class="number" x="418" y="245.38" text-anchor="end">92.1</text>
 </g>
 <path class="tick" d="M162 285.36 L179 273.36" fill="none"/>
@@ -135,7 +135,7 @@ text{fill:#eef3fa}.page{fill:#151c25}.axis{stroke:#455363}.tick{stroke:#8293a8}
 <title>LPW §26.1 问题 4（Pure） · 87.7 · 5-low，贴线</title>
 <circle class="mark" cx="162" cy="333.36" r="5.1"/>
 <circle class="page" cx="162" cy="333.36" r="2.5"/>
-<text class="problem" x="188" y="352.86" text-anchor="start">LPW 混合问题 (Pure)</text>
+<text class="problem" x="188" y="352.86" text-anchor="start">LPW 混合问题<tspan class="accent" font-size="14" font-weight="650">（Pure）</tspan></text>
 <text class="number" x="418" y="352.86" text-anchor="end">87.7</text>
 </g>
 </g>

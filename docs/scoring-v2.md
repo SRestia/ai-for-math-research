@@ -22,16 +22,16 @@
 
 10 道题重评，其中 7 道贴线。圆点按实际分数放置，空心圆靠近分界。旧分中第五层 4 道、第六层 6 道，新分中两层各 5 道。第三、四层的 11 道沿用旧分，合计仍为 21 道。
 
+**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
+
 <p>
 <picture>
-  <source media="(max-width: 700px)" srcset="ratings-v2-mobile.svg">
-  <img width="100%" src="ratings-v2.svg" alt="第五、六层各 5 道。贴线的 7 道中，O(3) 靠近 114，蜂窝格和 B13 靠近 108，屈曲与 cutoff 靠近 94，夹持板与 LPW 靠近 88。">
+  <source media="(max-width: 700px)" srcset="ratings-v2-pure-mobile.svg">
+  <img width="100%" src="ratings-v2-pure.svg" alt="第五、六层各 5 道。Ising 的 cutoff 和 LPW 混合问题标为 Pure。贴线的 7 道中，O(3) 靠近 114，蜂窝格和 B13 靠近 108，屈曲与 cutoff 靠近 94，夹持板与 LPW 靠近 88。">
 </picture>
 </p>
 
 ### 逐题对照
-
-**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
 
 空心圆表示贴线。v1 一列保留原收藏分，Claude 和 GPT 两列是本轮 v2 的分数。
 
