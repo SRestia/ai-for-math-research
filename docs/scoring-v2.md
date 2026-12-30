@@ -1,37 +1,52 @@
 # 难度标尺 v2
 
-[收藏册](../README.md#难度尺子与进度刻度) · [493 张评分卡](../catalog/scores-v2.md) · [下载 CSV](../catalog/scores-v2.csv) · [旧编号对照](../catalog/) · [证明与核验](results.md)
+[返回收藏册](../README.md#难度尺子与进度刻度)　·　[十道收藏的分数](#收藏册怎样读)　·　[同题多卡](#同题多卡)　·　[分档规则](#刻度与精度)　·　[493 张评分卡](../catalog/scores-v2.md)　·　[下载 CSV](../catalog/scores-v2.csv)
 
-**2026 年 12 月 30 日起，第五、六层的正式评级采用 v2。** 我们把完整原题放回解决前，估计证明或否定原命题有多难。前人做到哪一步、今天还差什么、我们独立完成了什么、稿件审到哪一步，都单独记录。工具出现的时间、研究用时、悬赏和「未解决」标签不决定难度。筛选时的 `score_now` 不参与分档和平均。
+**我们评的是解决前的完整原题。** 给出证明或反例，完整回答它有多难？前人已经做了多少、今天还差什么、我们独立完成了哪一步、证明审到哪里，分别列在[核验记录](results.md)里。剩余难度 `score_now` 不参与平均或分档。
 
 ## 为什么换标尺
 
-v1 让评者直接报分。同样一句「很难」，评者心中的分数可能相差好几分，中段容易偏高，最难的一批又挤在 120 附近。**分档会影响选题。** 如果一个评分习惯就能把题从 6-medium 推到 6-high，按档位统计的候选池也会跟着变。只把 114 这条线往上挪，仍然不知道两位评者心中的 114 是否相当。
+[正四面体的平移堆积](https://github.com/SRestia/translative-tetrahedron-packing#difficulty-in-our-project)有过一次很具体的分歧。题目只许平移，问正四面体最多能填满多少空间。旧题库最初只拿到 GPT 的 102 分，按 101 的分界列入第六层。后来补上 Claude 的 86 和 Gemini 的 83，三方均值约为 90，又归到第五层。
 
-v2 保留第五、六层原有的六条下界，改用一组固定参照让评者反复比较。三维 Navier–Stokes 给 114 一个共同参照，经典黎曼猜想定在 120，更高的判断单列。各档没有名额限制。同一道题可能换层，**没有通用的 v1 → v2 换算公式**，不能拿两版相减来衡量研究进展。研究框架 v1、v2、v3 另有[时间线](README.md)，论文版本也独立编号。
+**假如当天只试第六层，这道题会不会入选，取决于先看了哪几份评分。** 直接取平均，仍说不清一位评者心中的 102 和另一位心中的 86 分别有多难。用同一套办法给很多难题打分，还发现中间一段偏高，最难的一批则挤在 120 附近，难以区分。
+
+2026 年 12 月 30 日起，第五、六层改用 v2。我们保留原来的分档线，换了确定分数的办法。
+
+- **先给评者共同的参照。** 把四色定理定为 90，有界素数间隔定为 97，Mordell 猜想定为 104。把一道待评题和一组这样的题放在一起，分别排出难易，再结合各自的估分。四面体题这次 GPT 为 89.2，Claude 为 91.1，两方都认为它和四色定理相近。
+- **给最高档一个明确的起点。** 114 对应三维 Navier–Stokes 问题。经典黎曼猜想固定在 120。评者若认为某题更难，还要直接与经典黎曼猜想比较。通过比较后单列为「虚值」，只看相对次序。
+- **让分界处的不确定性看得见。** 距离分档线不超过 2 分的题标为贴线。比如一张卡评 114.2，另一张评 113.2，按规则要分到两档，但相差 1 分不足以判定难度明显不同。
+
+各档没有名额限制。**两版没有通用的换算公式。** 同一道题换档，不能据此推断解题有了进展。下文用[同一批 202 题](#有哪些检验)检验评者的分歧是否缩小。[研究框架](README.md)和论文版本另行编号。
 
 ## 收藏册怎样读
 
-10 道题重评，7 道贴线。下表按 v2 分数从高到低排列，把贴线题放在两档之间。分界行的箭头指向正式归档，统计只计一次。第三、四层 11 道沿用 v1。第五层和第六层由原来的 4 道和 6 道变为各 5 道，合计仍为 21 道。
+10 道题重评，其中 7 道贴线。圆点按实际分数放置，空心圆靠近分界。旧分中第五层 4 道、第六层 6 道，新分中两层各 5 道。第三、四层的 11 道沿用旧分，合计仍为 21 道。
 
-| 位置 | 收藏卡与原题 | 原收藏分 v1 | Claude | GPT | v2 定分 | 正式档位 |
-|:--|:--|--:|--:|--:|--:|:--|
-| **6-high** | — | | | | | |
-| **↕ 114** | S17 · [二维格点 O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass) | 110 | 114.2 | 114.2 | **114.2** | ↑ 6-high |
-| **6-medium** | — | | | | | |
-| **↕ 108** | S16 · [蜂窝格自避游走端距指数](https://github.com/SRestia/honeycomb-endpoint) | 102.7 | 109.2 | 109.4 | **109.3** | ↑ 6-medium |
-|  | S21 · [稀薄玻色气体凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials) | 109.3 | 110.6 | 103.6 | **107.1** | ↓ 6-low |
-| **6-low** | S18 · [三维 Heisenberg 铁磁体磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4) | 104.7 | 105.9 | 105.0 | **105.5** | 6-low |
-|  | S19 · [三维拟正则映射锐可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d) | 105 | 105.2 | 102.5 | **103.8** | 6-low |
-| **5-high** | — | | | | | |
-| **↕ 94** | S14 · [Pólya–Szegő 屈曲](https://github.com/SRestia/polya-szego-buckling) | 97 | 95.4 | 94.1 | **94.8** | ↑ 5-high |
-|  | S13 · [Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive) | 94 | 92.3 | 91.9 | **92.1** | ↓ 5-medium |
-| **5-medium** | S20 · [四面体最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing) | 90 | 91.1 | 89.2 | **90.2** | 5-medium |
-| **↕ 88** | S15 · [Rayleigh 夹持板](https://github.com/SRestia/rayleigh-clamped-plate) | 103 | 92.1 | 86.4 | **89.2** | ↑ 5-medium |
-|  | S12 · [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive) | 86 | 88.4 | 86.9 | **87.7** | ↓ 5-low |
-| **5-low** | — | | | | | |
+<p>
+<picture>
+  <source media="(max-width: 700px)" srcset="ratings-v2-mobile.svg">
+  <img width="100%" src="ratings-v2.svg" alt="第五、六层各 5 道。贴线的 7 道中，O(3) 靠近 114，蜂窝格和 B13 靠近 108，屈曲与 cutoff 靠近 94，夹持板与 LPW 靠近 88。">
+</picture>
+</p>
 
-[逐题结论、形式化与归属](../problems/claude-round10/solved-table.md) · [原题与证明范围](results.md)
+### 逐题对照
+
+空心圆表示贴线。v1 一列保留原收藏分，Claude 和 GPT 两列是本轮 v2 的分数。
+
+| 卡号 | 题目 | v1 | Claude | GPT | v2 | 归档 |
+|:---|:---|---:|---:|---:|---:|:---|
+| S17 | [O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass) | 110 | 114.2 | 114.2 | **114.2** | 6-high ○ |
+| S16 | [蜂窝格端距指数](https://github.com/SRestia/honeycomb-endpoint) | 102.7 | 109.2 | 109.4 | **109.3** | 6-medium ○ |
+| S21 | [玻色气体凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials) | 109.3 | 110.6 | 103.6 | **107.1** | 6-low ○ |
+| S18 | [Dyson 磁化 T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4) | 104.7 | 105.9 | 105.0 | **105.5** | 6-low |
+| S19 | [三维拟正则映射](https://github.com/SRestia/quasiregular-sharp-integrability-3d) | 105 | 105.2 | 102.5 | **103.8** | 6-low |
+| S14 | [Pólya–Szegő 屈曲](https://github.com/SRestia/polya-szego-buckling) | 97 | 95.4 | 94.1 | **94.8** | 5-high ○ |
+| S13 | [Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive) | 94 | 92.3 | 91.9 | **92.1** | 5-medium ○ |
+| S20 | [四面体平移堆积](https://github.com/SRestia/translative-tetrahedron-packing) | 90 | 91.1 | 89.2 | **90.2** | 5-medium |
+| S15 | [Rayleigh 夹持板](https://github.com/SRestia/rayleigh-clamped-plate) | 103 | 92.1 | 86.4 | **89.2** | 5-medium ○ |
+| S12 | [LPW 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive) | 86 | 88.4 | 86.9 | **87.7** | 5-low ○ |
+
+[逐题结论、形式化与归属](../problems/claude-round10/solved-table.md)　·　[原题与证明范围](results.md)
 
 ## 同题多卡
 
@@ -61,7 +76,7 @@ v2 保留第五、六层原有的六条下界，改用一组固定参照让评�
 
 较低的固定点有 10 阶射影平面 78、R(4,5) 71、36 军官 64 和 IMO 1988 第 6 题 30。它们用于定标，不意味着已重评所有低层题。固定点是约定，题卡按所列具体表述独立估计。例如 R3H-06 的无外力三维问题记录为 114.8，定标参照仍是 114。
 
-- **判档**　下界计入本档。规范按未舍入的分判档。发布表沿用定分记录中的 `layer_v2` 和 `near_line`。本批写回时分数已保留一位小数，无法据此独立还原边界处的全部精度。不要重新平均两方显示值或按整数重新分档。
+- **判档**　下界计入本档。题目的年头、名气、悬赏、是否还开放、工具出现的时间和实际研究用时都不决定分数。规范按未舍入的分判档。发布表沿用定分记录中的 `layer_v2` 和 `near_line`。本批写回时分数已保留一位小数，无法据此独立还原边界处的全部精度。不要重新平均两方显示值或按整数重新分档。
 - **贴线**　离 81、88、94、101、108、114 中任一条线不超过 2 分即标记。120 是固定点，不作贴线判据。一般把相差不超过 2 分看作同一水平，114 以上放宽至 3 分。这是读数约定，非统计置信区间。
 - **虚值**　与经典黎曼猜想直接比较，Claude、GPT 各自至少两次判为更难才进入。42 张候选中 31 张通过，旧题 27 张，新题 4 张。其余正式分最高为 120。Schanuel 猜想（L6H-004）定为 120。单方超过 120 也不足以判为虚值，例如 OP56-025 正式分为 117.7。
 
