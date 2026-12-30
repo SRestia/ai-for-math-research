@@ -2,7 +2,9 @@
 
 我希望完整回答有原始出处的数学问题，把同行需要复查的论证和计算公开，并能准确说明我们在前人工作的基础上推进了哪一步。
 
-2026 年 12 月 21–22 日，[二维格点 O(3)](https://github.com/SRestia/o3-lattice-mass) 和[稀薄玻色气体凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials) 先后收入 6-medium。**截至 12 月 30 日，收藏册还没有 6-high 的完整解答。** 现阶段先核清这个档位有哪些由作者明确提出、仍然开放的原题，再根据可检验的数学进展决定投入方向。
+2026 年 12 月 30 日，按[难度标尺 v2](docs/scoring-v2.md)重新看已有的 21 道收藏，第五、六层各 5 道。[二维格点 O(3)](https://github.com/SRestia/o3-lattice-mass) 的收藏卡为 114.2，贴在 6-high 和 6-medium 的分界上，同题另一次评分为 113.2。它此前已通过项目内部审阅。换标尺不增加解答，也不替代外部同行评审。
+
+现阶段先核清高档候选里有哪些由作者明确提出、仍然开放的原题，再根据可检验的数学进展决定投入方向。
 
 [收藏册](docs/results.md) · [怎样核对原题](docs/v3-high.md) · [框架复盘](docs/what-the-framework-optimizes.md) · [未解案例](docs/archive.md#强宇宙监督猜想)
 
@@ -12,15 +14,17 @@
 
 - [Rayleigh 夹持板猜想](https://github.com/SRestia/rayleigh-clamped-plate)。我们独立得到了全维证明。Dai–Sun–Zhang [提交在先](https://arxiv.org/abs/2612.19965)，优先权归他们。这道题在收藏册里记作独立重新发现。
 - [蜂窝格自避游走端距](https://github.com/SRestia/honeycomb-endpoint)。此前的结果允许有例外长度，我们把结论推广到了全部长度。截至 2026 年 12 月 17 日发布前，三家独立检索均未发现更早的全长度解答。证明依赖 OpenAI 尚未经同行评审的 Uniform 预印本定理 1.1，具体依赖和补证见[核验记录](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md)。
-- [三维量子 Heisenberg 铁磁体磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)（6-low，104.7）。Dyson 1956 年预言了自旋波相互作用在磁化中的首项 T⁴ 及其系数；OpenAI 此前证明到 T^{5/2} 格点修正，Goel 12 月 17 日仍把 T⁴ 列为开放。我们对简单立方、每个固定自旋证明了这一项，系数与按 Dyson 散射方程精确求解所得相同。2026 年 12 月 22 日发布前 GPT、Claude 两家独立查新均未见在先证明。正文依赖 OpenAI 尚未经同行评审的 P、O 预印本，附录另证钉扎输入。
-- [三维稀薄玻色气体的基态凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials)（6-medium，109.3）。OpenAI 此前证明了硬球和有界势两类，我们沿用其方法推广到全部非负径向有限程势，包括不可积奇异势和硬核加尾。2026 年 12 月 22 日发布前三家独立查新均未见覆盖全部势类的在先证明。只给出凝聚比的正下界，不断言极限存在。
-- [三维拟正则映射的锐高阶可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)（6-low，105）。二维由 Astala 1994 年证明，我们证明了三维的外伸缩猜想，起点为 W^{1,3}。方法来自 Agazzi 等人的二维投影法。Gehring 1973 年按最大伸缩表述的版本不在范围内。
-- [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)（5-medium，90）。宗传明 2012 年猜想密度为 18/49 与 45/49，格堆积情形 1970 年已知。我们用一份可复算的有理证书证明了任意平移堆积的情形。
-- [二维格点 O(3) 模型的精确低温质量渐近](https://github.com/SRestia/o3-lattice-mass)（6-medium，110）。1990 年 Hasenfratz–Maggiore–Niedermayer 预言了常数，CEPS 1994 写出格点归一化；此前 OpenAI 只对 O(4) 证明了精确渐近。我们证明了 O(3) 原格点自旋的指数质量前因子，相对误差趋零。2026 年 12 月 21 日发布前三家独立查新均未见在先证明。证明依赖 OpenAI 尚未经同行评审的 O3、Pole、Sharp 预印本中的结果，见[核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)。这是收藏册里第一道 6-medium。
+- [三维量子 Heisenberg 铁磁体磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)（6-low，105.5）。Dyson 1956 年预言了自旋波相互作用在磁化中的首项 T⁴ 及其系数；OpenAI 此前证明到 T^{5/2} 格点修正，Goel 12 月 17 日仍把 T⁴ 列为开放。我们对简单立方、每个固定自旋证明了这一项，系数与按 Dyson 散射方程精确求解所得相同。2026 年 12 月 22 日发布前 GPT、Claude 两家独立查新均未见在先证明。正文依赖 OpenAI 尚未经同行评审的 P、O 预印本，附录另证钉扎输入。
+- [三维稀薄玻色气体的基态凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials)（6-low，107.1，贴 108 线）。OpenAI 此前证明了硬球和有界势两类，我们沿用其方法推广到全部非负径向有限程势，包括不可积奇异势和硬核加尾。2026 年 12 月 22 日发布前三家独立查新均未见覆盖全部势类的在先证明。只给出凝聚比的正下界，不断言极限存在。
+- [三维拟正则映射的锐高阶可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)（6-low，103.8）。二维由 Astala 1994 年证明，我们证明了三维的外伸缩猜想，起点为 W^{1,3}。方法来自 Agazzi 等人的二维投影法。Gehring 1973 年按最大伸缩表述的版本不在范围内。
+- [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)（5-medium，90.2）。宗传明 2012 年猜想密度为 18/49 与 45/49，格堆积情形 1970 年已知。我们用一份可复算的有理证书证明了任意平移堆积的情形。
+- [二维格点 O(3) 模型的精确低温质量渐近](https://github.com/SRestia/o3-lattice-mass)（6-high，114.2，贴 114 线）。1990 年 Hasenfratz–Maggiore–Niedermayer 预言了常数，CEPS 1994 写出格点归一化；此前 OpenAI 只对 O(4) 证明了精确渐近。我们证明了 O(3) 原格点自旋的指数质量前因子，相对误差趋零。2026 年 12 月 21 日发布前三家独立查新均未见在先证明。证明依赖 OpenAI 尚未经同行评审的 O3、Pole、Sharp 预印本中的结果，见[核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)。按收录时的 v1 标尺，这是收藏册里第一道 6-medium。
 
 [已完成的证明](README.md#已完成的证明)记录完整答案与归属。[待外审的替代证明](docs/archive.md#待外审的替代证明)和[推进中的题目](docs/archive.md#推进中的题目)单列。收藏册的总数和首解数分开看。
 
 ## 为什么换方法
+
+下文和文末时间表按研究当时的分档回顾。流程版本与[评分版本](docs/scoring-v2.md)分别编号，历史数字保留原口径。
 
 最初几天，我们常在一份证明已经写出来之后，才发现还得回头查两件事。题目现在究竟是什么状态？我们证明的恰好是原题要求的结论吗？后来我们把这两件事提到开工之前做。再往后，最费心的决定变成了另一个问题。手头有几百道候选题，明天还要不要接着做今天这道？
 

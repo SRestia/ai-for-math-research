@@ -1,0 +1,494 @@
+﻿id,title,source,scale,score_v2,layer_v2,near_line,virtual,claude_v2,gpt_v2,catalog_id
+OP56-287,Bloch–Kato 猜想：几何 Galois 表示的 L 函数在中心点的零点阶等于 Bloch–Kato Selmer 群的维数,旧题库,v2,126.2,虚值,false,true,125.2,127.2,OP56-287
+L6H-022,NP 是否包含于 BQP（量子计算机能否在多项式时间内解 NP 完全问题）,旧题库,v2,126.1,虚值,false,true,125.5,126.8,L6H-022
+OP56-560,多项式层级是否无穷（每一层 Σ_k^P 都真包含于 Σ_{k+1}^P）,旧题库,v2,125.9,虚值,false,true,126.6,125.2,OP56-560
+OP56-256,NP 与 coNP 是否相等（等价：是否存在多项式有界的命题证明系统）,旧题库,v2,125.8,虚值,false,true,124.5,127.1,OP56-256
+L6H-098,等变 Tamagawa 数猜想（Burns–Flach 非交换系数形式）：带半单代数作用的动机，其等变 L 函数在 s=0 的首项系数在相对 K 群中精确等于基本线的类,旧题库,v2,125.8,虚值,false,true,123.7,128.0,L6H-098
+Q0105,André 广义周期猜想（任意复子域上的动机）,v3.2,v2,125.8,虚值,false,true,125.4,126.2,
+AT-GEOMETRY-009,Kontsevich 形式周期猜想（Grothendieck 周期猜想的动机表述）,旧题库,v2,125.6,虚值,false,true,125.0,126.1,AT-GEOMETRY-009
+Q1101,AdS/CFT 对应：四维 N=4 超杨–米尔斯理论与 AdS₅×S⁵ 上 IIB 弦论等价,v3.2,v2,125.5,虚值,false,true,125.0,126.1,
+L6H-110,Fukaya–Kato 的 ζ 同构猜想（一般动机的非交换 Iwasawa 主猜想）：L 值首项在任意 p 进 Lie 扩张塔上由 Iwasawa 代数上的一个行列式同构统一给出,旧题库,v2,125.4,虚值,false,true,124.9,125.9,L6H-110
+L6H-044,Tamagawa 数猜想（Bloch–Kato，Fontaine–Perrin-Riou 形式）：Q 上一切纯动机的 L 函数在整点的首项系数由动机与 Galois 上同调精确决定,旧题库,v2,125.3,虚值,false,true,124.8,125.8,L6H-044
+L6H-085,Soulé 猜想：算术概形 ζ 函数在每个整点的零点阶等于其 K′ 理论相应权部分的 Euler 示性数,旧题库,v2,124.9,虚值,false,true,125.0,124.8,L6H-085
+Q1207,BQP 是否包含于多项式层级,v3.2,v2,124.9,虚值,false,true,122.3,127.4,
+OP56-489,Langlands 互反猜想（Clozel 形式）：数域上不可约纯动机的 ℓ 进实现都对应 GL_n 的尖点代数自守表示,旧题库,v2,124.7,虚值,false,true,124.4,125.0,OP56-489
+OP56-468,GL_n 尖点自守 L 函数的广义（大）黎曼猜想：数域上每个尖点自守表示的标准 L 函数非平凡零点都在临界线上,旧题库,v2,124.6,虚值,false,true,124.3,124.9,OP56-468
+L6H-055,指数周期猜想（Fresán–Jossen）：数域上指数动机的周期所生成域的超越次数等于其动机 Galois 群的维数,旧题库,v2,124.6,虚值,false,true,124.3,125.0,L6H-055
+OP56-496,Beilinson–Bloch 猜想：数域上光滑射影簇同调平凡 Chow 群的秩等于中心点 L 函数零点阶,旧题库,v2,124.4,虚值,false,true,122.8,126.0,OP56-496
+L6H-074,四维 N=1 超对称 QCD 的 Seiberg 对偶：两个不同规范群的理论有同一个有相互作用的红外共形场论,旧题库,v2,124.3,虚值,false,true,123.3,125.4,L6H-074
+AT-GEOMETRY-008,Grothendieck 修正的广义 Hodge 猜想,旧题库,v2,124.2,虚值,false,true,125.1,123.4,AT-GEOMETRY-008
+L6H-046,是否存在长度最优的命题证明系统（Krajíček–Pudlák 猜想 CON^N：有限一致性语句无多项式长证明）,旧题库,v2,123.9,虚值,false,true,122.8,124.9,L6H-046
+L6H-015,四维无质量夸克 QCD 的手征对称性自发破缺,旧题库,v2,123.8,虚值,false,true,121.5,126.1,L6H-015
+L6H-040,四维 N=4 超对称杨–米尔斯理论的严格构造与强弱耦合对偶（Montonen–Olive / S 对偶）,旧题库,v2,123.6,虚值,false,true,122.9,124.3,L6H-040
+K7-08,算术级数中素数误差的一致平方根界,旧题库,v2,123.5,虚值,false,true,124.3,122.7,K7-08
+L6H-056,四维 N=2 SU(2) 超杨–米尔斯理论的构造与 Seiberg–Witten 精确低能解,旧题库,v2,123.1,虚值,false,true,123.6,122.5,L6H-056
+L6H-002,Vojta 主猜想（数域上的算术第二基本定理，含代数点的判别式版本）,旧题库,v2,123.1,虚值,false,true,122.5,123.8,L6H-002
+Q0118,p 进 Beilinson 猜想（Perrin-Riou）,v3.2,v2,123.1,虚值,false,true,121.1,125.0,
+OP56-026,真空 Einstein 方程的终态猜想,旧题库,v2,122.8,虚值,false,true,121.4,124.2,OP56-026
+L6H-078,Clozel 猜想 4.5：数域上 GL_n 的每个代数尖点自守表示都来自一个不可约纯动机,旧题库,v2,122.8,虚值,false,true,121.5,124.2,L6H-078
+OP56-382,Beilinson 猜想（非临界区 w≤−3）：Beilinson 正则子为同构，且其行列式给出 L 函数首项系数,旧题库,v2,122.6,虚值,false,true,121.2,123.9,OP56-382
+OP56-503,剪切流向湍流的转捩属有向渗流普适类（平面 Couette 流）,旧题库,v2,122.2,虚值,false,true,121.5,122.9,OP56-503
+L6H-100,Flach–Morin（Lichtenbaum）Weil-étale 特殊值猜想：在有限生成、对偶与比较等前提下，真正则算术概形 ζ 函数在每个整数点的零点阶与首项系数由 Weil-étale 上同调整式决定,旧题库,v2,122.2,虚值,false,true,120.3,124.1,L6H-100
+OP56-481,Buzzard–Gee 猜想：数域上任意约化群的 L-代数自守表示都附有 ^LG 值 p 进 Galois 表示（含局部–整体相容）,旧题库,v2,121.8,虚值,false,true,121.6,122.0,OP56-481
+OP56-315,Fontaine–Mazur 猜想（一般维数）：几乎处处非分歧且在 p 处 de Rham 的不可约 p 进 Galois 表示都来自几何,旧题库,v2,120.0,6-high,false,false,120.1,121.4,OP56-315
+OP56-469,零点线性无关假设（LI）：Dirichlet L 函数非负虚部零点在 Q 上线性无关,旧题库,v2,120.0,6-high,false,false,119.2,126.5,OP56-469
+OP56-530,Campana 算术特殊性猜想（IIIA）：数域上的光滑射影簇潜在稠密当且仅当它是 Campana 特殊的,旧题库,v2,120.0,6-high,false,false,123.0,119.9,OP56-530
+OP56-373,Murre 猜想：光滑射影簇的 Chow–Künneth 分解存在，并给出 Chow 群上的 Bloch–Beilinson 滤过,旧题库,v2,120.0,6-high,false,false,118.9,121.8,OP56-373
+OP56-257,P 与 PSPACE 是否相等,旧题库,v2,120.0,6-high,false,false,121.8,118.5,OP56-257
+OP56-349,数域（特征零有限生成域）上的 Tate 猜想：每个 Galois 不变的 ℓ 进上同调类都是代数闭链类（所有余维）,旧题库,v2,120.0,6-high,false,false,121.7,122.5,OP56-349
+OP56-350,P 与 NC 是否相等（每个多项式时间问题能否高效并行化）,旧题库,v2,120.0,6-high,false,false,121.9,119.2,OP56-350
+L6H-037,由牛顿粒子系统在固定密度下推导不可压 Navier–Stokes–Fourier 方程（Hilbert 第六问题的耗散层面，含 Green–Kubo 黏度）,旧题库,v2,120.0,6-high,false,false,119.2,121.3,L6H-037
+L6H-014,四维 SU(N) 杨–米尔斯理论在连续极限中的禁闭：β→∞ 时重整化 Wilson 圈有正的物理弦张力,旧题库,v2,120.0,6-high,false,false,120.6,119.8,L6H-014
+L6H-016,强 BSD 猜想：有理数域上每条椭圆曲线的 L 函数首项系数公式（含 Sha 有限）,旧题库,v2,120.0,6-high,false,false,121.2,120.3,L6H-016
+L6H-028,P 是否等于 NP∩coNP（P≠NP 的加强：存在有短证明与短反证但无多项式算法的问题）,旧题库,v2,120.0,6-high,false,false,124.6,124.4,L6H-028
+L6H-039,PPAD 是否等于 FP（双人博弈 Nash 均衡能否在多项式时间内求出）,旧题库,v2,120.0,6-high,false,false,123.2,126.7,L6H-039
+L6H-024,E 的电路规模问题,旧题库,v2,120.0,6-high,false,false,120.1,124.7,L6H-024
+AT-CLAY-002,P 与 NP 是否相等,旧题库,v2,120.0,6-high,false,false,124.4,124.3,AT-CLAY-002
+K1-23,有理 Hodge 猜想,旧题库,v2,120.0,6-high,false,false,120.4,122.2,K1-23
+L6H-045,构造四维量子色动力学（含动力学夸克的非阿贝尔规范理论，Simon 第 14A 题）,旧题库,v2,120.0,6-high,false,false,117.8,122.7,L6H-045
+L6H-070,构造四维手征非阿贝尔规范理论（无反常复表示 Weyl 费米子，如三代 SU(5) 的 10⊕5̄）,旧题库,v2,120.0,6-high,false,false,119.0,123.2,L6H-070
+L6H-089,BFSS 矩阵理论猜想的散射形式：N→∞ 时超对称矩阵量子力学的散射矩阵是否给出十一维洛伦兹不变、低能为十一维超引力的理论,旧题库,v2,120.0,6-high,false,false,119.9,125.9,L6H-089
+L6H-004,Schanuel 猜想：n 个 ℚ-线性无关复数及其指数中至少 n 个代数无关,旧题库,v2,120.0,6-high,false,false,121.1,123.3,L6H-004
+L6H-105,高密度 QCD 的色味锁定：三味无质量夸克物质在重子化学势趋于无穷时是否总是手征破缺的重子超流体,旧题库,v2,120.0,6-high,false,false,118.5,126.2,L6H-105
+L6H-043,BPP 是否严格包含于 BQP（量子多项式时间是否严格强于经典随机多项式时间）,旧题库,v2,120.0,6-high,false,false,120.5,123.4,L6H-043
+K8-15,交换算术电路计算 permanent 能否次指数,旧题库,v2,120.0,6-high,false,false,117.6,123.9,K8-15
+Q0111,Grothendieck 周期猜想的闭链形式 GPC^k,v3.2,v2,120.0,6-high,false,false,122.4,121.7,
+OP56-502,动机 t 结构的存在性：有理系数 Voevodsky 动机范畴上存在使 Betti 实现 t 正合并限制到几何动机的 t 结构,旧题库,v2,119.9,6-high,false,false,119.9,120.0,OP56-502
+Q0705,复数域 BSS 模型的 P≠NP（Hilbert 零点定理判定无多项式时间算法）,v3.2,v2,119.9,6-high,false,false,119.9,120.0,
+L6H-096,Artin 猜想：Spec Z 上真（proper）概形的 Brauer 群有限（正则算术概形情形）,旧题库,v2,119.8,6-high,false,false,118.3,121.3,L6H-096
+OP56-258,对数空间 L 与多项式时间 P 是否相等,旧题库,v2,119.6,6-high,false,false,119.1,120.1,OP56-258
+OP56-285,Hasse–Weil 猜想：数域上光滑射影簇的 Hasse–Weil L 函数可亚纯延拓并满足函数方程,旧题库,v2,119.5,6-high,false,false,120.2,118.7,OP56-285
+AT-GEOMETRY-004,有限域上强 Tate 猜想（所有余维的 ζ 函数极点阶）,旧题库,v2,119.4,6-high,false,false,119.5,119.3,AT-GEOMETRY-004
+Q0204,L 函数族低位零点的普适性猜想（Universality Conjecture; Katz–Sarnak 型低位零点猜想的 Sarnak–Shin–Templier 形式）,v3.2,v2,119.4,6-high,false,false,118.8,120.0,
+L6H-003,Bombieri–Lang 猜想：数域上一般型簇的有理点不 Zariski 稠密（Lang 强形式：特殊集外只有有限多点）,旧题库,v2,119.2,6-high,false,false,119.8,118.6,L6H-003
+L6H-050,"六维 (2,0) 超共形场论的存在性：四维以上是否存在有相互作用的幺正量子场论",旧题库,v2,119.1,6-high,false,false,115.3,122.8,L6H-050
+L6H-031,"Langlands 第一问题：一般约化群自守 L 函数 L(s,π,r) 的亚纯延拓与函数方程",旧题库,v2,119.1,6-high,false,false,119.8,118.4,L6H-031
+L6H-021,GUE 假设：ζ 函数零点的全部 n 级相关等于正弦核行列式（无支撑限制）,旧题库,v2,119.1,6-high,false,false,118.9,119.3,L6H-021
+Q0208,Zagier 多重 ζ 值维数猜想（Zagier's dimension conjecture for multiple zeta values）,v3.2,v2,119.1,6-high,false,false,118.4,119.8,
+OP56-300,GL_n 的广义 Ramanujan 猜想：数域上尖点自守表示的每个局部分量都缓增,旧题库,v2,119.0,6-high,false,false,117.6,120.3,OP56-300
+OP56-333,Berman–Hartmanis 同构猜想：所有 NP 完全集彼此多项式时间同构,旧题库,v2,118.9,6-high,false,false,116.5,121.2,OP56-333
+Q0117,Fontaine 猜想：几何 ℓ 进表示范畴的上同调维数为 1,v3.2,v2,118.9,6-high,false,false,116.9,120.9,
+Q1206,两味无质量 QCD 有限温手征相变的普适类,v3.2,v2,118.9,6-high,false,false,118.3,119.4,
+OP56-314,Deligne 临界值猜想：临界动机的 L 值是 Deligne 周期 c⁺ 的有理倍数,旧题库,v2,118.7,6-high,false,false,117.4,120.0,OP56-314
+OP56-286,Bass 猜想：有限型正则 ℤ-概形的代数 K 群都有限生成,旧题库,v2,118.6,6-high,false,false,116.1,121.2,OP56-286
+L6H-073,数域上的 Arthur–Ramanujan 猜想：一般分裂约化群离散自守谱的非缓增性由同一个 SL₂→Ĝ 统一给出,旧题库,v2,118.6,6-high,false,false,118.0,119.2,L6H-073
+R3H-05,四维连续纯杨–米尔斯理论存在性与质量隙,旧题库,v2,118.6,6-high,false,false,118.0,119.2,R3H-05
+Q1212,由 QCD 确定强子总截面在高能的函数形式,v3.2,v2,118.6,6-high,false,false,118.2,119.1,
+Q1217,四维量子杨–米尔斯理论在任意四维流形上的存在性,v3.2,v2,118.5,6-high,false,false,118.5,118.6,
+OP56-205,Borel 猜想：每个代数无理数在每个整数进制下都是正规数,旧题库,v2,118.4,6-high,false,false,116.9,119.9,OP56-205
+L6H-064,Hilbert 第十二问题（Kronecker 青春之梦）的一般数域情形：对任意数域 K 给出生成其最大阿贝尔扩张的显式（解析）函数特殊值,旧题库,v2,118.4,6-high,false,false,119.2,117.6,L6H-064
+OP56-206,是否存在无穷多个 Mersenne 素数,旧题库,v2,118.3,6-high,false,false,115.2,121.4,OP56-206
+OP56-581,Lennard-Jones 流体气液临界点属三维 Ising 普适类,旧题库,v2,118.2,6-high,false,false,117.6,118.8,OP56-581
+Q1009,莫比乌斯函数扭转的特征和与 ζ 和：优于平方根的抵消,v3.2,v2,118.2,6-high,false,false,115.6,120.7,
+Q1205,SU(N) 规范理论的临界味数 N_f^c,v3.2,v2,118.2,6-high,false,false,120.0,116.4,
+OP56-461,壁面湍流平均速度的对数律（von Kármán–Prandtl）,旧题库,v2,118.0,6-high,false,false,115.8,120.1,OP56-461
+AT-GEOMETRY-003,有限域上的 Beilinson 猜想（有理等价与数值等价）,旧题库,v2,118.0,6-high,false,false,117.5,118.4,AT-GEOMETRY-003
+L6H-053,Hodge 类是否都是动机化的（André；等价地：Mumford–Tate 群等于 André 动机 Galois 群）,旧题库,v2,117.9,6-high,false,false,118.0,117.7,L6H-053
+L6H-059,三维 Anderson 金属–绝缘体转变的临界指数：存在性与对无序分布的普适性,旧题库,v2,117.9,6-high,false,false,117.1,118.7,L6H-059
+Q0107,Tate–Shafarevich 群的有限性（数域上的阿贝尔簇）,v3.2,v2,117.8,6-high,false,false,116.4,119.2,
+OP56-025,渐近平坦真空初值的强宇宙监督猜想（Christodoulou 表述）,旧题库,v2,117.7,6-high,false,false,114.2,121.1,OP56-025
+OP56-467,Schinzel 假设 H：满足无固定素因子条件的不可约整系数多项式组同时取素数值无穷多次,旧题库,v2,117.7,6-high,false,false,118.0,117.4,OP56-467
+OP56-426,二维硬盘流体的长时间尾与对数超扩散（Alder–Wainwright 尾）,旧题库,v2,117.7,6-high,false,false,113.5,121.9,OP56-426
+L6H-090,D0 膜黑洞的能量公式能否由超对称矩阵量子力学严格导出：E/N²≈7.41 T^{14/5},旧题库,v2,117.7,6-high,false,false,115.2,120.1,L6H-090
+Q0116,Kato 动机 abc／Vojta 型猜想,v3.2,v2,117.7,6-high,false,false,119.5,116.0,
+Q1202,四维 N=1 纯超杨–米尔斯理论的禁闭、质量隙与真空个数,v3.2,v2,117.7,6-high,false,false,117.8,117.6,
+L6H-042,EXP 是否不包含于 P/poly（指数时间问题能否都由多项式规模电路计算）,旧题库,v2,117.6,6-high,false,false,118.2,117.1,L6H-042
+Q0104,p 进 Birch–Swinnerton-Dyer 猜想（Mazur–Tate–Teitelbaum）,v3.2,v2,117.6,6-high,false,false,117.7,117.5,
+Q0502,紧 Cauchy 面真空初值的强宇宙监督猜想,v3.2,v2,117.6,6-high,false,false,115.5,119.7,
+OP56-490,Beilinson 零闭链猜想：Q̄ 上光滑射影簇的 Albanese 映射在零度零闭链上单射（F²(X_Q̄)=0）,旧题库,v2,117.4,6-high,false,false,115.6,119.2,OP56-490
+L6H-108,Song–Tian 解析极小模型纲领：Kähler–Ricci 流经有限次手术把射影流形变到极小模型，并以 Gromov–Hausdorff 意义收敛到典范模型上的典范度量,旧题库,v2,117.4,6-high,false,false,114.8,119.9,L6H-108
+AT-GEOMETRY-006,Kimura 的 Chow 动机有限维猜想,旧题库,v2,117.3,6-high,false,false,117.3,117.3,AT-GEOMETRY-006
+AT-GEOMETRY-007,Green–Griffiths–Lang 猜想（一般型与整曲线的共同例外集）,旧题库,v2,117.2,6-high,false,false,115.9,118.5,AT-GEOMETRY-007
+L6H-106,Jannsen 猜想：数域上光滑射影簇 ℓ 进上同调的 Galois H² 在权非临界处消失（Leopoldt 猜想的动机推广）,旧题库,v2,117.1,6-high,false,false,116.7,117.5,L6H-106
+Q0101,Mumford–Tate 猜想（一般光滑固有簇）,v3.2,v2,117.1,6-high,false,false,117.3,116.8,
+Q0801,Hardy–Littlewood 素数 k 元组渐近猜想,v3.2,v2,117.1,6-high,false,false,117.6,116.6,
+Q1216,四维杨–米尔斯理论的孤立单粒子态（上隙）,v3.2,v2,117.1,6-high,false,false,119.0,115.2,
+OP56-491,TC⁰ 是否真包含于 NC¹（常深度阈值电路与对数深度公式的分离）,旧题库,v2,117.0,6-high,false,false,114.8,119.2,OP56-491
+L6H-092,"Goncharov 多重对数复形猜想：任意域的有理代数 K 理论由高阶 Bloch 群复形算出（H^i(B^•(F,n))≅gr^n_γ K_{2n−i}(F)_Q）",旧题库,v2,117.0,6-high,false,false,118.2,115.8,L6H-092
+AT-GEOMETRY-002,Voevodsky 的代数闭链外积幂零猜想,旧题库,v2,117.0,6-high,false,false,116.2,117.9,AT-GEOMETRY-002
+Q0209,Emerton–Gee–Hellmann 整体猜想：志村簇的上同调等于整体 Galois 表示栈上凝聚层的上同调（global categorical p-adic Langlands conjecture for Shimura varieties）,v3.2,v2,117.0,6-high,false,false,115.2,118.8,
+OP56-456,确定性 Kuramoto–Sivashinsky 方程的大尺度涨落属 KPZ 普适类（Yakhot 猜想）,旧题库,v2,116.9,6-high,false,false,113.9,119.9,OP56-456
+OP56-437,"Malle 猜想（弱形式，任意有限群）：G-Galois 扩张数满足 X^{a(G)} ≪ N(X,G,K) ≪ X^{a(G)+ε}",旧题库,v2,116.9,6-high,false,false,116.1,117.7,OP56-437
+OP56-124,四维连续量子电动力学是平凡的还是可以非平凡地构造（QED₄）,旧题库,v2,116.9,6-high,false,false,114.0,119.8,OP56-124
+A1-36,Baker 显式 abc 不等式,旧题库,v2,116.9,6-high,false,false,118.3,115.6,A1-36
+AT-PHYSICS-003,三维均匀量子电子气的 Wigner 结晶,旧题库,v2,116.9,6-high,false,false,114.4,119.4,AT-PHYSICS-003
+L6H-088,平面 N=4 超杨–米尔斯的 Wilson 圈在强耦合下是否由双曲空间极小曲面的面积给出（AdS/CFT 的一个精确数学命题）,旧题库,v2,116.8,6-high,false,false,113.5,120.1,L6H-088
+L6H-010,通有紧双曲曲面的 Laplace 能级间距服从 GOE（Bohigas–Giannoni–Schmit 量子混沌猜想，双曲曲面形式）,旧题库,v2,116.7,6-high,false,false,116.3,117.1,L6H-010
+OP56-137,由牛顿粒子系统在流体力学标度下直接推导可压缩 Euler 方程（Morrey 纲领）,旧题库,v2,116.6,6-high,false,false,114.3,119.0,OP56-137
+OP56-312,π 是否在每个整数进制 b≥2 下都正规（绝对正规）,旧题库,v2,116.6,6-high,false,false,116.6,116.6,OP56-312
+Q0213,Arthur 整体重数公式猜想（Arthur's conjecture on the discrete spectrum; Arthur multiplicity formula）,v3.2,v2,116.6,6-high,false,false,117.4,115.8,
+OP56-144,Sinai 台球的能级间距是否服从 GOE 分布（Bohigas–Giannoni–Schmit 猜想）,旧题库,v2,116.5,6-high,false,false,114.8,118.1,OP56-144
+OP56-274,终极 L 猜想（Woodin）,旧题库,v2,116.5,6-high,false,false,111.8,121.2,OP56-274
+OP56-024,真空 Einstein 方程的弱宇宙监督猜想,旧题库,v2,116.4,6-high,false,false,115.1,117.6,OP56-024
+OP56-482,"Griffiths–Vojta 第二基本定理猜想：全纯曲线的 m(D,r)+T_K(r) ≤ εT_A(r)（例外集只依赖 X,D,A,ε）",旧题库,v2,116.4,6-high,false,false,117.4,115.5,OP56-482
+L6H-107,Langlands–Kottwitz：一切志村簇的 Hasse–Weil ζ 函数都由自守 L 函数表出（Baily–Borel 紧化交上同调的自守性）,旧题库,v2,116.4,6-high,false,false,116.0,116.9,L6H-107
+OP56-546,"广义 Bloch 猜想（Voisin 表述）：H^{p,q}=0（p≠q, p<c）则低维 Chow 群的循环类映射单射",旧题库,v2,116.3,6-high,false,false,116.6,115.9,OP56-546
+OP56-515,Ash–Sinnott–Doud–Pollack 猜想：n≥3 维满足严格奇偶条件的不可约模 p Galois 表示都出现在 GL_n(ℤ) 同余子群的上同调中（Serre 猜想的 GL_n 推广）,旧题库,v2,116.2,6-high,false,false,114.2,118.2,OP56-515
+OP56-499,L 与 NL 是否相等（有向图 s–t 连通性能否在确定性对数空间内判定）,旧题库,v2,116.2,6-high,false,false,117.7,114.8,OP56-499
+Q1501,陷俘面猜想,v3.2,v2,116.2,6-high,false,false,113.5,118.8,
+OP56-545,Campana 双曲特殊性猜想（IIIH）：紧 Kähler 流形的 Kobayashi 伪距离恒为零当且仅当它是特殊的,旧题库,v2,116.1,6-high,false,false,115.9,116.4,OP56-545
+OP56-138,非谐链平衡态能量关联的 KPZ 声峰与 5/3-Lévy 热峰,旧题库,v2,116.1,6-high,false,false,114.5,117.7,OP56-138
+AT-CLAY-001,Birch–Swinnerton-Dyer 猜想（有理数域秩公式）,旧题库,v2,116.1,6-high,false,false,116.0,116.2,AT-CLAY-001
+L6H-001,abc 猜想（Masser–Oesterlé，非显式形式）,旧题库,v2,116.1,6-high,false,false,115.4,116.7,L6H-001
+B1-11@R1,Riemann ζ函数全部非平凡零点是否均为单零点？,旧题库,v2,116.1,6-high,false,false,115.9,116.2,B1-11@R1
+Q0504,二维湍流逆级串的零涡线是 SLE₆（共形不变性猜想）,v3.2,v2,116.1,6-high,false,false,117.0,115.2,
+Q0703,BPP=P 猜想（去随机化）,v3.2,v2,116.1,6-high,false,false,117.0,115.3,
+Q1003,光滑射影簇上的整 Hodge 结构变分是否都来自几何,v3.2,v2,116.1,6-high,false,false,117.3,114.8,
+L6H-071,Svetitsky–Yaffe 猜想：四维 SU(2) 格点规范理论的有限温度退禁闭相变属三维 Ising 普适类,旧题库,v2,116.0,6-high,true,false,115.7,116.3,L6H-071
+SX-12,三维自避游走的尺寸与计数指数,旧题库,v2,116.0,6-high,true,false,116.7,115.4,SX-12
+L6H-013,四维非阿贝尔格点规范理论在一切耦合下的 Wilson 面积律（夸克禁闭）,旧题库,v2,115.9,6-high,true,false,115.1,116.6,L6H-013
+SX-06,Lefschetz 标准猜想,旧题库,v2,115.9,6-high,true,false,115.7,116.0,SX-06
+NT-16,Montgomery 的 ζ 零点对关联猜想,旧题库,v2,115.9,6-high,true,false,116.1,115.6,NT-16
+Q0115,Kato 动机高度有限性猜想,v3.2,v2,115.9,6-high,true,false,114.4,117.3,
+Q1004,G-算子是否都来自几何,v3.2,v2,115.9,6-high,true,false,116.0,115.8,
+OP56-310,Keating–Snaith 矩猜想：ζ 函数在临界线上 2k 阶矩的精确渐近（k≥3）,旧题库,v2,115.8,6-high,true,false,115.8,115.9,OP56-310
+OP56-538,三维堵塞堆积的小间隙指数等于无穷维平均场值 γ≈0.41269,旧题库,v2,115.8,6-high,true,false,113.5,118.1,OP56-538
+SX-16,Linnik 常数是否等于 1,旧题库,v2,115.8,6-high,true,false,117.1,114.5,SX-16
+Q1005,数域上光滑簇的几何不可约 p 进局部系统是否来自几何,v3.2,v2,115.8,6-high,true,false,116.8,114.8,
+OP56-465,"指数对猜想：(ε, 1/2+ε) 对每个 ε>0 都是指数对",旧题库,v2,115.7,6-high,true,false,116.1,115.2,OP56-465
+L6H-017,Artin 全纯猜想：数域上非平凡不可约 Artin 表示的 L 函数为整函数,旧题库,v2,115.7,6-high,true,false,117.7,113.7,L6H-017
+AT-GEOMETRY-005,Parshin 猜想（有限域上正次数代数 K 群的挠性）,旧题库,v2,115.7,6-high,true,false,114.8,116.5,AT-GEOMETRY-005
+Q0408,哪些紧七维流形容许和乐群为 G₂ 的度量,v3.2,v2,115.7,6-high,true,false,115.7,115.7,
+Q1208,SU(3) 规范理论静夸克势的 1/r 弦修正,v3.2,v2,115.6,6-high,true,false,115.8,115.3,
+OP56-401,Frege 证明系统的超多项式长度下界,旧题库,v2,115.5,6-high,true,false,115.8,115.2,OP56-401
+L6H-063,由多体 Schrödinger 方程无条件推导可压缩 Euler 方程（Nachtergaele–Yau 定理去掉“量子 Boltzmann 假设”与截断假设）,旧题库,v2,115.5,6-high,true,false,115.4,115.6,L6H-063
+Q0802,Hardy–Littlewood 猜想 A（二元 Goldbach 表示数渐近公式）,v3.2,v2,115.5,6-high,true,false,117.8,113.1,
+OP56-580,三维 Gross–Pitaevskii 方程量子湍流的 Kolmogorov k^{−5/3} 能谱,旧题库,v2,115.4,6-high,true,false,117.2,113.7,OP56-580
+L6H-076,广义 Sato–Tate 猜想（Serre）：数域上任意光滑射影簇的归一化 Frobenius 共轭类在 Sato–Tate 群中按 Haar 测度等分布,旧题库,v2,115.4,6-high,true,false,121.2,109.6,L6H-076
+A1-47,一般双矩阵博弈是否存在加性 Nash 均衡 PTAS,旧题库,v2,115.4,6-high,true,false,122.8,108.0,A1-47
+L6H-030,新 d'Alembert 佯谬：绕物体流动的阻力在无穷 Reynolds 数极限是否不消失,旧题库,v2,115.4,6-high,true,false,114.2,116.6,L6H-030
+K7-07,所有既约剩余类中最小素数的最大值,旧题库,v2,115.4,6-high,true,false,116.2,114.7,K7-07
+Q0212,Coates–Perrin-Riou 的 p 进 L 函数存在猜想（existence of p-adic L-functions attached to motives over Q）,v3.2,v2,115.4,6-high,true,false,115.9,114.8,
+OP56-501,动机保守性猜想：有理系数几何 Voevodsky 动机范畴上的 Betti 实现函子保守（检测零对象）,旧题库,v2,115.3,6-high,true,false,115.5,115.1,OP56-501
+AT-PHYSICS-002,从量子库仑哈密顿量证明中性原子体系在零温结晶,旧题库,v2,115.3,6-high,true,false,113.4,117.3,AT-PHYSICS-002
+Q0201,Prasanna–Venkatesh 动机作用猜想（Prasanna–Venkatesh conjecture; motivic action conjecture）,v3.2,v2,115.3,6-high,true,false,117.3,113.2,
+Q0503,渐近平坦真空初值在极大切片规范下的整体存在猜想,v3.2,v2,115.3,6-high,true,false,113.1,117.5,
+Q1201,四维 SU(N) 纯规范理论大 N 的 θ 依赖,v3.2,v2,115.3,6-high,true,false,117.2,113.3,
+OP56-142,三维 Anderson 模型是否只有两条锐利的迁移率边,旧题库,v2,115.2,6-high,true,false,113.6,116.8,OP56-142
+L6H-058,三维 Edwards–Anderson 自旋玻璃低温相的结构：纯态只有一对还是不可数多对（复本对称破缺、混沌对与液滴图像之争）,旧题库,v2,115.2,6-high,true,false,115.4,115.0,L6H-058
+Q0103,混合 Hodge 结构变分的 Zilber–Pink 猜想（非典型轨迹）,v3.2,v2,115.2,6-high,true,false,114.5,116.0,
+OP56-529,"Lang–Trotter 猜想（固定 Frobenius 迹）：非 CM 椭圆曲线 E/Q 使 a_p(E)=r 的素数个数 ~ C_{E,r}√x/log x",旧题库,v2,115.0,6-high,true,false,115.8,114.1,OP56-529
+OP56-528,Ihara 嵌入 G_Q→ĜT 是否满射（绝对 Galois 群是否等于 profinite Grothendieck–Teichmüller 群）,旧题库,v2,115.0,6-high,true,false,112.0,118.1,OP56-528
+OP56-475,Skorobogatov 猜想：数域上 K3 曲面的 Hasse 原理与弱逼近的失效都由 Brauer–Manin 障碍解释,旧题库,v2,114.9,6-high,true,false,115.5,114.4,OP56-475
+OP56-340,Colliot-Thélène 猜想：有理连通簇上 Brauer–Manin 障碍是有理点稠密的唯一障碍,旧题库,v2,114.9,6-high,true,false,114.4,115.5,OP56-340
+OP56-448,FPUT 链在热力学极限中是否热化（从非平衡态趋向 Gibbs 测度）,旧题库,v2,114.9,6-high,true,false,114.3,115.5,OP56-448
+L6H-006,三维 Ising 临界指数的普适性：各向异性最近邻耦合下指数与耦合比无关（Simon 第 8B 题）,旧题库,v2,114.9,6-high,true,false,114.0,115.7,L6H-006
+Q0907,平面多项式向量场的极限环个数是否有次数的多项式上界,v3.2,v2,114.9,6-high,true,false,115.5,114.2,
+R3H-06,三维无外力 Navier–Stokes 整体光滑性,旧题库,v2,114.8,6-high,true,false,114.6,114.9,R3H-06
+OP56-578,双层蜂窝格自旋 1/2 Heisenberg 反铁磁体的 Néel–二聚体量子相变,旧题库,v2,114.7,6-high,true,false,115.1,114.3,OP56-578
+OP56-342,Shub–Smale τ 猜想（Smale 第四问题）：整系数单变量多项式的整数零点数是否被直线程序长度多项式控制,旧题库,v2,114.7,6-high,true,false,114.9,114.5,OP56-342
+OP56-181,Berry 随机波猜想：负曲率或散射台球高频本征函数的局部极限为高斯随机波,旧题库,v2,114.7,6-high,true,false,113.8,115.7,OP56-181
+OP56-180,真空宇宙学时空的渐近几何化（Fischer–Moncrief 纲领）,旧题库,v2,114.6,6-high,true,false,112.9,116.3,OP56-180
+L6H-066,固定密度硬球气体中标记粒子的布朗运动（自扩散系数的存在与正性，纯牛顿动力学）,旧题库,v2,114.6,6-high,true,false,113.4,115.9,L6H-066
+L6H-052,GL_d(F) 的范畴 p 进局部 Langlands 猜想（Emerton–Gee–Hellmann）,旧题库,v2,114.6,6-high,true,false,113.2,116.0,L6H-052
+L6H-081,Fargues–Scholze 范畴局部 Langlands 猜想（一般拟分裂约化群）：Bun_G 上 ℓ 进层范畴等价于 L-参数栈上的凝聚复形范畴,旧题库,v2,114.6,6-high,true,false,112.9,116.3,L6H-081
+SX-07,Hodge 型标准猜想,旧题库,v2,114.6,6-high,true,false,115.2,113.9,SX-07
+OP56-353,Fano 簇上的 Manin 猜想（薄集版本）：去掉一个薄集后反典范高度有理点数 ~ c·T(log T)^{ρ−1},旧题库,v2,114.5,6-high,true,false,115.7,113.3,OP56-353
+L6H-065,Zilber–Pink 猜想（Pink 的混合 Shimura 簇形式）：Hodge 一般子簇与余维 > dim Z 的特殊子簇之并的交不 Zariski 稠密,旧题库,v2,114.5,6-high,true,false,113.8,115.1,L6H-065
+SX-19,Lang–Trotter 指定 Frobenius 域渐近式,旧题库,v2,114.5,6-high,true,false,116.2,112.9,SX-19
+SX-23,一般算术电路的确定性恒等测试,旧题库,v2,114.5,6-high,true,false,114.9,114.0,SX-23
+L6H-087,Deligne 绝对 Hodge 猜想：复光滑射影簇上的每个 Hodge 类都是绝对 Hodge 类,旧题库,v2,114.4,6-high,true,false,114.4,114.4,L6H-087
+OP56-214,二维玻色有隙相是否由酉模范畴与手征中心荷完全分类,旧题库,v2,114.3,6-high,true,false,112.1,116.5,OP56-214
+K3-15,四维格点 Yang–Mills 全耦合质量隙,旧题库,v2,114.3,6-high,true,false,115.0,113.6,K3-15
+Q0501,真空宇宙学时空的整体常平均曲率叶状化猜想,v3.2,v2,114.3,6-high,true,false,114.2,114.4,
+OP56-564,NEXP 是否不包含于 P/poly（非确定指数时间能否被多项式规模电路族计算）,旧题库,v2,114.2,6-high,true,false,114.9,113.5,OP56-564
+OP56-557,三维立方各向异性磁体的临界点不同于 O(3) Heisenberg 普适类,旧题库,v2,114.2,6-high,true,false,113.0,115.4,OP56-557
+L6H-027,正特征（及混合特征）任意维奇点消解：每个约化拟优秀概形（特别是完美域上任意维代数簇）都有消解,旧题库,v2,114.2,6-high,true,false,111.7,116.7,L6H-027
+L6H-086,变分 Hodge 猜想（Grothendieck 1966）：光滑射影族中一条纤维上的代数类若延拓为平坦截面，则在每条纤维上都是代数类,旧题库,v2,114.2,6-high,true,false,114.3,114.0,L6H-086
+L6H-095,Kohn–Luttinger 超导：纯排斥的三维弱耦合费米气体在足够低温下是否必有费米子对凝聚,旧题库,v2,114.2,6-high,true,false,112.4,116.0,L6H-095
+S17,二维格点 O(3) 模型的精确质量渐近,收藏册,v2,114.2,6-high,true,false,114.2,114.2,A2-30
+Q0110,Artin–Tate 猜想（有限域上的曲面）,v3.2,v2,114.2,6-high,true,false,114.4,114.1,
+OP56-449,蜂窝格 Hubbard 模型的半金属–反铁磁量子相变（Gross–Neveu–Heisenberg 普适类）,旧题库,v2,114.1,6-high,true,false,113.4,114.8,OP56-449
+OP56-414,半满最低朗道能级（ν=1/2，库仑）的复合费米液体：无能隙与 2k_F 奇性,旧题库,v2,114.1,6-high,true,false,113.3,114.9,OP56-414
+OP56-383,任意数域上椭圆曲线的模性（含既非全实也非 CM 的数域）,旧题库,v2,114.1,6-high,true,false,113.5,114.7,OP56-383
+L6H-051,三维临界 Ising 模型的标度极限存在、非高斯且共形协变（三维 Ising 共形场论的构造）,旧题库,v2,114.1,6-high,true,false,113.7,114.5,L6H-051
+OP56-544,三维无序 Bose–Hubbard 模型超流–玻色玻璃临界点：动力学指数 z=3,旧题库,v2,114.0,6-high,true,false,113.3,114.7,OP56-544
+OP56-477,Langlands 函子性猜想（弱形式）：任一 L 群同态下，数域上每个自守表示都有函子性转移,旧题库,v2,114.0,6-high,true,false,123.9,104.1,OP56-477
+OP56-539,最小电路规模问题 MCSP 在确定性多项式时间多一归约下是否 NP 难,旧题库,v2,114.0,6-high,true,false,113.4,114.6,OP56-539
+L6H-061,矩阵乘法指数 ω 是否等于 2（确定 ω 的精确值）,旧题库,v2,114.0,6-high,true,false,113.6,114.4,L6H-061
+R3H-03,数域上光滑射影双曲曲线的算术基本群截面,旧题库,v2,114.0,6-high,true,false,114.0,114.1,R3H-03
+OP56-440,Rubin–Stark 猜想：高阶 Stark 元存在于 Rubin 格中（任意秩 r 的阿贝尔 Stark 猜想）,旧题库,v2,113.9,6-medium,true,false,113.9,113.9,OP56-440
+OP56-188,三维不可压 Euler 方程有限时间爆破的光滑初值是否稠密,旧题库,v2,113.9,6-medium,true,false,111.8,116.1,OP56-188
+OP56-422,Fermat 素数是否只有有限多个,旧题库,v2,113.9,6-medium,true,false,114.3,113.5,OP56-422
+OP56-527,Hecke–Maass 尖形式的 Sato–Tate 猜想：SL₂(Z) 上 Maass 尖形式的正规化 Hecke 特征值 λ_f(p) 按半圆律等分布,旧题库,v2,113.9,6-medium,true,false,114.6,113.1,OP56-527
+L6H-072,Hilbert 第十六问题第二部分（一致有界性）：平面 n 次多项式向量场的极限环个数是否有只依赖 n 的上界 H(n)<∞,旧题库,v2,113.9,6-medium,true,false,113.3,114.4,L6H-072
+A1-30,二次 Dirichlet L 函数在一处的最大值锐首项,旧题库,v2,113.9,6-medium,true,false,117.5,110.4,A1-30
+Q0102,叶状结构的 p-曲率猜想,v3.2,v2,113.9,6-medium,true,false,113.5,114.3,
+Q1001,非线性代数微分方程形式解的代数性与系数整性,v3.2,v2,113.9,6-medium,true,false,114.0,113.8,
+OP56-455,三个整数立方和问题：每个模 9 不余 ±4 的整数是否都有无穷多个三立方和表示（Heath-Brown 猜想）,旧题库,v2,113.8,6-medium,true,false,114.5,113.1,OP56-455
+L6H-018,三维无外力 Navier–Stokes 的通有整体正则性（爆破初值是否只构成例外集）,旧题库,v2,113.8,6-medium,true,false,113.1,114.4,L6H-018
+L6H-038,"Abundance 猜想（特征零）：射影 klt 对 (X,Δ) 若 K_X+Δ nef，则 K_X+Δ 半充足（连同 Nonvanishing 猜想）",旧题库,v2,113.8,6-medium,true,false,114.0,113.6,L6H-038
+L6H-057,加非退化可加噪声的三维 Navier–Stokes 方程：光滑初值是否几乎必然不爆破（噪声能否恢复适定性）,旧题库,v2,113.8,6-medium,true,false,112.8,114.8,L6H-057
+L6H-007,Collatz（3x+1）猜想,旧题库,v2,113.8,6-medium,true,false,114.4,113.2,L6H-007
+Q0909,Möbius 函数的任意阶自相关是否都抵消（Chowla 猜想）,v3.2,v2,113.8,6-medium,true,false,114.3,113.3,
+OP56-471,二维 Bose–Hubbard 模型整数填充的超流–Mott 绝缘体量子相变,旧题库,v2,113.7,6-medium,true,false,114.0,113.4,OP56-471
+OP56-102,Palis 整体猜想：有限多个带物理测度的吸引子是否 C^r 稠密,旧题库,v2,113.7,6-medium,true,false,113.4,114.0,OP56-102
+L6H-005,大系统的遍历假设：吸引势 N 粒子系统在热力学极限下是否有一个遍历分支占满能量面（Simon 第 2B 题）,旧题库,v2,113.7,6-medium,true,false,115.3,112.2,L6H-005
+SX-14,有限域上的除子 Tate 猜想,旧题库,v2,113.7,6-medium,true,false,114.1,113.2,SX-14
+L6H-033,动力系统一致有界猜想（Morton–Silverman）：预周期点个数只依赖维数、次数和域的次数,旧题库,v2,113.7,6-medium,true,false,114.9,112.6,L6H-033
+Q0108,Grothendieck 截面猜想（固有双曲曲线）,v3.2,v2,113.7,6-medium,true,false,113.1,114.2,
+OP56-302,Cohen–Lenstra 猜想：虚二次域类群的 p-部分按 1/|Aut| 测度分布（固定奇素数 p 的全分布）,旧题库,v2,113.6,6-medium,true,false,112.9,114.3,OP56-302
+L6H-067,光滑四维 Poincaré 猜想（SPC4）：同胚于 S⁴ 的光滑四维流形是否必微分同胚于 S⁴,旧题库,v2,113.6,6-medium,true,false,113.2,114.1,L6H-067
+L6H-097,Grothendieck–Serre 半单性猜想：有限生成域上光滑射影簇的 ℓ 进上同调是半单 Galois 表示,旧题库,v2,113.6,6-medium,true,false,113.0,114.2,L6H-097
+SX-04,L 是否等于 NL,旧题库,v2,113.6,6-medium,true,false,114.1,113.1,SX-04
+Q0106,双曲曲线的非阿贝尔 Tate–Shafarevich 型猜想,v3.2,v2,113.6,6-medium,true,false,112.9,114.3,
+OP56-213,非可积量子自旋链的每个本征态是否都热化（强本征态热化假说）,旧题库,v2,113.5,6-medium,true,false,112.8,114.3,OP56-213
+L6H-099,可逆有隙量子格点系统的 Kitaev Ω-谱是否就是配边谱的 Anderson 对偶（各维可逆拓扑相的配边分类）,旧题库,v2,113.5,6-medium,true,false,111.6,115.4,L6H-099
+K8-06,有限与对称多重 ζ 值的分次同构,旧题库,v2,113.5,6-medium,true,false,114.5,112.4,K8-06
+Q0112,Stark 主猜想（Artin L 函数在 s=0 的首项）,v3.2,v2,113.5,6-medium,true,false,115.3,111.8,
+OP56-476,Stoll 主猜想：数域上亏格≥2 曲线的 Brauer–Manin 集恰为有理点集（Brauer–Manin 是曲线有理点的唯一障碍）,旧题库,v2,113.4,6-medium,true,false,113.6,113.2,OP56-476
+SX-18,Chowla 二次 Dirichlet L 函数中心非消失,旧题库,v2,113.4,6-medium,true,false,113.3,113.6,SX-18
+Q1203,强耦合平面 N=4 超杨–米尔斯理论热熵为自由值的 3/4,v3.2,v2,113.4,6-medium,true,false,113.2,113.6,
+OP56-531,酉群的算术 Gan–Gross–Prasad 猜想：Rankin–Selberg L 函数中心导数非零当且仅当 GGP 对角闭链的 π 分量在 Chow 群中非零,旧题库,v2,113.3,6-medium,true,false,112.9,113.7,OP56-531
+OP56-217,严格构造 Calabi–Yau 三维流形上的 N=2 超共形场论（Gepner 对应）,旧题库,v2,113.3,6-medium,true,false,112.7,113.8,OP56-217
+OP56-379,整数量子霍尔平台相变：Chalker–Coddington 网络的临界点与局域化长度指数,旧题库,v2,113.3,6-medium,true,false,112.0,114.5,OP56-379
+OP56-474,J–Q 模型的 Néel–价键固体相变：是否连续（去禁闭量子临界点）,旧题库,v2,113.3,6-medium,true,false,114.2,112.5,OP56-474
+L6H-102,有效 Mordell 猜想：对数域上亏格 ≥2 的曲线，给出其有理点高度的可计算上界（从而能算法求出全部有理点）,旧题库,v2,113.3,6-medium,true,false,113.6,113.1,L6H-102
+A1-45,整数乘法是否需要超线性大小的布尔电路,旧题库,v2,113.3,6-medium,true,false,112.8,113.9,A1-45
+L6H-062,三维均匀电子气在正温下是否有凝固相变（平移对称自发破缺）,旧题库,v2,113.2,6-medium,true,false,113.1,113.3,L6H-062
+L6H-093,有限域上高维簇的 ℓ 进局部系统是否都来自几何（Lafforgue 曲线定理的高维推广；Drinfeld 问题 1.4）,旧题库,v2,113.2,6-medium,true,false,112.9,113.6,L6H-093
+A1-12,三元三次整数方程是否可判定,旧题库,v2,113.2,6-medium,true,false,112.4,114.0,A1-12
+A2-30,二维最近邻格点 O(3) 模型的精确低温质量隙渐近,旧题库,v2,113.2,6-medium,true,false,113.5,113.0,A2-30
+Q1002,F̄_p 上代数簇的、取值于 Kottwitz 范畴 Kt_Q 的 Weil 上同调,v3.2,v2,113.2,6-medium,true,false,112.5,114.0,
+OP56-183,水波方程一般局域初值的孤立波分解,旧题库,v2,113.1,6-medium,true,false,112.5,113.7,OP56-183
+OP56-347,每个闭光滑四维流形是否都有怪异光滑结构,旧题库,v2,113.1,6-medium,true,false,111.8,114.4,OP56-347
+NT-04,有理数域上的逆 Galois 问题,旧题库,v2,113.1,6-medium,true,false,113.1,113.0,NT-04
+OP56-267,HOD 猜想（Woodin）,旧题库,v2,113.0,6-medium,true,false,111.9,114.1,OP56-267
+OP56-107,一般聚焦非线性 Schrödinger 方程的孤子分解猜想,旧题库,v2,113.0,6-medium,true,false,113.2,112.9,OP56-107
+A2-14,固定弱无序 Anderson 模型的量子扩散,旧题库,v2,113.0,6-medium,true,false,112.2,113.8,A2-14
+Q1007,算术群完备同调的消失与余维,v3.2,v2,113.0,6-medium,true,false,113.8,112.2,
+OP56-283,Grothendieck–Katz p-曲率猜想：几乎所有素数处 p-曲率为零的联络必有限单值,旧题库,v2,112.8,6-medium,true,false,113.2,112.5,OP56-283
+OP56-328,双曲与球面三维几何中体积和 Dehn 不变量是否决定剪刀全等类,旧题库,v2,112.8,6-medium,true,false,112.6,113.0,OP56-328
+OP56-219,掺杂的二维排斥 Hubbard 模型基态是否有 d 波超导长程序,旧题库,v2,112.8,6-medium,true,false,112.7,112.9,OP56-219
+OP56-211,Calabi–Yau 流形的 Fukaya 范畴上是否有以全纯体积为中心荷的 Bridgeland 稳定条件（Thomas–Yau–Joyce）,旧题库,v2,112.8,6-medium,true,false,112.6,113.0,OP56-211
+OP56-123,三维临界渗流的临界指数与超标度,旧题库,v2,112.8,6-medium,true,false,113.0,112.5,OP56-123
+L6H-049,"Smale 第五问题：能否在指数时间 2^{s^c} 内判定二元整系数方程 f(x,y)=0 是否有整数解",旧题库,v2,112.8,6-medium,true,false,112.1,113.4,L6H-049
+L6H-082,相对 Langlands 对偶的整体周期公式（Ben-Zvi–Sakellaridis–Venkatesh 猜想 14.2.1）：函数域上处处非分歧缓增尖点形式的球周期由对偶空间不动点处的 L 值给出,旧题库,v2,112.8,6-medium,true,false,112.0,113.5,L6H-082
+L6H-054,Kontsevich 同调镜像对称猜想（一般最大退化 Calabi–Yau，镜像取 Gross–Siebert 内蕴镜像）,旧题库,v2,112.8,6-medium,true,false,111.9,113.7,L6H-054
+key6-01,按高度排列椭圆曲线秩 0、1 各占一半,旧题库,v2,112.8,6-medium,true,false,112.8,112.8,key6-01
+Q1008,DM 叠上有理点计数的 Batyrev–Manin 猜想,v3.2,v2,112.8,6-medium,true,false,117.9,107.7,
+OP56-004,标准映射在任意小参数下的正测度熵,旧题库,v2,112.7,6-medium,true,false,112.4,113.0,OP56-004
+OP56-566,三维相互作用玻色气体热力学极限中的声子谱与正临界速度（Landau–Bogoliubov）,旧题库,v2,112.7,6-medium,true,false,112.7,112.7,OP56-566
+OP56-423,Montgomery 大值猜想：系数有界的 Dirichlet 多项式取大值的点数 ≲ N^{2−2σ},旧题库,v2,112.7,6-medium,true,false,113.7,111.8,OP56-423
+OP56-259,2+1 维有向聚合物（强耦合 KPZ）的超扩散与涨落指数,旧题库,v2,112.7,6-medium,true,false,112.2,113.2,OP56-259
+AG-05,Novikov 高阶符号同伦不变性,旧题库,v2,112.7,6-medium,true,false,111.8,113.7,AG-05
+SX-01,有理椭圆曲线的秩是否无界,旧题库,v2,112.7,6-medium,true,false,112.4,113.1,SX-01
+OP56-519,de Polignac 猜想：每个正偶数都是无穷多对相邻素数之差,旧题库,v2,112.6,6-medium,true,false,114.1,111.1,OP56-519
+OP56-127,三维经典单分量等离子体（jellium）低温是否结晶,旧题库,v2,112.6,6-medium,true,false,111.8,113.3,OP56-127
+OP56-031,确定性非谐晶格的 Fourier 热传导定律,旧题库,v2,112.6,6-medium,true,false,112.6,112.6,OP56-031
+OP56-221,由多体薛定谔算符证明三维连续费米气体的 BCS 超导相变（对凝聚长程序）,旧题库,v2,112.6,6-medium,true,false,112.9,112.3,OP56-221
+OP56-222,有向渗流的临界指数与普适类（1+1 维 Janssen–Grassberger 猜想的基准情形）,旧题库,v2,112.6,6-medium,true,false,112.4,112.9,OP56-222
+OP56-265,PFA 的精确一致性强度是否为超紧基数,旧题库,v2,112.6,6-medium,true,false,109.3,115.8,OP56-265
+L6H-041,有理数域上的 Hilbert 第十问题：是否存在算法判定任一整系数多元多项式方程有无有理解,旧题库,v2,112.6,6-medium,true,false,112.6,112.7,L6H-041
+L6H-084,三维 Ising 共形场论的唯一性：恰有一奇一偶两个相关标量的 Z₂ 对称幺正三维共形场论是否只有一个,旧题库,v2,112.6,6-medium,true,false,112.3,112.9,L6H-084
+AT-MANIFOLD-001,高维闭非球面流形的 Borel 拓扑刚性猜想,旧题库,v2,112.6,6-medium,true,false,112.5,112.7,AT-MANIFOLD-001
+Q1214,QCD 型理论共形窗：临界味数、量子相变的阶与近临界标度,v3.2,v2,112.6,6-medium,true,false,113.9,111.3,
+OP56-070,Selberg 特征值猜想：同余子群的首个正特征值不小于 1/4,旧题库,v2,112.5,6-medium,true,false,112.5,112.6,OP56-070
+OP56-284,泛型亏格二 Jacobian 的 Sato–Tate 猜想：Frobenius 类按 USp(4) 的 Haar 测度等分布,旧题库,v2,112.5,6-medium,true,false,112.8,112.2,OP56-284
+OP56-510,三维稀释 Ising 铁磁体的新临界普适类（Harris 判据）,旧题库,v2,112.5,6-medium,true,false,110.4,114.6,OP56-510
+OP56-232,Palis 稠密性猜想：双曲、同宿切触或异维环,旧题库,v2,112.5,6-medium,true,false,112.7,112.4,OP56-232
+OP56-301,"Stark 秩一阿贝尔猜想（阿基米德位情形）：L′(0,χ) 由 Stark 单位的对数给出",旧题库,v2,112.5,6-medium,true,false,113.2,111.8,OP56-301
+L6H-019,三维 Euler 方程整体光滑解的初值是否稠密（爆破的不稳定性）,旧题库,v2,112.5,6-medium,true,false,111.4,113.6,L6H-019
+L6H-025,通有负曲率曲面 Weyl 律余项为 O(λ^ε),旧题库,v2,112.5,6-medium,true,false,114.5,110.4,L6H-025
+OP56-109,空间非齐性 Landau–Coulomb 方程大初值的整体光滑性,旧题库,v2,112.4,6-medium,true,false,111.4,113.5,OP56-109
+A1-28,有理椭圆曲线的 Mordell–Weil 秩是否一致可计算,旧题库,v2,112.4,6-medium,true,false,113.5,111.3,A1-28
+Q0406,无挠群的 L 理论 Farrell–Jones 猜想,v3.2,v2,112.4,6-medium,true,false,111.5,113.3,
+OP56-100,双曲有理映射是否稠密（Fatou 猜想）,旧题库,v2,112.3,6-medium,true,false,112.8,111.8,OP56-100
+OP56-483,次数≥3 的实代数数的连分数部分商是否必无界（如 ∛2 是否坏逼近）,旧题库,v2,112.3,6-medium,true,false,111.9,112.7,OP56-483
+Q0908,志村簇上 CM 点的 Galois 轨道是否等分布,v3.2,v2,112.3,6-medium,true,false,111.6,113.0,
+OP56-066,固定大尺度外力下三维 Navier–Stokes 的长时平均反常耗散,旧题库,v2,112.2,6-medium,true,false,111.8,112.7,OP56-066
+OP56-273,二维自旋轨道耦合（辛类 AII）Anderson 模型在弱无序下是否有扩展态,旧题库,v2,112.2,6-medium,true,false,111.7,112.6,OP56-273
+L6H-020,三维散焦超临界波方程的通有整体正则性,旧题库,v2,112.2,6-medium,true,false,112.4,112.0,L6H-020
+NT-07,狄利克雷除数问题,旧题库,v2,112.2,6-medium,true,false,112.2,112.1,NT-07
+Q0906,Kloosterman 和的符号是否带来完全的平方根抵消（Linnik 猜想）,v3.2,v2,112.2,6-medium,true,false,112.9,111.6,
+OP56-125,三维 SU(N) 格点规范理论在所有耦合下的面积律,旧题库,v2,112.1,6-medium,true,false,114.0,110.2,OP56-125
+OP56-311,Deligne 权-单值猜想（混合特征）：p 进域上光滑真簇上同调的单值滤过分次块是纯的,旧题库,v2,112.0,6-medium,true,false,112.1,112.0,OP56-311
+R3M-04,量子 PCP 猜想,旧题库,v2,112.0,6-medium,true,false,111.0,112.9,R3M-04
+Q0210,Piatetski-Shapiro 逆定理猜想（converse theorem conjecture for GL_n with twists by GL_1）,v3.2,v2,112.0,6-medium,true,false,112.4,111.7,
+OP56-323,无不变线场猜想（NILF）：除 Lattès 型外，有理映射的 Julia 集上不承载不变线场,旧题库,v2,111.9,6-medium,false,false,111.8,112.0,OP56-323
+OP56-419,二维硬盘气体是否存在六角相（hexatic）,旧题库,v2,111.8,6-medium,false,false,111.3,112.3,OP56-419
+OP56-011,"Margulis 猜想：SL(3,ℝ)/SL(3,ℤ) 中有界对角轨道必闭",旧题库,v2,111.8,6-medium,false,false,110.7,112.9,OP56-011
+OP56-556,二维全受挫 XY 模型：手征 Ising 转变与 KT 转变是否分离,旧题库,v2,111.7,6-medium,false,false,111.0,112.4,OP56-556
+Q0410,极大群 C*-代数装配映射对一切群单射,v3.2,v2,111.7,6-medium,false,false,110.3,113.0,
+Q1006,函数域 shtuka 上同调与整体 Langlands 参数栈上的凝聚层,v3.2,v2,111.7,6-medium,false,false,109.6,113.7,
+OP56-306,极小模型纲领中 flip 的终止性（维数 ≥5 的一般情形）,旧题库,v2,111.6,6-medium,false,false,110.7,112.5,OP56-306
+OP56-014,N 体问题的非游荡集是否无处稠密（Herman“最古老的公开问题”）,旧题库,v2,111.6,6-medium,false,false,111.3,111.9,OP56-014
+OP56-051,随机平面波节线的 Bogomolny–Schmit 渗流猜想,旧题库,v2,111.6,6-medium,false,false,110.1,113.1,OP56-051
+OP56-498,e 不是 Kontsevich–Zagier 周期,旧题库,v2,111.6,6-medium,false,false,109.4,113.7,OP56-498
+Q0905,"SL(k,ℝ)/SL(k,ℤ) 上对角群的不变遍历测度是否都是代数的（一切 k≥3）",v3.2,v2,111.6,6-medium,false,false,109.9,113.2,
+OP56-450,Rayleigh–Taylor 湍流混合层按 t² 增长且系数与粘性无关,旧题库,v2,111.5,6-medium,false,false,112.2,110.7,OP56-450
+OP56-061,三维非线性弹性动力学大初值整体弱解的存在性,旧题库,v2,111.5,6-medium,false,false,111.1,111.8,OP56-061
+OP56-228,紧 Calabi–Yau 三维流形是否只有有限多个拓扑类型（Yau）,旧题库,v2,111.5,6-medium,false,false,111.4,111.6,OP56-228
+L6H-080,Poincaré 周期轨道稠密猜想：三体问题的（相对）周期轨道是否在有界轨道集中稠密,旧题库,v2,111.5,6-medium,false,false,111.9,111.1,L6H-080
+R3M-09,三维周期硬球 Boltzmann 方程大初值整体正则性,旧题库,v2,111.5,6-medium,false,false,111.0,112.0,R3M-09
+A1-37,无同余障碍的椭圆曲线是否有无穷多个素数阶约化,旧题库,v2,111.5,6-medium,false,false,112.5,110.5,A1-37
+OP56-001,格点扩散限制凝聚（DLA）半径是否有严格大于 1/d 的幂律增长指数,旧题库,v2,111.4,6-medium,false,false,111.7,111.2,OP56-001
+L6H-101,阿贝尔簇挠点一致有界猜想：数域上 g 维阿贝尔簇的有理挠点个数只依赖 g 与域的次数（Mazur–Merel 定理的高维推广）,旧题库,v2,111.4,6-medium,false,false,112.7,110.1,L6H-101
+Q0607,Dolbeault 几何 Langlands 猜想（极限范畴形式）,v3.2,v2,111.4,6-medium,false,false,110.9,111.9,
+OP56-117,二维半填充 Hubbard 模型基态的反铁磁长程序,旧题库,v2,111.3,6-medium,false,false,110.9,111.7,OP56-117
+OP56-413,真实库仑相互作用下 ν=1/3 分数量子霍尔态的能隙与量子化,旧题库,v2,111.2,6-medium,false,false,109.8,112.6,OP56-413
+OP56-441,Shokurov 的 mld ACC 猜想：固定维数与 DCC 系数集时，极小对数偏差的取值集满足升链条件,旧题库,v2,111.1,6-medium,false,false,109.8,112.3,OP56-441
+Q0604,极大退化 Calabi–Yau 族的塌缩极限（Kontsevich–Soibelman 猜想 1）,v3.2,v2,111.0,6-medium,false,false,110.6,111.4,
+Q0902,Möbius 函数是否与一切确定性流正交,v3.2,v2,111.0,6-medium,false,false,112.8,109.3,
+OP56-010,"SL(3,ℝ)/SL(3,ℤ) 上对角群不变测度的分类",旧题库,v2,110.9,6-medium,false,false,110.4,111.3,OP56-010
+OP56-271,Cherlin–Zilber 代数性猜想,旧题库,v2,110.9,6-medium,false,false,109.3,112.5,OP56-271
+CB-03,对角 Ramsey 数的指数极限,旧题库,v2,110.9,6-medium,false,false,107.7,114.0,CB-03
+AG-10,群环代数 K 理论的 Farrell–Jones 猜想,旧题库,v2,110.9,6-medium,false,false,107.9,113.9,AG-10
+Q0211,整体分歧几何 Langlands 猜想（限制型）（global ramified restricted geometric Langlands conjecture）,v3.2,v2,110.9,6-medium,false,false,109.6,112.3,
+NT-09,Kummer–Vandiver 类数猜想,旧题库,v2,110.8,6-medium,false,false,112.6,109.0,NT-09
+Q0407,单连通 Calabi–Yau 三维流形之图的连通性猜想,v3.2,v2,110.8,6-medium,false,false,111.6,110.0,
+OP56-175,极端 Kerr 黑洞作为真空 Einstein 方程解的非线性渐近稳定性,旧题库,v2,110.7,6-medium,false,false,107.4,114.1,OP56-175
+OP56-495,互不链环的环形聚合物熔体是紧致的：R∼N^{1/3},旧题库,v2,110.6,6-medium,false,false,111.9,109.2,OP56-495
+OP56-514,Gillet–Soulé 算术标准猜想：算术 Chow 群上的算术硬 Lefschetz 与算术 Hodge 指标（高余维）,旧题库,v2,110.6,6-medium,false,false,114.7,106.5,OP56-514
+key6-08,椭圆曲线原始点密度（一般曲线版）,旧题库,v2,110.6,6-medium,false,false,111.8,109.5,key6-08
+OP56-466,特征 2 与特征 3 代数闭域上有限维单李代数的分类,旧题库,v2,110.5,6-medium,false,false,107.4,113.7,OP56-466
+OP56-131,非正曲率闭流形的欧拉示性数符号（Hopf–Chern 猜想）,旧题库,v2,110.5,6-medium,false,false,109.4,111.7,OP56-131
+OP56-039,环 O(n) 模型的 SLE 极限（Nienhuis–Smirnov 猜想）,旧题库,v2,110.5,6-medium,false,false,108.8,112.2,OP56-039
+OP56-281,由带 Wess–Zumino 项的主手征模型构造 WZW 共形场论,旧题库,v2,110.5,6-medium,false,false,109.2,111.9,OP56-281
+SX-05,一般七次方程的预解度,旧题库,v2,110.5,6-medium,false,false,110.4,110.6,SX-05
+OP56-524,二维随机键 Potts 模型（q>4）：无序把一级相变变为有幂律的连续相变,旧题库,v2,110.4,6-medium,false,false,109.4,111.3,OP56-524
+OP56-204,五维以上有限表示 Poincaré 对偶群是否都是闭非球形流形的基本群,旧题库,v2,110.4,6-medium,false,false,111.3,109.4,OP56-204
+CB-01,有限射影平面的素数幂猜想,旧题库,v2,110.4,6-medium,false,false,109.0,111.8,CB-01
+R3M-03,多数函数能否排除在 ACC⁰ 之外,旧题库,v2,110.4,6-medium,false,false,107.6,113.2,R3M-03
+OP56-225,Stolz–Teichner 猜想：2|1 维局部欧氏场论的协和类即拓扑模形式 TMF,旧题库,v2,110.3,6-medium,false,false,108.6,112.0,OP56-225
+OP56-493,聚合物熔体中链的理想性（Flory 定理）,旧题库,v2,110.3,6-medium,false,false,110.1,110.6,OP56-493
+L6H-008,三维 Navier–Stokes 湍流惯性区结构函数的普适反常标度（间歇性问题）,旧题库,v2,110.3,6-medium,false,false,118.6,102.1,L6H-008
+OP56-173,球对称 Einstein–标量场的 Choptuik 临界坍缩：普适吸引子与质量幂律,旧题库,v2,110.2,6-medium,false,false,107.4,112.9,OP56-173
+AG-06,四维光滑 Schoenflies 问题,旧题库,v2,110.2,6-medium,false,false,109.8,110.7,AG-06
+AT-PHYSICS-007,三维稀薄玻色气体固定密度热力学极限中的基态凝聚,旧题库,v2,110.2,6-medium,false,false,111.5,109.0,AT-PHYSICS-007
+Q0505,圆周上不可积非线性 Schrödinger 方程的 Gibbs 测度是否遍历,v3.2,v2,110.2,6-medium,false,false,109.8,110.6,
+OP56-118,无穷排斥 Hubbard 模型在有限空穴密度下是否铁磁,旧题库,v2,110.1,6-medium,false,false,107.6,112.6,OP56-118
+CB-08,六状态忙海狸的最大停机步数,旧题库,v2,110.1,6-medium,false,false,116.6,103.5,CB-08
+OP56-047,PD₃ 群是否都是闭非球面三维流形的基本群,旧题库,v2,110.0,6-medium,true,false,108.5,111.4,OP56-047
+OP56-068,由牛顿粒子系统弱耦合极限严格推导非线性 Landau 方程,旧题库,v2,110.0,6-medium,true,false,108.7,111.3,OP56-068
+Q0214,黎曼 ζ 函数的比值猜想（ratios conjecture; autocorrelation of ratios of zeta-functions）,v3.2,v2,110.0,6-medium,true,false,117.6,102.4,
+L6H-032,确定性无穷非谐链的遍历性：有限局部熵的平稳测度是否只有 Gibbs 测度,旧题库,v2,109.9,6-medium,true,false,107.5,112.3,L6H-032
+R3H-02,函数域上分裂半单群的椭圆参数自守实现,旧题库,v2,109.9,6-medium,true,false,107.2,112.6,R3H-02
+A2-11,三维稀薄硬球 Bose 气体临界温度的线性位移,旧题库,v2,109.8,6-medium,true,false,105.7,113.9,A2-11
+Q1215,大 N 的 N=4 超杨–米尔斯热自由能在弱耦合与强耦合之间是否光滑内插,v3.2,v2,109.8,6-medium,true,false,108.5,111.2,
+OP56-522,监测随机量子电路的测量诱导纠缠相变,旧题库,v2,109.7,6-medium,true,false,109.2,110.1,OP56-522
+OP56-112,三维硬球气体是否存在相变,旧题库,v2,109.7,6-medium,true,false,108.5,110.9,OP56-112
+OP56-176,三维散焦超临界非线性波方程 u_tt−Δu+u^p=0（奇数 p≥7）实值光滑解的整体正则性或爆破,旧题库,v2,109.7,6-medium,true,false,105.9,113.5,OP56-176
+OP56-554,Orlov 动机猜想：导出等价的光滑射影簇有同构的有理 Chow 动机,旧题库,v2,109.6,6-medium,true,false,108.6,110.5,OP56-554
+OP56-008,Anosov 微分同胚的拓扑分类（Smale–Franks 猜想）,旧题库,v2,109.6,6-medium,true,false,108.7,110.6,OP56-008
+OP56-582,Shastry–Sutherland 模型：方块价键相与 Néel 相之间是直接相变还是隔着自旋液体,旧题库,v2,109.5,6-medium,true,false,105.9,113.2,OP56-582
+OP56-042,曲流数的渐近指数 (29+√145)/12,旧题库,v2,109.4,6-medium,true,false,108.8,109.9,OP56-042
+OP56-059,三维 Lennard-Jones 势基态的结晶,旧题库,v2,109.3,6-medium,true,false,106.6,112.0,OP56-059
+NT-13,华林问题的三次渐近阶 G(3),旧题库,v2,109.3,6-medium,true,false,110.7,107.9,NT-13
+S16,蜂窝格自避游走的端距指数 3/4,收藏册,v2,109.3,6-medium,true,false,109.2,109.4,K3-17
+OP56-559,能否使 ℵ₁ 以上每个正则基数都有树性质,旧题库,v2,109.2,6-medium,true,false,105.3,113.1,OP56-559
+OP56-122,固定密度随机 Lorentz 气体的扩散不变原理,旧题库,v2,109.2,6-medium,true,false,108.9,109.4,OP56-122
+R3M-12,三维经典库仑气体的体心立方基态能量,旧题库,v2,109.2,6-medium,true,false,107.9,110.6,R3M-12
+NT-11,Littlewood 乘法丢番图逼近猜想,旧题库,v2,109.1,6-medium,true,false,108.1,110.1,NT-11
+OP56-027,反 de Sitter 时空在真空反射边界下的非线性不稳定猜想,旧题库,v2,109.0,6-medium,true,false,105.4,112.5,OP56-027
+OP56-548,正交群的 Ichino–Ikeda 精细 Gan–Gross–Prasad 猜想：SO(n+1)×SO(n) 的 Bessel 周期平方等于中心 L 值乘局部常数,旧题库,v2,109.0,6-medium,true,false,110.2,107.8,OP56-548
+OP56-201,维数至少 5 的闭流形是否都有 Einstein 度量,旧题库,v2,108.9,6-medium,true,false,107.8,110.0,OP56-201
+L6H-103,次极端 Kerr–Newman 黑洞作为 Einstein–Maxwell 方程解的非线性渐近稳定性（全参数范围 a²+Q²<M²）,旧题库,v2,108.9,6-medium,true,false,104.7,113.1,L6H-103
+A-11,二维复 Jacobian 猜想,旧题库,v2,108.8,6-medium,true,false,108.3,109.3,A-11
+OP56-101,动力 Mordell–Lang 猜想,旧题库,v2,108.6,6-medium,true,false,109.3,107.9,OP56-101
+L6H-083,Friedlander–Milnor 同构猜想：李群离散化不改变有限系数（上）同调（H_*(BG^δ;Z/n)≅H_*(BG;Z/n)）,旧题库,v2,108.6,6-medium,true,false,109.1,108.2,L6H-083
+NT-25,三维高斯球格点误差,旧题库,v2,108.6,6-medium,true,false,111.4,105.7,NT-25
+Q0409,Calabi–Yau 流形上中维整类由特殊 Lagrange 圈代表（Hodge 猜想的特殊 Lagrange 类比）,v3.2,v2,108.6,6-medium,true,false,113.1,104.0,
+OP56-576,Lennard-Jones 型对势连续粒子系统的气液相变,旧题库,v2,108.4,6-medium,true,false,108.2,108.6,OP56-576
+OP56-058,三维短程粒子系统正温结晶（平移对称破缺）的存在,旧题库,v2,108.4,6-medium,true,false,109.6,107.2,OP56-058
+OP56-421,Serre 第二猜想：上同调维数 ≤2 的域上单连通半单群的主齐性空间都有有理点,旧题库,v2,108.4,6-medium,true,false,107.4,109.3,OP56-421
+K3-18,临界自避游走的弦型 SLE₈⁄₃ 极限,旧题库,v2,108.4,6-medium,true,false,108.0,108.7,K3-18
+OP56-428,半奇整数自旋（S≥3/2）反铁磁 Heisenberg 链：基态唯一且无能隙,旧题库,v2,108.3,6-medium,true,false,106.5,110.1,OP56-428
+OP56-532,双曲纽结 Kashaev 不变量的量子模性猜想,旧题库,v2,108.2,6-medium,true,false,104.8,111.7,OP56-532
+OP56-155,高维有限体积双曲流形是否虚拟地有正第一 Betti 数,旧题库,v2,108.2,6-medium,true,false,106.5,109.9,OP56-155
+OP56-473,量子自旋冰中的 U(1) 自旋液体（涌现光子）,旧题库,v2,108.0,6-medium,true,false,110.2,105.8,OP56-473
+B-08,高维等球堆积密度能否指数级超过 2^{-d},旧题库,v2,108.0,6-medium,true,false,108.5,107.4,B-08
+OP56-447,Martin 猜想：图灵不变函数只有常值函数与图灵跃变的迭代,旧题库,v2,107.9,6-low,true,false,106.1,109.7,OP56-447
+Q1213,无质量夸克极限下 QCD 手征相变的阶,v3.2,v2,107.9,6-low,true,false,113.1,102.8,
+OP56-457,二维自推进粒子（Vicsek 模型）是否有真正的长程取向序,旧题库,v2,107.8,6-low,true,false,107.0,108.7,OP56-457
+OP56-279,连续 φ⁴₂ 量子场论的相变是否属于二维 Ising 普适类,旧题库,v2,107.8,6-low,true,false,104.2,111.4,OP56-279
+OP56-052,Bargmann–Fock 高斯场节线的 Cardy 公式与 CLE₆ 极限,旧题库,v2,107.7,6-low,true,false,105.5,109.9,OP56-052
+SX-17,ζ 函数临界线六阶矩主项（Conrey–Ghosh 常数 42）,旧题库,v2,107.6,6-low,true,false,110.3,104.9,SX-17
+A2-23,标准四维球内的 Gluck 扭转能否产生异种四维球,旧题库,v2,107.6,6-low,true,false,106.7,108.5,A2-23
+OP56-223,二维随机强迫 Navier–Stokes 的双级串：能量全由大尺度摩擦、拟能全由粘性耗散,旧题库,v2,107.5,6-low,true,false,109.3,105.7,OP56-223
+SX-11,三维等体积分割的最小界面面积密度,旧题库,v2,107.3,6-low,true,false,106.5,108.0,SX-11
+Q1211,五维超对称 SU(2) 规范理论的 E_n 不动点,v3.2,v2,107.3,6-low,true,false,113.0,101.6,
+OP56-307,Freyd 生成假设,旧题库,v2,107.2,6-low,true,false,103.2,111.2,OP56-307
+OP56-520,标准四维球面的保向微分同胚群是否连通,旧题库,v2,107.1,6-low,true,false,109.3,104.9,OP56-520
+OP56-130,维数至少 6 的紧近复流形是否都有复结构（Yau 第 52 题）,旧题库,v2,107.1,6-low,true,false,108.5,105.6,OP56-130
+OP56-565,三体问题的振荡运动集合是否为零测度（Kolmogorov–Alekseev 猜想）,旧题库,v2,107.1,6-low,true,false,109.9,104.3,OP56-565
+OP56-096,平稳整数 varifold 的切锥是否唯一,旧题库,v2,107.1,6-low,true,false,106.3,108.0,OP56-096
+OP56-064,无滑移边界下 Navier–Stokes 到 Euler 的无粘极限（二维光滑初值）,旧题库,v2,107.1,6-low,true,false,106.8,107.4,OP56-064
+OP56-518,二维 Ising 淬火到 0<T<T_c 后的非守恒粗化律 t^{1/2},旧题库,v2,107.1,6-low,true,false,104.2,110.1,OP56-518
+S21,三维稀薄玻色气体固定密度基态凝聚,收藏册,v2,107.1,6-low,true,false,110.6,103.6,AT-PHYSICS-007
+OP56-494,五维随机场 Ising 模型的维数约化（Parisi–Sourlas 超对称恢复）,旧题库,v2,107.0,6-low,true,false,101.9,112.1,OP56-494
+L6H-011,Iwaniec–Sarnak 猜想：双曲曲面 Laplace 本征函数的 L^p 范数（2<p≤∞）为 O(λ^ε),旧题库,v2,107.0,6-low,true,false,115.1,98.9,L6H-011
+Q1209,QCD Dirac 算子近零谱的手征随机矩阵普适性,v3.2,v2,107.0,6-low,true,false,117.0,97.0,
+OP56-216,由非可积量子自旋链的幺正动力学推导正常扩散,旧题库,v2,106.9,6-low,true,false,112.1,101.7,OP56-216
+OP56-550,有质量 Schwinger 模型在 θ=π 处的 Ising 型相变,旧题库,v2,106.8,6-low,true,false,103.1,110.6,OP56-550
+Q0605,Reid 问题 2：S³×S³ 连通和上 K=0 复结构的模空间是否不可约,v3.2,v2,106.8,6-low,true,false,107.0,106.5,
+OP56-128,二维单分量等离子体（对数气体）低温是否有取向长程序的固相,旧题库,v2,106.5,6-low,true,false,109.9,103.1,OP56-128
+OP56-251,闭仿射流形完备与有平行体积是否等价（Markus 猜想）,旧题库,v2,106.5,6-low,true,false,109.2,103.7,OP56-251
+OP56-156,Zeeman 坍缩猜想,旧题库,v2,106.3,6-low,true,false,103.6,109.1,OP56-156
+OP56-523,一维随机幺正电路的纠缠增长属于 KPZ 普适类,旧题库,v2,106.2,6-low,true,false,101.4,110.9,OP56-523
+OP56-209,双曲度量是否在数量曲率 ≥ −n(n−1) 的度量中体积最小（Schoen，n≥4）,旧题库,v2,106.1,6-low,true,false,104.0,108.3,OP56-209
+OP56-174,极端 Reissner–Nordström 黑洞的无对称非线性渐近稳定（带增长视界毛）,旧题库,v2,106.1,6-low,true,false,100.5,111.8,OP56-174
+SY-27,平面单位距离点对数量的最优指数,旧题库,v2,106.1,6-low,true,false,105.1,107.0,SY-27
+Q1402,Haefliger–Thurston 猜想：BΓ̄_q 是否 2q-连通,v3.2,v2,106.1,6-low,true,false,107.2,105.0,
+OP56-555,二维 q 态时钟模型（一切 q≥5）的两次 BKT 相变与指数 1/4、4/q²,旧题库,v2,106.0,6-low,true,false,101.8,110.1,OP56-555
+OP56-212,可分核 C*-代数是否都满足通用系数定理（UCT 问题）,旧题库,v2,106.0,6-low,true,false,104.8,107.2,OP56-212
+OP56-081,可解滤过的交是否恰为拓扑切片结,旧题库,v2,105.9,6-low,false,false,105.9,105.9,OP56-081
+OP56-233,C¹ 拓扑下曲面双曲微分同胚是否稠密（Smale）,旧题库,v2,105.9,6-low,false,false,109.4,102.5,OP56-233
+OP56-110,Lenard–Balescu 热化：平衡背景中标记粒子在时间尺度 N 上的 Fokker–Planck 极限,旧题库,v2,105.6,6-low,false,false,106.0,105.3,OP56-110
+S18,三维量子 Heisenberg 铁磁体磁化的 Dyson T⁴ 项,收藏册,v2,105.5,6-low,false,false,105.9,105.0,A2-41
+OP56-434,SK 模型低温动力学从随机初态出发是否达到平衡能量密度（弱遍历性破缺）,旧题库,v2,105.3,6-low,false,false,99.4,111.3,OP56-434
+OP56-106,二维能量临界波映射（球面靶）的无对称孤子分解,旧题库,v2,105.3,6-low,false,false,105.0,105.7,OP56-106
+Q0609,二维渗流的普适性假设,v3.2,v2,105.3,6-low,false,false,112.7,97.8,
+OP56-207,高维平均曲率流的重数一猜想,旧题库,v2,105.2,6-low,false,false,101.9,108.6,OP56-207
+OP56-060,多维等熵可压缩 Euler 方程任意有限能量初值的整体熵弱解,旧题库,v2,105.2,6-low,false,false,102.1,108.3,OP56-060
+OP56-351,复有理函数域 ℂ(t) 上的 Hilbert 第十问题,旧题库,v2,105.2,6-low,false,false,105.0,105.5,OP56-351
+OP56-240,Zariski 稠密轨道猜想（代数闭域、特征零）,旧题库,v2,105.0,6-low,false,false,104.5,105.6,OP56-240
+OP56-509,二维随机键 Ising 模型的 Nishimori 多临界点,旧题库,v2,104.8,6-low,false,false,110.7,98.9,OP56-509
+OP56-492,晶体膜（固定连通性曲面）的平坦相：二维曲面法向的长程序,旧题库,v2,104.8,6-low,false,false,104.3,105.3,OP56-492
+OP56-210,极大退化 Calabi–Yau 族的通有区域上是否存在特殊拉格朗日环面纤维化（弱度量 SYZ 猜想）,旧题库,v2,104.7,6-low,false,false,101.9,107.6,OP56-210
+OP56-415,二维临界 Ising 加外磁场的近临界标度极限：Zamolodchikov 的 E8 质量谱（m₂/m₁=2cos(π/5)）,旧题库,v2,104.7,6-low,false,false,102.7,106.6,OP56-415
+OP56-113,六维临界渗流的对数修正,旧题库,v2,104.7,6-low,false,false,105.6,103.8,OP56-113
+OP56-248,三维球面是否容许极小流（Gottschalk 猜想）,旧题库,v2,104.6,6-low,false,false,103.4,105.8,OP56-248
+OP56-229,解析哈密顿椭圆平衡点的通有不稳定性（Arnold 猜想）,旧题库,v2,104.6,6-low,false,false,99.0,110.3,OP56-229
+OP56-511,二维长程 Ising 模型的 Sak 交界：s=7/4,旧题库,v2,104.5,6-low,false,false,100.3,108.7,OP56-511
+OP56-111,多维 L² 函数 Fourier 级数的球面部分和是否几乎处处收敛,旧题库,v2,104.5,6-low,false,false,103.1,105.9,OP56-111
+OP56-478,Igusa 单值猜想：p 进 Igusa zeta 函数的极点给出 Milnor 单值本征值（一般变元数）,旧题库,v2,104.5,6-low,false,false,105.3,103.7,OP56-478
+Q0119,Beilinson 标准猜想（同调平凡闭链的硬 Lefschetz 与高度配对正定性）,v3.2,v2,104.2,6-low,false,false,121.6,86.8,
+OP56-319,三维及以上点集星偏差的最优对数阶,旧题库,v2,104.1,6-low,false,false,105.4,102.7,OP56-319
+OP56-332,新末日猜想：每个 Sq⁰-族只有有限个类存活,旧题库,v2,104.1,6-low,false,false,107.3,100.9,OP56-332
+OP56-508,二维 Edwards–Anderson 自旋玻璃在任何正温度都没有相变,旧题库,v2,104.0,6-low,false,false,102.6,105.5,OP56-508
+OP56-013,拟遍历假设：近可积哈密顿流能否在能量面上有稠密轨道,旧题库,v2,104.0,6-low,false,false,104.0,104.0,OP56-013
+Q1401,曲面上纯一维层模叠的 Dolbeault 几何 Langlands 型猜想,v3.2,v2,103.9,6-low,false,false,102.8,105.0,
+OP56-521,中心荷 c>1 的物质加权随机平面图收敛到连续随机树（分支聚合物相）,旧题库,v2,103.8,6-low,false,false,103.4,104.2,OP56-521
+OP56-065,涡丝猜想：Euler 方程中一般闭曲线涡管按副法向流运动,旧题库,v2,103.8,6-low,false,false,102.7,105.0,OP56-065
+OP56-250,闭仿射流形的欧拉示性数是否为零（Chern 猜想）,旧题库,v2,103.8,6-low,false,false,106.1,101.5,OP56-250
+S19,三维拟正则映射的锐高阶可积指数,收藏册,v2,103.8,6-low,false,false,105.2,102.5,A2-33
+OP56-202,环面的宏观标量曲率猜想（广义 Geroch 猜想，n≥3）,旧题库,v2,103.7,6-low,false,false,105.1,102.3,OP56-202
+OP56-575,可分可迁 Banach 空间是否必为 Hilbert 空间（Mazur 旋转问题）,旧题库,v2,103.6,6-low,false,false,102.3,104.8,NT-22
+OP56-484,湍流中粒子对的 Richardson t³ 扩散律,旧题库,v2,103.3,6-low,false,false,115.9,90.8,OP56-484
+OP56-203,非球形闭流形的零在谱中猜想,旧题库,v2,103.3,6-low,false,false,98.7,107.8,OP56-203
+Q1210,SU(5) 手征规范理论的动力学超对称破缺,v3.2,v2,103.0,6-low,true,false,107.0,99.0,
+CB-04,四面体的普通 Turán 密度,旧题库,v2,102.8,6-low,true,false,101.9,103.6,CB-04
+L6H-104,"强 Malle 猜想（Türkelli 修正形式）：数域上给定 Galois 群的扩张按判别式计数，Z_N(k,X) ≍ X^{a(N)}(log X)^{b(N,k)−1}",旧题库,v2,102.5,6-low,true,false,108.9,96.0,L6H-104
+R3M-01,平面牛顿中心构形有限性,旧题库,v2,102.4,6-low,true,false,104.2,100.6,R3M-01
+OP56-278,可分核稳定有限 C*-代数是否都拟对角,旧题库,v2,102.3,6-low,true,false,102.4,102.2,OP56-278
+B-07,五维等球堆积的最大密度是否为 π²/(15√2),旧题库,v2,102.2,6-low,true,false,98.6,105.7,B-07
+C2-newrepos-05,"自由 Burnside 群 B(2,5) 是否有限",旧题库,v2,101.9,6-low,true,false,100.2,103.5,C2-newrepos-05
+CB-02,每个 4 的正倍数阶都有 Hadamard 矩阵,旧题库,v2,101.9,6-low,true,false,104.3,99.4,CB-02
+B2-28,六维等球最密堆积是否由 E₆ 达到,旧题库,v2,101.9,6-low,true,false,100.5,103.4,B2-28
+OP56-195,是否存在不全等的 Dirichlet 等谱凸平面域,旧题库,v2,101.7,6-low,true,false,101.1,102.3,OP56-195
+OP56-280,无截断二维 Gross–Neveu 模型的手征对称自发破缺与质量生成,旧题库,v2,101.2,6-low,true,false,100.8,101.5,OP56-280
+OP56-272,可数群的代价是否等于第一 ℓ² Betti 数加一,旧题库,v2,101.1,6-low,true,false,99.1,103.2,OP56-272
+OP56-067,三维无截断库仑/牛顿粒子系统到 Vlasov–Poisson 方程的平均场极限,旧题库,v2,101.1,6-low,true,false,100.1,102.1,OP56-067
+A1-03,Carmichael 欧拉函数重数猜想,旧题库,v2,100.9,5-high,true,false,101.4,100.3,A1-03
+OP56-226,高秩局部对称度量是否使体积熵最小（Besson–Courtois–Gallot，不可约高秩情形）,旧题库,v2,100.1,5-high,true,false,101.6,98.6,OP56-226
+OP56-547,"二元生成指数 5 的 Burnside 群 B(2,5) 是否有限",旧题库,v2,100.0,5-high,true,false,97.8,102.3,C2-newrepos-05
+SX-22,正四面体的最密空间堆积,旧题库,v2,99.7,5-high,true,false,95.5,104.0,SX-22
+NT-14,经典 Bloch 常数的精确值,旧题库,v2,99.2,5-high,true,false,101.4,97.0,NT-14
+B1-26,"精确确定二状态五符号忙海狸的最大停机步数 BB(2,5)",旧题库,v2,98.7,5-high,false,false,99.0,98.3,B1-26
+first6-M4,Shapira–Weiss 稳定格覆盖半径,旧题库,v2,97.8,5-high,false,false,95.9,99.8,first6-M4
+S14,Pólya–Szegő 屈曲猜想,收藏册,v2,94.8,5-high,true,false,95.4,94.1,K1-01
+S13,点传递图上 Ising 模型的 cutoff（Levin–Luczak–Peres 猜想 1）,收藏册,v2,92.1,5-medium,true,false,92.3,91.9,LLP-1
+S20,正四面体的最密平移堆积,收藏册,v2,90.2,5-medium,false,false,91.1,89.2,first6-L1
+S15,Rayleigh 夹持板猜想,收藏册,v2,89.2,5-medium,true,false,92.1,86.4,NT-21
+S12,连通点传递图上 Ising 模型的弛豫与混合,收藏册,v2,87.7,5-low,true,false,88.4,86.9,LPW-26-Q4

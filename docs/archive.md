@@ -10,7 +10,9 @@
 
 **2026 年 12 月 30 日 · 未解决，暂停。** [完整研究档案](https://github.com/SRestia/strong-cosmic-censorship) · [原始出处，Dafermos–Luk §1.4.1 猜想 3](https://arxiv.org/pdf/1710.01722#page=21)
 
-**原题历史难度 · Layer 6-high**　[12 月 24 日题表](../catalog/layer-6.md#6-high131)中，OP56-025 的选题分为 118/120。12 月 26 日有两份复评。
+**[v2 原题历史难度](scoring-v2.md) · OP56-025 · 117.7 · 6-high，不贴线。** Claude 114.2，GPT 121.1。正式分未进入虚值。这里评的是渐近平坦真空初值上的 Christodoulou 表述，紧 Cauchy 面版本另见 Q0502。
+
+**v1 旧记录**　[12 月 24 日题表](../catalog/layer-6.md#6-high131)中，OP56-025 的选题分为 118/120。12 月 26 日有两份复评。
 
 - **GPT 117/120**。在[52 题复评](v3-high.md#v31-的-52-道题)中列第 52 题。完整原题要求对一般真空初值的泛型发展作出判断，把演化、内部奇性和低正则性下的不可延拓性联系起来。评分取 Christodoulou 表述，须另外说明采用的拓扑。
 - **[Claude 114/120](https://github.com/SRestia/strong-cosmic-censorship/blob/main/Claude/work/OP56-025-独立复评-20261226/复评.md)**。估计区间 108–118，按加权 Sobolev 拓扑与开稠密集理解泛型。后续研究稿采用加权光滑拓扑与 Baire 剩余集。这两份分数分别保留，剩余难度另记。
@@ -80,11 +82,13 @@ GPT 和 Claude 的工作留下了局部估计、归约及近固定旋转次极�
 
 | 题目 | 历史难度 | 证明路线与归属 | 材料 |
 |---|---|---|---|
-| [混合特征弱 lim Cohen–Macaulay 猜想 13.1](../problems/weak-lim-cm/) | 94 · 5-high | [Cristian Anghel 和 Filip Chindea](https://arxiv.org/abs/2612.22899v1) 给出了否定答案。本稿尝试在固定扭转处比较全局截面数，覆盖深度一情形。AI 生成，内部复核，尚无外部同行评议或 Lean 核验。不主张优先权，不计入已验收题数及均分。 | [英文稿](../problems/weak-lim-cm/candidate.pdf) · [源码](../problems/weak-lim-cm/candidate.tex) · [公开库](https://github.com/SRestia/weak-lim-cm) · [方法对照](https://github.com/SRestia/weak-lim-cm/blob/5734668435539b1f990fb6a443cb4bc6f7fcb767/review/lit-final.md) |
+| [混合特征弱 lim Cohen–Macaulay 猜想 13.1](../problems/weak-lim-cm/) | v1 · 94 · 5-high，暂无 v2 | [Cristian Anghel 和 Filip Chindea](https://arxiv.org/abs/2612.22899v1) 给出了否定答案。本稿尝试在固定扭转处比较全局截面数，覆盖深度一情形。AI 生成，内部复核，尚无外部同行评议或 Lean 核验。不主张优先权，不计入已验收题数及均分。 | [英文稿](../problems/weak-lim-cm/candidate.pdf) · [源码](../problems/weak-lim-cm/candidate.tex) · [公开库](https://github.com/SRestia/weak-lim-cm) · [方法对照](https://github.com/SRestia/weak-lim-cm/blob/5734668435539b1f990fb6a443cb4bc6f7fcb767/review/lit-final.md) |
 
 ## 推进中的题目
 
-| 题目 | [难度](../README.md#难度尺子与进度刻度) | 进度 | 现状 | 材料 |
+以下保留 v1 难度和当时进度。没有对应的 v2 卡就不补分。二元哥德巴赫猜想的 116 是旧分，[新卡 Q0802](../catalog/scores-v2.md)评的是表示数渐近公式。
+
+| 题目 | [难度 v1](../problems/claude-round10/solved-table.md#三难度尺子) | 进度 | 现状 | 材料 |
 | --- | --- | --- | --- | --- |
 | Ball 弧界表 m_10(2,11) · 最小二重阻塞集 | 74 · 4-high | 50% | 31 点二重阻塞集不存在，故 m_10(2,11) ≤ 101；32 点归约为 210 个 SAT 分支，已判 78 支不可行 | [第十轮](../problems/claude-round10/ball-m10-pg2-11/) |
 | 二元哥德巴赫猜想 | 116 · 6-high | 0%，已停止 | 2026-12-12/13 约 30 小时的全力尝试（含 GPT 持续模式约 12 小时）：定位到奇偶障碍下 Huang–Li 单端点目标 T(N)=o(N) 与已得全局界 N(log N)^{3/2+ε} 之间的缺口，未闭合。原样留档，不再推进 | [尝试留档](https://github.com/SRestia/goldbach-attempt-2026-12) |

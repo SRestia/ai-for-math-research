@@ -1,8 +1,10 @@
 # 已完成题目总表与难度尺子
 
-截至 2026 年 12 月 22 日，[收藏册](../../README.md)收录 21 道有评分、通过项目验收的题目。前 11 道于 12 月 6 日前后完成，第 12–21 行为此后补入的第五、六层结果。项目 100% 指内部验收通过。外部同行评审、形式化覆盖和优先权各自单列。
+截至 2026 年 12 月 30 日，[收藏册](../../README.md)收录 21 道有评分、通过项目验收的题目。前 11 道于 12 月 6 日前后完成，第 12–21 行为此后补入的第五、六层结果。项目 100% 指内部验收通过。外部同行评审、形式化覆盖和优先权各自单列。
 
 ## 一、已完成（项目 100%）
+
+第 12–21 行对应收藏卡 S12–S21，按 2026 年 12 月 30 日的[标尺 v2](../../docs/scoring-v2.md)重评，贴线题的分数写在相邻两档之间，下一行注明正式归档。括号内保留旧标尺 v1 的分。第 1–11 行仍是 v1 分。两套分数不能直接比较。
 
 | # | 题 | 领域 | 难度 | 结论 | Lean | 对外状态 |
 |---|---|---|---|---|---|---|
@@ -17,22 +19,32 @@
 | 9 | **Ball 弧界表 m_9(2,11)** | 有限几何（射影平面的弧与阻塞集） | **76** | PG(2,11) 中不存在 (90,9)-弧，即不存在 43 点三重阻塞集，所以 m_9(2,11) = 89 | **没有** | [独立仓库](https://github.com/SRestia/ball-m9-pg2-11)已公开 |
 | 10 | **Kourovka 17.78** | 群论（群簇） | **72** | 肯定：对每个素数 p，W_p = C_p wr H（H 取 17.79 的群）有限生成、周期，且 𝔄_p𝔄 ⊊ var(W_p) ⊊ 全体群。GPT 终审接受（2026-12-06） | **没有**（17.79 那条只能作显式假设） | [公开仓库](https://github.com/SRestia/kourovka-17-78) |
 | 11 | **22 阶极大正交拉丁方对 2-maxMOLS(22)** | 组合设计 | **64** | 存在：显式的一对 22 阶正交拉丁方，没有拉丁方与两者都正交。两段机检证书（无精确覆盖、清单完备性 968 个立方体）均经 drat-trim 检查；GPT 终审接受（2026-12-06） | **没有** | [公开仓库](https://github.com/SRestia/maximal-mols-22) |
-| 12 | [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)：传递图上 Ising 的弛豫与混合 | 概率（马尔可夫链混合） | 86 · 5-low | 连通点传递图上 t_rel=O(n) ⇔ t_mix=O(n log n) ⇔ sup χ<∞；反方向是新的 | 没有 | GitHub + Zenodo 10.5281/zenodo.25063356 |
-| 13 | [Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)：点传递图上 Ising 的 cutoff | 概率（马尔可夫链混合） | 94 · 5-high | 快速混合 ⇒ cutoff（依赖第 12 行） | 没有 | GitHub + Zenodo 10.5281/zenodo.25114386 |
-| 14 | [Pólya–Szegő 屈曲猜想](https://github.com/SRestia/polya-szego-buckling) | 谱几何 | 97 · 5-high | 全维体积比较与等号刻画；n≥48 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223647 |
-| 15 | [Rayleigh 夹持板猜想](https://github.com/SRestia/rayleigh-clamped-plate) | 谱几何 | 103 · 6-low | 全维体积比较与等号刻画；n≥6 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223605 |
-| 16 | [蜂窝格自避游走端距](https://github.com/SRestia/honeycomb-endpoint)：全部长度的 3/4 指数 | 概率 / 统计物理 | 102.7 · 6-low | 对每个 n 有 n^{3/4±γ}，各阶矩 n^{3p/4+o(1)}；依赖 OpenAI 未评审预印本 Uniform Thm 1.1（我方两家逐节核验） | 没有 | GitHub + Zenodo 10.5281/zenodo.25332946 |
-| 17 | [二维格点 O(3) 模型](https://github.com/SRestia/o3-lattice-mass) | 数学物理 | 110 · 6-medium | 原格点轴向自旋相关的指数质量，给出低温渐近首项与精确前因子。依赖 OpenAI 未经同行评审的 O3、Pole、Sharp 预印本 | 没有 | [GitHub](https://github.com/SRestia/o3-lattice-mass) · [Zenodo](https://doi.org/10.5281/zenodo.25665905) |
-| 18 | [三维量子 Heisenberg 铁磁体](https://github.com/SRestia/heisenberg-dyson-t4)：磁化的 Dyson T⁴ 项 | 数学物理 | 104.7 · 6-low | 简单立方、每个固定自旋，S−m_S(T)−ρ_free 除以 T⁴ 的极限等于 Dyson（1956）未舍入的相互作用系数。正文依赖 OpenAI 未经同行评审的 P、O 预印本，附录另证钉扎输入 | 没有 | [GitHub](https://github.com/SRestia/heisenberg-dyson-t4) · [Zenodo](https://doi.org/10.5281/zenodo.25665908) |
-| 19 | [三维拟正则映射](https://github.com/SRestia/quasiregular-sharp-integrability-3d)：锐高阶可积指数 | 几何函数论 / 偏微分方程 | 105 · 6-low | f∈W^{1,3}_loc 且外伸缩不超过 K 时，对每个 p<3K/(K−1) 有 f∈W^{1,p}_loc，指数最优。方法承自 arXiv:2609.28311 | 没有 | [GitHub](https://github.com/SRestia/quasiregular-sharp-integrability-3d) · [Zenodo](https://doi.org/10.5281/zenodo.25665910) |
-| 20 | [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing) | 离散几何 | 90 · 5-medium（GPT 102、Claude 86、Gemini 83） | 任意平移堆积的最大密度为 18/49 与 45/49。420 个有理系数的证书，两个精确整数程序验证 | 没有 | [GitHub](https://github.com/SRestia/translative-tetrahedron-packing) · [Zenodo](https://doi.org/10.5281/zenodo.25513164) |
-| 21 | [三维稀薄玻色气体](https://github.com/SRestia/bose-condensation-singular-potentials)：固定密度基态凝聚（B13） | 数学物理 | 109.3 · 6-medium | 对全部非负径向有限程势（含不可积奇异势、硬核加尾），稀薄时凝聚比有正下界。方法承自 OpenAI 两份未经同行评审的预印本，各步重证 | 没有 | [GitHub](https://github.com/SRestia/bose-condensation-singular-potentials) · [Zenodo](https://doi.org/10.5281/zenodo.25665909) |
+| 12 | [LPW §26.1 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive)：传递图上 Ising 的弛豫与混合 | 概率（马尔可夫链混合） | 5-low ─ **87.7** ─ 5-medium<br>贴线，归 5-low（v1：86） | 连通点传递图上 t_rel=O(n) ⇔ t_mix=O(n log n) ⇔ sup χ<∞；反方向是新的 | 没有 | GitHub + Zenodo 10.5281/zenodo.25063356 |
+| 13 | [Levin–Luczak–Peres 猜想 1](https://github.com/SRestia/peres-cutoff-ising-transitive)：点传递图上 Ising 的 cutoff | 概率（马尔可夫链混合） | 5-medium ─ **92.1** ─ 5-high<br>贴线，归 5-medium（v1：94） | 快速混合 ⇒ cutoff（依赖第 12 行） | 没有 | GitHub + Zenodo 10.5281/zenodo.25114386 |
+| 14 | [Pólya–Szegő 屈曲猜想](https://github.com/SRestia/polya-szego-buckling) | 谱几何 | 5-medium ─ **94.8** ─ 5-high<br>贴线，归 5-high（v1：97） | 全维体积比较与等号刻画；n≥48 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223647 |
+| 15 | [Rayleigh 夹持板猜想](https://github.com/SRestia/rayleigh-clamped-plate) | 谱几何 | 5-low ─ **89.2** ─ 5-medium<br>贴线，归 5-medium（v1：103） | 全维体积比较与等号刻画；n≥6 为独立重新发现（Dai–Sun–Zhang 在先） | 没有 | GitHub + Zenodo 10.5281/zenodo.25223605 |
+| 16 | [蜂窝格自避游走端距](https://github.com/SRestia/honeycomb-endpoint)：全部长度的 3/4 指数 | 概率 / 统计物理 | 6-low ─ **109.3** ─ 6-medium<br>贴线，归 6-medium（v1：102.7） | 对每个 n 有 n^{3/4±γ}，各阶矩 n^{3p/4+o(1)}；依赖 OpenAI 未评审预印本 Uniform Thm 1.1（我方两家逐节核验） | 没有 | GitHub + Zenodo 10.5281/zenodo.25332946 |
+| 17 | [二维格点 O(3) 模型](https://github.com/SRestia/o3-lattice-mass) | 数学物理 | 6-medium ─ **114.2** ─ 6-high<br>贴线，归 6-high（v1：110） | 原格点轴向自旋相关的指数质量，给出低温渐近首项与精确前因子。依赖 OpenAI 未经同行评审的 O3、Pole、Sharp 预印本 | 没有 | [GitHub](https://github.com/SRestia/o3-lattice-mass) · [Zenodo](https://doi.org/10.5281/zenodo.25665905) |
+| 18 | [三维量子 Heisenberg 铁磁体](https://github.com/SRestia/heisenberg-dyson-t4)：磁化的 Dyson T⁴ 项 | 数学物理 | **105.5** · 6-low（v1：104.7） | 简单立方、每个固定自旋，S−m_S(T)−ρ_free 除以 T⁴ 的极限等于 Dyson（1956）未舍入的相互作用系数。正文依赖 OpenAI 未经同行评审的 P、O 预印本，附录另证钉扎输入 | 没有 | [GitHub](https://github.com/SRestia/heisenberg-dyson-t4) · [Zenodo](https://doi.org/10.5281/zenodo.25665908) |
+| 19 | [三维拟正则映射](https://github.com/SRestia/quasiregular-sharp-integrability-3d)：锐高阶可积指数 | 几何函数论 / 偏微分方程 | **103.8** · 6-low（v1：105） | f∈W^{1,3}_loc 且外伸缩不超过 K 时，对每个 p<3K/(K−1) 有 f∈W^{1,p}_loc，指数最优。方法承自 arXiv:2609.28311 | 没有 | [GitHub](https://github.com/SRestia/quasiregular-sharp-integrability-3d) · [Zenodo](https://doi.org/10.5281/zenodo.25665910) |
+| 20 | [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing) | 离散几何 | **90.2** · 5-medium（v1：90） | 任意平移堆积的最大密度为 18/49 与 45/49。420 个有理系数的证书，两个精确整数程序验证 | 没有 | [GitHub](https://github.com/SRestia/translative-tetrahedron-packing) · [Zenodo](https://doi.org/10.5281/zenodo.25513164) |
+| 21 | [三维稀薄玻色气体](https://github.com/SRestia/bose-condensation-singular-potentials)：固定密度基态凝聚（B13） | 数学物理 | 6-low ─ **107.1** ─ 6-medium<br>贴线，归 6-low（v1：109.3） | 对全部非负径向有限程势（含不可积奇异势、硬核加尾），稀薄时凝聚比有正下界。方法承自 OpenAI 两份未经同行评审的预印本，各步重证 | 没有 | [GitHub](https://github.com/SRestia/bose-condensation-singular-potentials) · [Zenodo](https://doi.org/10.5281/zenodo.25665909) |
+
+[按分界线查看贴线题](../../README.md#难度尺子与进度刻度) · [同题多卡](../../docs/scoring-v2.md#同题多卡)
+
+第 17 行 O(3) 的收藏卡为 114.2，旧题库卡 A2-30 为 113.2，两张都贴 114 线。此前已有项目内部审阅，未因这次改档追加终审。第 21 行 B13 采用收藏卡 107.1，旧题库卡 AT-PHYSICS-007 为 110.2。每道题仍只计一次。
 
 ## 二、其他记录
 
 [研究档案](../../docs/archive.md)收录早期未评级题目、部分结果和待审替代证明。
 
 ## 三、难度尺子
+
+**第 5、6 层已改用 v2**（2026 年 12 月 30 日），刻度与锚点见 [README 的难度尺子](../../README.md#难度尺子与进度刻度)。详见[固定点、贴线与虚值](../../docs/scoring-v2.md#刻度与精度)。
+
+### v1 历史标尺
+
+第 4 层及以下继续适用。第 5、6 层旧表及折算方式仅供读旧记录，不用于推算 v2。
 
 **难度**评的是题目本身的难度：按题目被解决之前的状态估计，不因后来出现的新工具（包括我们自己的方法）或我们解题的快慢而降低（2026-12-14 起；此前写作"从公开起点独立做完整题"）。主观估计，误差约 ±10。分数由侦察方估、质疑方调整。尺子从 1 到 120，分六层，每层 20 分，按三分位再分 low / medium / high；**千禧年难题级在 120**。两个校准点是 Elizalde 6.2 ≈ 52、Chen–Lin 6.2 ≈ 58。
 

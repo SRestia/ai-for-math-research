@@ -1,5 +1,7 @@
 # AI for Math 研究流水线 v2（第 5 层以上）
 
+> 本文及配图保留当时的选题分档（v1）。研究流程版号与难度标尺分别编号。第五、六层现行评级见[难度标尺 v2](scoring-v2.md)。
+
 > 历史版本，保留当时的流程、图稿与审稿记录。2026 年 12 月 18 日起转入 [v3](v3-anti-layer6.md)，后续调整见[版本记录](README.md)。
 
 ![AI for Math 研究流水线 v2](./ai-for-math-pipeline-v2.png)

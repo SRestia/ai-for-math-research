@@ -6,15 +6,19 @@
 
 12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文的英文 v1.1 发布，数学内容不变。早期候选档位与首次公开用时见[分批记录](weekly/2026-12-08_12-30.md)。尚无完整解答的题目见[研究档案](archive.md)。
 
+第五、六层各 5 道，按[难度标尺 v2](scoring-v2.md)的正式档位编排。贴线题在[首页](../README.md#难度尺子与进度刻度)列于两档之间。第三层 6 道、第四层 5 道，沿用 v1。下文的论文版号与难度标尺互相独立。
+
 ## 第六层
 
 ### [二维正方格 O(3) 模型 · 精确低温指数质量](https://github.com/SRestia/o3-lattice-mass)
 
-110 · 6-medium　·　100%，依赖未评审预印本，无 Lean
+[v2 · S17](scoring-v2.md#收藏册怎样读) · 6-medium ─ **114.2** ─ 6-high（贴 114 线，归 6-high）　·　v1 旧分 110 · 6-medium　·　100%，依赖未评审预印本，无 Lean
 
 无外场、每边计一次的正方格经典 Heisenberg 模型，在周期（等价于自由边界）热力学极限态中，轴向自旋相关的指数质量满足 m(β) ~ (8/e)√32·e^{π/2}·(2πβ)e^{-2πβ}（β→∞），相对误差趋零。常数是 Hasenfratz–Maggiore–Niedermayer 1990 的物理预测 m/Λ_MS = 8/e，按 Caracciolo–Edwards–Pelissetto–Sokal 的格点归一化写出；本稿给出格点自旋关联的证明。此前 OpenAI Family 215 只对 O(4) 证明了精确质量渐近，O(3) 只有连续极限、质量隙与粒子极点。
 
 路线：球面场与实提升的四个动能经局部变换 (II) 与射击同时匹配到极性热环；两种时长的奇偶配分函数把格点质量化为热环谱差；增长粒子数的三色接触算子配对谱给出 128πb·e^{-2πb}；低频试验定出指数中的有限位移 β−b。
+
+同一问题还有题库卡 A2-30（v2 113.2 · 6-medium），与收藏卡分居 114 线两侧。见[对照规则](scoring-v2.md#同题多卡)。这次复评没有重做终审。
 
 外部输入是 OpenAI 的 O3（Prop 2.1、Thm 5.1、Prop 7.1、Cor 7.5、§§12–13 等）、Pole Prop 4.1、Sharp (6.18)–(6.19)，均未经同行评审，本稿未重证；O4 只借方法。
 
@@ -24,57 +28,9 @@
 
 [论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文稿（Markdown）](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main.md) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665905) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
 
-### [三维稀薄玻色气体 · 固定密度下的基态凝聚（B13）](https://github.com/SRestia/bose-condensation-singular-potentials)
-
-109.3 · 6-medium　·　100%，无 Lean
-
-三维周期盒中 N 个玻色子，两体势 v 非负、径向、有限程，散射长度 a>0。v 可以不可积，可以含硬核，也可以是硬核外加非零尾。对每个固定的 v，存在 ε₀、c₀>0，使得当 0<ρa³<ε₀、N,L→∞、N/L³→ρ 时，任意玻色基态的常数轨道占据比下极限不小于 c₀，因此单体密度矩阵的最大本征值至少为常数乘 N。这回答了 [Open Quantum Problems B13](https://openquantumproblems.com/p/B13) 的现行题面。
-
-此前 OpenAI 的两份预印本处理了硬球（2026-09-24）和有界势（2026-09-27）。本稿沿用其路径空间方法，用到的各步重新证明，不以两篇的凝聚定理为前提。新增部分是一般奇异势的强制性估计、浴内仍有奇异相互作用时的相位控制，以及允许两体权取值于 [0,1] 的比较。不包括凝聚比的极限存在、定量耗竭、正温和非径向势。
-
-Claude（Opus 5.6）写出原证明，GPT 独立终审通过并写出修订稿。发布前 GPT、Claude、Gemini 三家查新均未见覆盖全部势类的在先证明。评分为三家均值（GPT 109、Claude 108、Gemini 111）。v1.0 是中文稿，v1.1 为英文版。
-
-[论文 PDF](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/paper/bose-condensation-singular-potentials.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665909) · [核验记录](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/verification/README.md)
-
-### [三维拟正则映射 · 锐高阶可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)
-
-105 · 6-low　·　100%，无 Lean
-
-设 f∈W^{1,3}_loc 几乎处处满足 |Df|³ ≤ K det Df（算子范数）。对每个 p<3K/(K−1) 有 f∈W^{1,p}_loc，不要求单射。指数最优，端点一般不成立。这是 [arXiv:2210.14141](https://arxiv.org/abs/2210.14141) 式 (1.6) 所列外伸缩猜想的三维情形，二维由 Astala 于 1994 年证明。
-
-方法把 [arXiv:2609.28311](https://arxiv.org/abs/2609.28311) 的二维 L² 投影推广到三个分量同时投影，并与余子式配对。不包括 Gehring 1973 年按最大伸缩表述的指数、Martin 综述中低于 3 的初始指数，以及四维以上。
-
-Claude（Opus 5.6）找到路线并写出原证明，GPT 独立终审通过并写出修订稿，关键矩阵引理的恒等式另有符号验算。发布前三家查新均未见在先证明。105 是筛选分。v1.0 是中文稿，v1.1 为英文版。
-
-[论文 PDF](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/paper/quasiregular-sharp-integrability-3d.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665910) · [核验记录](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/verification/README.md)
-
-### [三维量子 Heisenberg 铁磁体 · 磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)
-
-104.7 · 6-low　·　100%，依赖未评审预印本，无 Lean
-
-简单立方最近邻量子 Heisenberg 铁磁体，每条边计一次，固定自旋 S。先取热力学极限，再取零场右导数定义自发磁化 m_S(T)，最后降温。扣除精确晶格色散的完整理想磁振子密度 ρ_free 后，lim [S−m_S(T)−ρ_free]/T⁴ = 3ζ(3/2)ζ(5/2)/(512π³S⁵)·(1+α/(3S)+4Γ/(3(2S−Γ)))，α、Γ 为格点 Green 函数常数（S=1/2 时括号 1.6473926582…）。这是 Dyson 1956 预言的首个自旋波相互作用项；系数与按 Dyson 散射方程保留格点积分精确求解所得相同，Dyson 文中的 1.68 来自舍入输入。
-
-外部输入是 OpenAI 的 P（自发磁化，2026-09-24）与 O（Bloch 定律首个格点修正，2026-10-05）中列明的命题，均未经同行评审；附录 A 与 §2.4a 另证 P 的钉扎输入，两条路线互不依赖。
-
-证明由 GPT 写成。GPT 与 Claude 各自独立终审：GPT 判通过，Claude 判小修可通过；GPT 按 Claude 的 11 组小修修订，Claude 轻度核对后发布。发布前 GPT、Claude 两家查新未见在先严格证明；Goel（2026-12-17）明列 T⁴ 磁化项为开放问题。v1.0 是中文稿，v1.1 为英文版。
-
-[论文 PDF](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/paper/heisenberg-dyson-t4.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665908) · [核验记录](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/verification/README.md)
-
-### [Rayleigh 夹持板猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/rayleigh-clamped-plate)
-
-103 · 6-low　·　100%，无 Lean
-
-对每个 n≥2，有限正体积开集的夹持板第一特征值不小于等体积球的值。**v2 第 6 节定理 2** 给出等号的充要条件。局部 Lipschitz 区域中只有球取等号。一般开集可以从球中去掉相对闭的零 H² 容量集合，取等时第一特征值单重。
-
-Rayleigh 于 1877 年提出平面问题，n=2、3 于 1995 年解决，n=4、5 已有 Suragan 和 Dai–Sun–Zhang 的工作。n≥6（含等号刻画）由 Dai–Sun–Zhang 先完成：[arXiv:2612.19965](https://arxiv.org/abs/2612.19965)，2026-12-12 提交，早于我们约一天；我们的证明是在其预印本公开前独立得到的，属**独立重新发现**，不主张优先权。统一重证低维。
-
-v1 由 GPT-6.3 从球上模态重建非线性能量，1–1500 维用 Arb 逐维验证，n≥1500 用两份统一证书。Claude（Opus 5.5）两路复核覆盖 v1。v2 由 GPT 利用局部平方余项确定球心，沿用原证书，经 GPT 内部复核和第三路 Claude 独立审稿，结论闭合无缺口。尚未同行评审。**第一道第 6 层结果（独立重新发现）**
-
-[英文论文 v3](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rayleigh.pdf) · [等号证明](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rigidity.tex) · [Zenodo v3](https://doi.org/10.5281/zenodo.25223605) · [Zenodo v2](https://doi.org/10.5281/zenodo.25166087) · [Zenodo v1](https://doi.org/10.5281/zenodo.25164964) · [核验记录](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/verification/README.md)
-
 ### [蜂窝格自避游走端距 · 全部长度的 3/4 指数](https://github.com/SRestia/honeycomb-endpoint)
 
-102.7 · 6-low　·　100%，依赖未评审预印本，无 Lean
+[v2 · S16](scoring-v2.md#收藏册怎样读) · 6-low ─ **109.3** ─ 6-medium（贴 108 线，归 6-medium）　·　v1 旧分 102.7 · 6-low　·　100%，依赖未评审预印本，无 Lean
 
 蜂窝格上 n 步均匀自避游走的端距 R_n，对**每个** n 都有 n^{3/4±γ}（依概率），各阶矩 E R_n^p = n^{3p/4+o(1)}，p=2 即 Flory–Nienhuis 预测 E R_n² = n^{3/2+o(1)}。此前 OpenAI Family 237 只在密度一的长度集上证明端距律（Renewal Thm 8.2），其引言写明定长没有逐长度的精确抵消。
 
@@ -86,25 +42,49 @@ v1 由 GPT-6.3 从球上模态重建非线性能量，1–1500 维用 Arb 逐维
 
 [英文论文](https://github.com/SRestia/honeycomb-endpoint/blob/main/endpoint.pdf) · [附录 A：对依赖的补写](https://github.com/SRestia/honeycomb-endpoint/blob/main/appA.tex) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25332946) · [核验记录](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md)
 
+### [三维稀薄玻色气体 · 固定密度下的基态凝聚（B13）](https://github.com/SRestia/bose-condensation-singular-potentials)
+
+[v2 · S21](scoring-v2.md#收藏册怎样读) · 6-low ─ **107.1** ─ 6-medium（贴 108 线，归 6-low）　·　v1 旧分 109.3 · 6-medium　·　100%，无 Lean
+
+三维周期盒中 N 个玻色子，两体势 v 非负、径向、有限程，散射长度 a>0。v 可以不可积，可以含硬核，也可以是硬核外加非零尾。对每个固定的 v，存在 ε₀、c₀>0，使得当 0<ρa³<ε₀、N,L→∞、N/L³→ρ 时，任意玻色基态的常数轨道占据比下极限不小于 c₀，因此单体密度矩阵的最大本征值至少为常数乘 N。这回答了 [Open Quantum Problems B13](https://openquantumproblems.com/p/B13) 的现行题面。
+
+此前 OpenAI 的两份预印本处理了硬球（2026-09-24）和有界势（2026-09-27）。本稿沿用其路径空间方法，用到的各步重新证明，不以两篇的凝聚定理为前提。新增部分是一般奇异势的强制性估计、浴内仍有奇异相互作用时的相位控制，以及允许两体权取值于 [0,1] 的比较。不包括凝聚比的极限存在、定量耗竭、正温和非径向势。
+
+同题旧题库卡 AT-PHYSICS-007 在 v2 评为 110.2 · 6-medium。[收藏册采用 S21](scoring-v2.md#同题多卡)。
+
+Claude（Opus 5.6）写出原证明，GPT 独立终审通过并写出修订稿。发布前 GPT、Claude、Gemini 三家查新均未见覆盖全部势类的在先证明。v1 评分为三家均值（GPT 109、Claude 108、Gemini 111）。v1.0 是中文稿，v1.1 为英文版。
+
+[论文 PDF](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/paper/bose-condensation-singular-potentials.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665909) · [核验记录](https://github.com/SRestia/bose-condensation-singular-potentials/blob/main/verification/README.md)
+
+### [三维量子 Heisenberg 铁磁体 · 磁化的 Dyson T⁴ 项](https://github.com/SRestia/heisenberg-dyson-t4)
+
+[v2 · S18](scoring-v2.md#收藏册怎样读) · **105.5 · 6-low**　·　v1 旧分 104.7 · 6-low　·　100%，依赖未评审预印本，无 Lean
+
+简单立方最近邻量子 Heisenberg 铁磁体，每条边计一次，固定自旋 S。先取热力学极限，再取零场右导数定义自发磁化 m_S(T)，最后降温。扣除精确晶格色散的完整理想磁振子密度 ρ_free 后，lim [S−m_S(T)−ρ_free]/T⁴ = 3ζ(3/2)ζ(5/2)/(512π³S⁵)·(1+α/(3S)+4Γ/(3(2S−Γ)))，α、Γ 为格点 Green 函数常数（S=1/2 时括号 1.6473926582…）。这是 Dyson 1956 预言的首个自旋波相互作用项；系数与按 Dyson 散射方程保留格点积分精确求解所得相同，Dyson 文中的 1.68 来自舍入输入。
+
+外部输入是 OpenAI 的 P（自发磁化，2026-09-24）与 O（Bloch 定律首个格点修正，2026-10-05）中列明的命题，均未经同行评审；附录 A 与 §2.4a 另证 P 的钉扎输入，两条路线互不依赖。
+
+证明由 GPT 写成。GPT 与 Claude 各自独立终审：GPT 判通过，Claude 判小修可通过；GPT 按 Claude 的 11 组小修修订，Claude 轻度核对后发布。发布前 GPT、Claude 两家查新未见在先严格证明；Goel（2026-12-17）明列 T⁴ 磁化项为开放问题。v1.0 是中文稿，v1.1 为英文版。
+
+[论文 PDF](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/paper/heisenberg-dyson-t4.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665908) · [核验记录](https://github.com/SRestia/heisenberg-dyson-t4/blob/main/verification/README.md)
+
+### [三维拟正则映射 · 锐高阶可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)
+
+[v2 · S19](scoring-v2.md#收藏册怎样读) · **103.8 · 6-low**　·　v1 旧分 105 · 6-low　·　100%，无 Lean
+
+设 f∈W^{1,3}_loc 几乎处处满足 |Df|³ ≤ K det Df（算子范数）。对每个 p<3K/(K−1) 有 f∈W^{1,p}_loc，不要求单射。指数最优，端点一般不成立。这是 [arXiv:2210.14141](https://arxiv.org/abs/2210.14141) 式 (1.6) 所列外伸缩猜想的三维情形，二维由 Astala 于 1994 年证明。
+
+方法把 [arXiv:2609.28311](https://arxiv.org/abs/2609.28311) 的二维 L² 投影推广到三个分量同时投影，并与余子式配对。不包括 Gehring 1973 年按最大伸缩表述的指数、Martin 综述中低于 3 的初始指数，以及四维以上。
+
+Claude（Opus 5.6）找到路线并写出原证明，GPT 独立终审通过并写出修订稿，关键矩阵引理的恒等式另有符号验算。发布前三家查新均未见在先证明。105 是 v1 筛选分。v1.0 是中文稿，v1.1 为英文版。
+
+[论文 PDF](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/paper/quasiregular-sharp-integrability-3d.pdf) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665910) · [核验记录](https://github.com/SRestia/quasiregular-sharp-integrability-3d/blob/main/verification/README.md)
+
 ## 第五层
-
-### [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)
-
-90 · 5-medium　·　100%，计算机辅助，无 Lean
-
-任意平移中心集下，四面体的最大堆积密度为 18/49，立方八面体为 45/49，两者均由格堆积达到。对应宗传明 2012 年的猜想（[arXiv:1208.0420](https://arxiv.org/abs/1208.0420)）。2018 年 Conjecture A 的正八面体一项（18/19）、允许转动的堆积和最优结构的唯一性不在范围内。
-
-证明给出一个紧支撑函数，由三次 B 样条平移组成，按对称性计有 420 个有理系数，使 Cohn–Elkies 线性规划界取等。两项符号条件由两个精确整数程序验证。此前最强上界是 Houlberg 2026-12-21 的 0.367565074 与 0.918912684。
-
-Claude（Opus 5.6）找到函数与证书并写出原证明，GPT 独立终审，把原稿中依赖浮点估计的两处检查换成精确程序，并写出修订稿，Claude 在发布前重跑通过。三家查新均未见在先的精确结果。
-
-评分取三家均值（GPT 102、Claude 86、Gemini 83），分歧较大。题库原先只有 GPT 一家的 102 分，标为 6-low，补齐后归入 5-medium。
-
-[论文 PDF](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/paper/translative-tetrahedron-packing.pdf) · [证书与验证程序](https://github.com/SRestia/translative-tetrahedron-packing/tree/main/certificate) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25513164) · [核验记录](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/verification/README.md)
 
 ### [Pólya–Szegő 屈曲猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/polya-szego-buckling)
 
-97 · 5-high　·　100%，无 Lean
+[v2 · S14](scoring-v2.md#收藏册怎样读) · 5-medium ─ **94.8** ─ 5-high（贴 94 线，归 5-high）　·　v1 旧分 97 · 5-high　·　100%，无 Lean
 
 对每个 n≥2，等体积下球使第一夹持屈曲载荷最小。**v3 第 6 节定理 6.1** 给出等号的充要条件。局部 Lipschitz 区域中只有球取等号。一般开集允许从球内去掉相对闭的零 (2,2) 容量集，取等时第一屈曲特征值单重。
 
@@ -116,7 +96,7 @@ GPT 从有理 Hessian 校正反推非线性能量。Claude 发现初版 Jensen �
 
 ### [Levin–Luczak–Peres 猜想 1 · 点传递图上 Ising 的 cutoff](https://github.com/SRestia/peres-cutoff-ising-transitive)
 
-94 · 5-high　·　100%，无 Lean
+[v2 · S13](scoring-v2.md#收藏册怎样读) · 5-medium ─ **92.1** ─ 5-high（贴 94 线，归 5-medium）　·　v1 旧分 94 · 5-high　·　100%，无 Lean
 
 肯定：有限点传递图上零场铁磁 Ising 热浴 Glauber 若 t_mix = O(n log n)，则有最坏初态 TV cutoff（离散窗口 O(n)，连续时间窗口 O(1)；度数、耦合可变，允许不连通；常数不可构造）。
 
@@ -126,9 +106,35 @@ GPT 从有理 Hessian 校正反推非线性能量。Claude 发现初版 Jensen �
 
 [英文论文](https://github.com/SRestia/peres-cutoff-ising-transitive/blob/main/paper/peres-cutoff-ising.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25114386) · [核验记录](https://github.com/SRestia/peres-cutoff-ising-transitive/blob/main/verification/README.md)
 
+### [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)
+
+[v2 · S20](scoring-v2.md#收藏册怎样读) · **90.2 · 5-medium**　·　v1 旧分 90 · 5-medium　·　100%，计算机辅助，无 Lean
+
+任意平移中心集下，四面体的最大堆积密度为 18/49，立方八面体为 45/49，两者均由格堆积达到。对应宗传明 2012 年的猜想（[arXiv:1208.0420](https://arxiv.org/abs/1208.0420)）。2018 年 Conjecture A 的正八面体一项（18/19）、允许转动的堆积和最优结构的唯一性不在范围内。
+
+证明给出一个紧支撑函数，由三次 B 样条平移组成，按对称性计有 420 个有理系数，使 Cohn–Elkies 线性规划界取等。两项符号条件由两个精确整数程序验证。此前最强上界是 Houlberg 2026-12-21 的 0.367565074 与 0.918912684。
+
+Claude（Opus 5.6）找到函数与证书并写出原证明，GPT 独立终审，把原稿中依赖浮点估计的两处检查换成精确程序，并写出修订稿，Claude 在发布前重跑通过。三家查新均未见在先的精确结果。
+
+v1 评分取三家均值（GPT 102、Claude 86、Gemini 83），分歧较大。题库原先只有 GPT 一家的 102 分，标为 6-low，补齐后归入 5-medium。
+
+[论文 PDF](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/paper/translative-tetrahedron-packing.pdf) · [证书与验证程序](https://github.com/SRestia/translative-tetrahedron-packing/tree/main/certificate) · [Zenodo v1.0](https://doi.org/10.5281/zenodo.25513164) · [核验记录](https://github.com/SRestia/translative-tetrahedron-packing/blob/main/verification/README.md)
+
+### [Rayleigh 夹持板猜想 · 全维体积比较与等号刻画](https://github.com/SRestia/rayleigh-clamped-plate)
+
+[v2 · S15](scoring-v2.md#收藏册怎样读) · 5-low ─ **89.2** ─ 5-medium（贴 88 线，归 5-medium）　·　v1 旧分 103 · 6-low　·　100%，无 Lean
+
+对每个 n≥2，有限正体积开集的夹持板第一特征值不小于等体积球的值。**v2 第 6 节定理 2** 给出等号的充要条件。局部 Lipschitz 区域中只有球取等号。一般开集可以从球中去掉相对闭的零 H² 容量集合，取等时第一特征值单重。
+
+Rayleigh 于 1877 年提出平面问题，n=2、3 于 1995 年解决，n=4、5 已有 Suragan 和 Dai–Sun–Zhang 的工作。n≥6（含等号刻画）由 Dai–Sun–Zhang 先完成：[arXiv:2612.19965](https://arxiv.org/abs/2612.19965)，2026-12-12 提交，早于我们约一天；我们的证明是在其预印本公开前独立得到的，属**独立重新发现**，不主张优先权。统一重证低维。
+
+v1 由 GPT-6.3 从球上模态重建非线性能量，1–1500 维用 Arb 逐维验证，n≥1500 用两份统一证书。Claude（Opus 5.5）两路复核覆盖 v1。v2 由 GPT 利用局部平方余项确定球心，沿用原证书，经 GPT 内部复核和第三路 Claude 独立审稿，结论闭合无缺口。尚未同行评审。**第一道第 6 层结果（独立重新发现）**
+
+[英文论文 v3](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rayleigh.pdf) · [等号证明](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/rigidity.tex) · [Zenodo v3](https://doi.org/10.5281/zenodo.25223605) · [Zenodo v2](https://doi.org/10.5281/zenodo.25166087) · [Zenodo v1](https://doi.org/10.5281/zenodo.25164964) · [核验记录](https://github.com/SRestia/rayleigh-clamped-plate/blob/main/verification/README.md)
+
 ### [LPW §26.1 问题 4 · 传递图上 Ising 的弛豫与混合](https://github.com/SRestia/lpw-q4-ising-transitive)
 
-86 · 5-low　·　100%，无 Lean
+[v2 · S12](scoring-v2.md#收藏册怎样读) · 5-low ─ **87.7** ─ 5-medium（贴 88 线，归 5-low）　·　v1 旧分 86 · 5-low　·　100%，无 Lean
 
 肯定：在所有连通点传递图上（温度、度数可任意变化），t_rel = O(n)、t_mix = O(n log n)、磁化率有界三者等价；另给定量下界 t^c_mix ≥ (½−o(1))·log(2χ)/log 9·log n。正向接近谱独立性一线的已知结果，新的是逆向（v1.1 补充了与先行工作的关系，v1.2 去掉了 β·deg(G) 有界的限制）。第一道第 5 层结果
 

@@ -1,5 +1,7 @@
 # 弱 lim Cohen–Macaulay 猜想 · 截面计数路线
 
+> 本题保留 v1 旧评 94 · 5-high，未列入本轮重评。第五、六层现行评级见[难度标尺 v2](../../docs/scoring-v2.md)。
+
 **否定答案的优先权归 Cristian Anghel 和 Filip Chindea。** 请引用两位作者的 [*Nonexistence of weakly lim Cohen–Macaulay sequences*](https://arxiv.org/abs/2612.22899v1)，尤其是定理 A–C。本项目公开一份可供检验的替代证明稿，对结论和个别技巧均不主张优先权。
 
 [英文稿](candidate.pdf) · [LaTeX 源码](candidate.tex) · [独立公开库](https://github.com/SRestia/weak-lim-cm) · [分步对照](https://github.com/SRestia/weak-lim-cm/blob/5734668435539b1f990fb6a443cb4bc6f7fcb767/review/lit-final.md)
