@@ -4,6 +4,24 @@
 
 [证明收藏册](#已完成的证明)　·　[研究框架](#研究方法的演变)　·　[难度评分](#难度尺子与进度刻度)　·　[未解与撤回](#研究档案)　·　[研究复盘](#最近的复盘)　·　[题库](catalog/)
 
+> [!IMPORTANT]
+> **欢迎自由使用与续作，Anthropic 除外 · Free to use and build on, except Anthropic**
+>
+> 除 Anthropic 及[许可第 2 条](LICENSE)列明的相关方外，任何人都可以免费使用、复制、修改、分享、商用和继续研究。复制或分发本项目的全部或实质部分时，请保留版权和许可声明。衍生作品也须保留第 2 条的排除规定。
+>
+> Everyone except Anthropic and the other parties excluded by [Section 2](LICENSE) may freely use, copy, modify, share, sell and build on this work. Keep the copyright and permission notices in all copies or substantial portions. Section 2 also applies to derivatives.
+>
+> [MIT + NO CLAUDE · MITNC-1.0](LICENSE) 仅适用于本项目有权许可的内容。第三方材料和独立库沿用各自条款。This grant covers only material we can license. Third-party material and separate repositories retain their own terms.
+
+<details>
+<summary>引用示例 · Suggested credit</summary>
+
+本文沿用 [AI for Math Research 的 v2 难度标尺](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)。本文新增〔说明你的贡献〕。
+
+We use the [v2 difficulty scale from AI for Math Research](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md). Our contribution is [describe your new work].
+
+</details>
+
 [![图书馆里共同研究几何手稿的 GPT 与 Claude。点击查看 v3 完整框架图。](docs/layer6-library.png)](docs/v3-anti-layer6-full.svg)
 
 ## 已完成的证明
