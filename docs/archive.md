@@ -6,6 +6,12 @@
 
 [全线研究总览](../problems/research-portfolio/README.md) · [未完成题目的材料与后续步骤](../problems/research-portfolio/unfinished-problems.md) · [第十轮总览](../problems/claude-round10/README.md) · [早期流程与交接模板](../problems/research-portfolio/research-workflow.md)
 
+## 四维杨–米尔斯存在性与质量隙
+
+**2026 年 12 月 21–22 日 · 未解决，暂停。** [研究记录与原稿](https://github.com/SRestia/yang-mills-attempt-2026-12) · [Jaffe–Witten 原题](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6) · [R3H-05 · v2 118.6 · 6-high](../catalog/scores-v2.md#L106)
+
+在稿件假设下，我们研究了无隙时有限盒能谱必须满足的条件。排除这种情形需要控制盒子变大时可到达的终态数，现有估计仍随体积增长。
+
 ## 强宇宙监督猜想
 
 **2026 年 12 月 30 日 · 未解决，暂停。** [完整研究档案](https://github.com/SRestia/strong-cosmic-censorship) · [原始出处，Dafermos–Luk §1.4.1 猜想 3](https://arxiv.org/pdf/1710.01722#page=21)

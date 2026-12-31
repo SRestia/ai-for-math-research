@@ -759,11 +759,47 @@ GPT 证明及 Lean，Claude 独立复算。
 
 ## 研究档案
 
-> **[强宇宙监督猜想](https://github.com/SRestia/strong-cosmic-censorship)**　117.7 · 6-high · **未解**
->
-> 目前的候选稿只讨论 Kerr 解附近的一类特殊初值，关键估计仍待核验。我们还推不出一般真空初值下所需的光束、蓝移和传播估计，研究在这里暂停。
->
-> [进展与撤回](docs/archive.md#强宇宙监督猜想)　·　[难点与续作方向](https://github.com/SRestia/strong-cosmic-censorship)
+以下三题均**未解**，不计入上面的 24 道。开放时长按各题注明的起点算至 2026 年。
+
+<table>
+<tr>
+<td width="50%"><strong><a href="https://github.com/SRestia/yang-mills-attempt-2026-12">四维杨–米尔斯存在性与质量隙</a></strong></td>
+<td width="50%"><strong><a href="https://github.com/SRestia/strong-cosmic-censorship">强宇宙监督猜想</a></strong></td>
+</tr>
+<tr>
+<td valign="top">
+
+`数学物理` `量子场论` `118.6·6-high`
+
+**列为千禧年难题约 26 年**（2000 年起）<br>
+我们尝试从有限盒中的能谱判断质量隙是否为正。盒子变大时，现有估计仍排除不了任意低能的激发。
+
+[研究记录](https://github.com/SRestia/yang-mills-attempt-2026-12) · [最后一次尝试](https://github.com/SRestia/yang-mills-attempt-2026-12/blob/main/ym4d-ir-max-20261222/第二小时/总结.md)
+
+</td>
+<td valign="top">
+
+`数学相对论` `真空演化` `117.7·6-high`
+
+**所引表述约 9 年**（Dafermos–Luk，2017）<br>
+候选论证只涉及接近 Kerr 解的一类特殊初值。对一般真空初值，所需的光束、蓝移和传播估计仍未得到。
+
+[研究记录](https://github.com/SRestia/strong-cosmic-censorship) · [进展与撤回](docs/archive.md#强宇宙监督猜想)
+
+</td>
+</tr>
+<tr><td colspan="2"><strong><a href="https://github.com/SRestia/goldbach-attempt-2026-12">二元哥德巴赫猜想</a></strong></td></tr>
+<tr><td colspan="2">
+
+`解析数论` `素数加法` `116·6-high（v1 旧分）`
+
+**开放约 284 年**（1742 年起）<br>
+每个大于 2 的偶数都能写成两个素数之和吗？约 30 小时的尝试后，沿 Huang–Li 路线得到的上界仍不足以突破奇偶障碍。
+
+[研究记录](https://github.com/SRestia/goldbach-attempt-2026-12) · [全程讲解](https://github.com/SRestia/goldbach-attempt-2026-12/blob/main/全程讲解.md)
+
+</td></tr>
+</table>
 
 [全部档案](docs/archive.md) · [部分结论](docs/archive.md#开放猜想上的部分结论) · [替代证明](docs/archive.md#待外审的替代证明) · [未评级题](docs/archive.md#早期未评级题目)
 
