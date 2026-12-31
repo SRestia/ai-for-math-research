@@ -36,7 +36,7 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 第三、四层保留最初的 **v1** 分数，第五、六层按 **v2** 评分，两版分数不能直接比较。虚线划分档位，空心圆表示 v2 分数距分界线不超过 2 分。
 
-**Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
+**Pure** 表示我们用**实质性的原创论证独立攻克了核心难点**，完整回答了原题
 
 <p>
 <picture>
