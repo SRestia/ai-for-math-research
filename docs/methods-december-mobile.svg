@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="694" viewBox="0 0 368 694" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">三版研究框架 · 2026 年 12 月</title>
+<desc id="desc">v1 多道题各自推导、独立核查，收录 11 道。v2 选一题，几条路线合攻关键引理，收录 5 道。v3 多题各试一小时，按进展集中研究，收录 6 道。</desc>
+<style>
+text{font-family:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#152939;font-variant-numeric:tabular-nums}
+.panel{fill:#f6f8fb}.rule{stroke:#cfd9e1}.meta,.key{fill:#526677;font-size:14px}.key{font-size:15px}
+.first{color:#1767a3}.second{color:#4954ae}.third{color:#006d63}
+.version,.total,.point{fill:currentColor}.version{font-size:24px;font-weight:700}.total{font-size:15px;font-weight:600}.name{font-size:20px;font-weight:650}
+.track,.thin,.check{stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.thin{opacity:.45;stroke-width:1.7}.check{stroke-width:1.8}.halo{fill:currentColor;opacity:.12}
+@media (prefers-color-scheme:dark){
+text{fill:#eef3fa}.panel{fill:#151c25}.rule{stroke:#354251}.meta,.key{fill:#aab9cb}
+.first{color:#87c9ff}.second{color:#b2b8ff}.third{color:#62d5ba}
+}
+</style>
+<g class="first" transform="translate(0 0)">
+<rect class="panel" width="368" height="222" rx="16"/>
+<path class="rule" d="M20 54H348"/>
+<text class="version" x="20" y="37" text-anchor="start">v1</text>
+<text class="meta" x="62" y="36" text-anchor="start">12 月 2–6 日</text>
+<text class="total" x="348" y="36" text-anchor="end">收录 11 道</text>
+<text class="name" x="184" y="88" text-anchor="middle">多题并行，分别核验</text>
+<g transform="translate(38 0)">
+<text class="key" x="52" y="202" text-anchor="middle">分题</text>
+<text class="key" x="146" y="202" text-anchor="middle">推导</text>
+<text class="key" x="240" y="202" text-anchor="middle">核验</text>
+<circle class="point" cx="52" cy="115" r="4.5"/>
+<path class="track" d="M52 115H146"/>
+<path class="thin" d="M146 115H229"/>
+<circle class="halo" cx="146" cy="115" r="7"/>
+<circle class="point" cx="146" cy="115" r="3.6"/>
+<circle class="halo" cx="240" cy="115" r="10"/>
+<path class="check" d="M235 115l3.5 3.5 6.5 -7"/>
+<circle class="point" cx="52" cy="142" r="4.5"/>
+<path class="track" d="M52 142H146"/>
+<path class="thin" d="M146 142H229"/>
+<circle class="halo" cx="146" cy="142" r="7"/>
+<circle class="point" cx="146" cy="142" r="3.6"/>
+<circle class="halo" cx="240" cy="142" r="10"/>
+<path class="check" d="M235 142l3.5 3.5 6.5 -7"/>
+<circle class="point" cx="52" cy="169" r="4.5"/>
+<path class="track" d="M52 169H146"/>
+<path class="thin" d="M146 169H229"/>
+<circle class="halo" cx="146" cy="169" r="7"/>
+<circle class="point" cx="146" cy="169" r="3.6"/>
+<circle class="halo" cx="240" cy="169" r="10"/>
+<path class="check" d="M235 169l3.5 3.5 6.5 -7"/>
+</g>
+</g>
+<g class="second" transform="translate(0 236)">
+<rect class="panel" width="368" height="222" rx="16"/>
+<path class="rule" d="M20 54H348"/>
+<text class="version" x="20" y="37" text-anchor="start">v2</text>
+<text class="meta" x="62" y="36" text-anchor="start">12 月 7–17 日</text>
+<text class="total" x="348" y="36" text-anchor="end">收录 5 道</text>
+<text class="name" x="184" y="88" text-anchor="middle">集中攻一道题的关键引理</text>
+<g transform="translate(38 0)">
+<text class="key" x="52" y="202" text-anchor="middle">多条思路</text>
+<text class="key" x="146" y="202" text-anchor="middle">关键引理</text>
+<text class="key" x="240" y="202" text-anchor="middle">整合</text>
+<circle class="point" cx="52" cy="115" r="4.5"/>
+<circle class="point" cx="52" cy="142" r="4.5"/>
+<circle class="point" cx="52" cy="169" r="4.5"/>
+<path class="track" d="M52 115C106 115 95 142 146 142H229M52 169C106 169 95 142 146 142M52 142H146"/>
+<circle class="halo" cx="146" cy="142" r="16"/>
+<path class="point" d="M146 133l9 9-9 9-9-9Z"/>
+<circle class="halo" cx="240" cy="142" r="11"/>
+<path class="check" d="M235 142l3.5 3.5 6.5 -7"/>
+</g>
+</g>
+<g class="third" transform="translate(0 472)">
+<rect class="panel" width="368" height="222" rx="16"/>
+<path class="rule" d="M20 54H348"/>
+<text class="version" x="20" y="37" text-anchor="start">v3</text>
+<text class="meta" x="62" y="36" text-anchor="start">12 月 18 日起</text>
+<text class="total" x="348" y="36" text-anchor="end">收录 6 道</text>
+<text class="name" x="184" y="88" text-anchor="middle">先试一小时，再选主攻题</text>
+<g transform="translate(38 0)">
+<text class="key" x="52" y="202" text-anchor="middle">多题试做</text>
+<text class="key" x="146" y="202" text-anchor="middle">独立评阅</text>
+<text class="key" x="240" y="202" text-anchor="middle">集中攻题</text>
+<circle class="point" cx="52" cy="115" r="4.5"/>
+<circle class="point" cx="52" cy="142" r="4.5"/>
+<circle class="point" cx="52" cy="169" r="4.5"/>
+<path class="thin" stroke-dasharray="2 5" d="M146 105V179"/>
+<path class="thin" d="M52 115H146M52 169H146"/>
+<circle class="thin" cx="146" cy="115" r="4"/>
+<circle class="thin" cx="146" cy="169" r="4"/>
+<path class="track" d="M52 142H241M233 135L241 142 233 149"/>
+<circle class="halo" cx="146" cy="142" r="13"/>
+<circle class="point" cx="146" cy="142" r="6"/>
+</g>
+</g>
+</svg>

@@ -177,76 +177,110 @@ GPT-6.3 写证明和证书，Claude Opus 5.5 两路复核。后补的等号证�
 
 ## 研究方法的演变
 
-早期，我们让几道题各自推进。后来，大家花几小时一起攻一条引理。到了第六层，我们又让多道题同时起步。
+第五层的一条引理，常常要连续推几个小时。到了第六层，难的是判断这几个小时该花在哪道题上。
 
-| 研究框架 | 当时最重要的决定 | 期间收录 |
-|:---|:---|---:|
-| **[v1](docs/ai-for-math-pipeline.png)**　12 月 2–6 日 | 多题并行，推导和核验分开做 | 11 道 |
-| **[v2](docs/ai-for-math-pipeline-v2.md)**　12 月 7–17 日 | 选定一道题，把几条思路集中到关键引理 | 5 道 |
-| **[v3](docs/v3-anti-layer6.md)**　12 月 18 日起 | 多题各试一小时，再按实际进展决定主攻哪道 | 6 道 |
+<p>
+<picture>
+  <source media="(max-width: 760px)" srcset="docs/methods-december-mobile.svg">
+  <img width="100%" src="docs/methods-december.svg" alt="12 月 2–6 日，v1 多题并行、独立核查，收录 11 道。7–17 日，v2 集中攻一道题的关键引理，收录 5 道。18 日起，v3 多题各试一小时，独立评阅后再选主攻题，收录 6 道。">
+</picture>
+</p>
 
 [为什么更新框架？](#为什么更新框架)　·　[历版流程图](docs/README.md)　·　[分期记录](docs/weekly/README.md)
 
 ## 研究档案
 
-**[未解决 · 强宇宙监督猜想](https://github.com/SRestia/strong-cosmic-censorship)**　这道题评为 117.7，属于 6-high。最接近原题的候选仍要对初值加条件。我们还不能从一般真空初值推出这些条件，所以暂时停在这里。独立库列出了前人的结果、GPT 与 Claude 各自的推进、撤回的引理和重启研究所需的新进展。
+> **[强宇宙监督猜想](https://github.com/SRestia/strong-cosmic-censorship)**　117.7 · 6-high · **未解**
+>
+> 目前的候选稿只讨论 Kerr 解附近的一类特殊初值，关键估计仍待核验。我们还推不出一般真空初值下所需的光束、蓝移和传播估计，研究在这里暂停。
+>
+> [进展与撤回](docs/archive.md#强宇宙监督猜想)　·　[难点与续作方向](https://github.com/SRestia/strong-cosmic-censorship)
 
-[全部档案](docs/archive.md)　·　[强宇宙监督](docs/archive.md#强宇宙监督猜想)　·　[部分结论](docs/archive.md#开放猜想上的部分结论)　·　[待外审的替代证明](docs/archive.md#待外审的替代证明)　·　[早期未评级题目](docs/archive.md#早期未评级题目)
+[全部档案](docs/archive.md) · [部分结论](docs/archive.md#开放猜想上的部分结论) · [替代证明](docs/archive.md#待外审的替代证明) · [未评级题](docs/archive.md#早期未评级题目)
 
 ## 最近的复盘
 
-- **[框架到底优化了什么](docs/what-the-framework-optimizes.md)**　O(3) 和 Dyson 的初稿都没被评为完整候选。后来为什么进入终审？
-- **[从开题到公开用了多久](docs/weekly/2026-12-08_12-30.md)**　五篇发布稿到首份候选的中位数是 35 分钟，到首次公开约 7 小时 26 分钟。另列中止和未发布的记录。
-- **[第六层高档题怎样选，怎样试](docs/v3-high.md)**　为什么 12 月 26 日按旧标尺复评 52 道题，只有 28 道留在高档？怎样核对原题和开放性？
+**选题**　[52 道高档题，复评后为何只留 28 道？](docs/v3-high.md)
 
----
+**审稿**　[O(3) 和 Dyson 怎样走到终审？](docs/what-the-framework-optimizes.md)
+
+**用时**　[五篇论文，从开题到公开用了多久？](docs/weekly/2026-12-08_12-30.md#从开题到首次公开)
 
 ## 评分与研究方法详解
 
 ### 为什么换评分标准
 
-只许平移，不许旋转，正四面体最多能填满多少空间？[这道题](docs/results.md#第五层)在我们的题表里换过一次层。
+[正四面体的平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)在我们的题表里换过一次层。最初只有 GPT 的 **102 分**，排在第六层。补上 Claude 的 86 分和 Gemini 的 83 分，平均约 **90 分**，又回到第五层。
 
-**GPT 给了 102 分，Claude 给了 86 分，Gemini 给了 83 分。** 起初只有 GPT 的评分，题目进了第六层。后来三方取平均，约 90 分，又归到第五层。
+如果只挑第六层的题，**能不能入选就取决于选题时收到了几份评分。**
 
-这会影响我们挑哪道题来做。比如只挑第六层的题试一小时，这道题前一次能入选，后一次就会被跳过。取平均能给出一个数，却解释不了最高和最低的估计为什么差了 **19 分**。
+12 月 30 日起，第五、六层改用[评分标尺 v2](docs/scoring-v2.md)。GPT 和 Claude 各自把待评题和同一组名题按难易排序，再用这些名题的固定分数校准估分。这一次，GPT 给了 89.2，Claude 给了 91.1，都把四面体题放在四色定理（90 分）附近。
 
-**从 12 月 30 日起，第五、六层改用[新标尺 v2](docs/scoring-v2.md)。** 我们请 GPT 和 Claude 各自把待评题和同一组名题按难易排序，再结合各自的估分。比如四色定理定在 90，有界素数间隔定在 97。再评四面体题时，GPT 给出 **89.2**，Claude 给出 **91.1**，两边都把它放在四色定理附近。
+<p>
+<picture>
+  <source media="(max-width: 760px)" srcset="docs/rating-gap-mobile.svg">
+  <img width="100%" src="docs/rating-gap.svg" alt="同一批 202 道题，GPT 和 Claude 的平均绝对分差从旧标尺的 4.06 分降至新标尺的 2.97 分。">
+</picture>
+</p>
 
-在同一批 202 道题上，GPT 和 Claude 的旧评分平均相差 **4.06 分**，换尺后缩到 **2.97 分**。两方评得更接近了，仍可能一起判断错。新旧分数不能相减来衡量进展。
+两方的判断更接近了，仍可能一起看错。新旧分数也不能直接相减来衡量研究进展。
 
-以 [O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass) 为例，收藏册取 **114.2**，刚过 114 线。同一道题在旧题库中[另有一张卡](docs/scoring-v2.md#同题多卡)，按新标准评为 **113.2**。两次只差 1 分，恰好落在两档。稿件此前已内部审阅，仍依赖三份未经同行评审的预印本。本次只重评难度，没有重新终审。
+<details>
+<summary><strong>贴线的例子</strong>　O(3) 评了 114.2 还是 113.2？</summary>
 
-[11 道 v2 收藏的分数和链接](docs/scoring-v2.md#收藏册怎样读)　·　[评分办法与局限](docs/scoring-v2.md#怎样复评)　·　[494 张评分卡](catalog/scores-v2.md)　·　[3,933 条新旧对照](catalog/)
+[O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass)在收藏册和旧题库各有一条记录。两次按 v2 评分，恰好落在 114 分界线两侧。分层图采用收藏卡的 **114.2**，用空心圆标出贴线，另一次的 **113.2** 保留在[对照表](docs/scoring-v2.md#同题多卡)。
 
-[↑ 回到分层图](#难度尺子与进度刻度)
+稿件经过项目内部审阅，仍依赖三份未经同行评审的预印本。这次只重评了难度，没有重新终审。
+
+</details>
+
+[收藏分数](docs/scoring-v2.md#收藏册怎样读) · [复评方法](docs/scoring-v2.md#怎样复评) · [494 张评分卡](catalog/scores-v2.md) · [题库](catalog/)
 
 ### 难度和进度怎么分
 
-**难度**评完整原题在解决前有多难。经典黎曼猜想定在 120，超过它的估计经双方直接比较后[另列](docs/scoring-v2.md#刻度与精度)。前人已经做了多少、我们还差几步、最后用了多久，都单独记录。第三、四层沿用旧评。
+**难度**　评完整原题在解决前有多难。经典黎曼猜想定为 120 分。前人做了多少、我们还差几步、实际用了多久，都单独记录。[分档与参照题](docs/scoring-v2.md#刻度与精度)
 
-**进度**看原题的结论证到了哪里。只有附加条件下的结果，就把条件写清楚。尚未验收的候选、局部结果和撤回的推论都单列。22 道收藏中，6 道有完整 Lean 证明，2 道的 Lean 证明带显式前提，14 道未形式化。[查看进度标准](problems/claude-round10/solved-table.md#四进度刻度)
+**进度**　看原题的结论证到了哪里。候选稿、附加条件下的结果和撤回的推论分别记录。[进度标准](problems/claude-round10/solved-table.md#四进度刻度)
+
+**形式化**　22 道收藏中，6 道有完整 Lean 证明，2 道带显式前提，14 道未形式化。[逐题核验](problems/claude-round10/solved-table.md)
 
 [↑ 回到分层图](#难度尺子与进度刻度)　·　[回到证明收藏册](#已完成的证明)
 
 ### 为什么更新框架
 
-**Layer 3–4 · 找到一个构造后，怎么知道没有遗漏？**　早期不少题只要找到一个构造或排除最后一种可能，就能完整回答。我们让几道题同时推进，每道题再交给另一方核查。做 22 阶正交拉丁方时，三套程序都找到了 3,196 条公共横截线。为了确认清单完整，我们专门搜索清单以外的横截线，把搜索拆成 968 个分支，逐一核对[完备性证书](problems/claude-round10/mols22-maxpair/complete/report.md)。
+研究框架决定怎么做题，评分标尺决定怎么分层。两者分别编号，下面的例子沿用开题时的分层。
 
-**Layer 5 · 为什么改成一次主攻一道？**　现成办法往往只够证明一个方向。另一个方向要连续推导几个小时，才看得出思路是否有效。把时间分散给好几道题，很容易每道都推进了一点，最后一道也没答完。
+<details>
+<summary><strong>v1 · Layer 3–4</strong>　拉丁方怎样查漏？</summary>
 
-于是 v2 先从结论往回找，挑出缺口最清楚的一道。[LPW 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive) 中，我们集中研究能否从快速混合推出磁化率有界。这一步用了几个小时，两天后又用在了 [cutoff 猜想](https://github.com/SRestia/peres-cutoff-ising-transitive) 上。
+第三、四层的题往往只差一个构造或一份排除证明，几道题可以并行做。每道题找到构造后，交给另一方专门找遗漏。
 
-**Layer 6 · 为什么又让多道题同时起步？**　读完题面和文献，有时能列出一条漂亮的引理，真正去证才发现它和原题一样难。只要选题理由还成立就一直做下去，其他题可能要等很久。
+做 22 阶正交拉丁方时，三套程序列出了同样的 3,196 条公共横截线。它们也可能漏掉同一条。于是我们专门搜索清单以外的横截线，把搜索拆成 968 个分支，逐一检查排除证书。
 
-我们在[哥德巴赫猜想](https://github.com/SRestia/goldbach-attempt-2026-12)上花了约 30 小时，几条路线最后都卡在同一个估计上。反过来，初筛时看不出突破口的 [Rayleigh 夹持板问题](https://github.com/SRestia/rayleigh-clamped-plate)，借用屈曲问题中的构造后，约半小时就有了全维比较初稿，因 Dai–Sun–Zhang 提交在先，记为独立重新发现。
+[完备性证书](problems/claude-round10/mols22-maxpair/complete/report.md)　·　[v1 流程图](docs/ai-for-math-pipeline.png)
 
-所以 **v3 把第一小时也用来选题**。多道题同时试，独立评阅人检查每份推导跨过了哪个障碍。哪怕还没有完整答案，只要关键一步有了实质进展，就值得用 v2 的办法继续深挖。
+</details>
 
-这里按当时的难度分档回顾。研究框架决定怎样做题，评分标准决定怎样给原题分层，两者分别编号。
+<details>
+<summary><strong>v2 · Layer 5</strong>　　为何专攻一条引理？</summary>
 
-[历版流程图](docs/README.md)　·　[为什么换方法](GOAL.md#为什么换方法)　·　[高档题的试攻与复评](docs/v3-high.md)　·　[分期记录](docs/weekly/README.md)
+现成办法往往只够证明一个方向。另一个方向要连续推导几个小时，才看得出思路是否有效。把时间平分给几道题，可能每道都只证了一半。
 
----
+我们开始从结论倒推，先找出最难的一步。[LPW 问题 4](https://github.com/SRestia/lpw-q4-ising-transitive) 里，这一步是从快速混合推出磁化率有界。集中做了几个小时才拿下的引理，两天后又用在了 [cutoff 猜想](https://github.com/SRestia/peres-cutoff-ising-transitive) 上。
 
-[↑ 回到页面顶部](#ai-for-math-research)　·　[回到研究框架](#研究方法的演变)
+[v2 的研究与审稿记录](docs/ai-for-math-pipeline-v2.md)
+
+</details>
+
+<details>
+<summary><strong>v3 · Layer 6</strong>　　为何又同时试多题？</summary>
+
+我们在[哥德巴赫猜想](https://github.com/SRestia/goldbach-attempt-2026-12)上花了约 30 小时，几条路线最后卡在同一个估计上。[Rayleigh 夹持板问题](https://github.com/SRestia/rayleigh-clamped-plate)初看没有突破口，借用屈曲问题里的构造后，约半小时就有了全维比较初稿。Dai–Sun–Zhang 提交在先，这项结果记为独立重新发现。
+
+只读题面和文献，很难预判哪条路线能走通。于是我们把第一小时也用来选题。几道题各试一小时，再请没写稿的人指出哪一步有了实质进展。值得继续的题，再集中力量攻关键引理。
+
+[v3 试攻规则](docs/v3-anti-layer6.md)　·　[高档题的试攻与复评](docs/v3-high.md)
+
+</details>
+
+[完整沿革](GOAL.md#为什么换方法)　·　[回到研究框架](#研究方法的演变)　·　[↑ 回到页面顶部](#ai-for-math-research)

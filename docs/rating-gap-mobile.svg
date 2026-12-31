@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="146" viewBox="0 0 368 146" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">同一批 202 道题上，GPT 和 Claude 的平均绝对分差</title>
+<desc id="desc">评分标尺 v1 下相差 4.06 分，v2 下相差 2.97 分。两条均从零开始。</desc>
+<style>
+text{font-family:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#152939;font-variant-numeric:tabular-nums;font-size:17px;font-weight:600}
+.panel{fill:#f6f8fb}.base{fill:#dde5ed}.old{fill:#64798c}.new{fill:#00776a}.note{font-size:14px;font-weight:400;fill:#526677}
+@media (prefers-color-scheme:dark){
+text{fill:#eef3fa}.panel{fill:#151c25}.base{fill:#2a3747}.old{fill:#aab9cb}.new{fill:#62d5ba}.note{fill:#aab9cb}
+}
+</style>
+<rect class="panel" width="368" height="146" rx="16"/>
+<text x="24" y="32">GPT 与 Claude 的平均绝对分差</text>
+<text class="note" x="24" y="55">同一批 202 道题 · 按评分标尺比较</text>
+<text x="24" y="90" class="old">v1</text>
+<rect class="base" x="64" y="78" rx="6" width="208" height="12"/>
+<rect class="old" x="64" y="78" rx="6" width="168.90" height="12"/>
+<text x="344" y="90" text-anchor="end" class="old">4.06 分</text>
+<text x="24" y="126" class="new">v2</text>
+<rect class="base" x="64" y="114" rx="6" width="208" height="12"/>
+<rect class="new" x="64" y="114" rx="6" width="123.55" height="12"/>
+<text x="344" y="126" text-anchor="end" class="new">2.97 分</text>
+</svg>
