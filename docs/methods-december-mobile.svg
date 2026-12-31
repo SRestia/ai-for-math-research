@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="368" height="694" viewBox="0 0 368 694" role="img" aria-labelledby="title desc" lang="zh-CN">
 <title id="title">三版研究框架 · 2026 年 12 月</title>
-<desc id="desc">v1 多道题各自推导、独立核查，收录 11 道。v2 选一题，几条路线合攻关键引理，收录 5 道。v3 多题各试一小时，按进展集中研究，收录 7 道。</desc>
+<desc id="desc">v1 多道题各自推导、独立核查，收录 11 道。v2 选一题，几条路线合攻关键引理，收录 5 道。v3 多题各试一小时，按进展集中研究，收录 8 道。</desc>
 <style>
 text{font-family:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#152939;font-variant-numeric:tabular-nums}
 .panel{fill:#f6f8fb}.rule{stroke:#cfd9e1}.meta,.key{fill:#526677;font-size:14px}.key{font-size:15px}
@@ -73,7 +73,7 @@ text{fill:#eef3fa}.panel{fill:#151c25}.rule{stroke:#354251}.meta,.key{fill:#aab9
 <path class="rule" d="M20 54H348"/>
 <text class="version" x="20" y="37" text-anchor="start">v3</text>
 <text class="meta" x="62" y="36" text-anchor="start">12 月 18 日起</text>
-<text class="total" x="348" y="36" text-anchor="end">收录 7 道</text>
+<text class="total" x="348" y="36" text-anchor="end">收录 8 道</text>
 <text class="name" x="184" y="88" text-anchor="middle">先试一小时，再选主攻题</text>
 <g transform="translate(38 0)">
 <text class="key" x="52" y="202" text-anchor="middle">多题试做</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="444" height="2000" viewBox="0 0 444 2000" role="img" aria-labelledby="title desc" lang="zh-CN">
-<title id="title">第三至第六层的 23 道题</title>
-<desc id="desc">第六、五层用 v2，空心点表示贴线。第四、三层保留 v1 原分。渐近平坦真空极大切片长期存在猜想的反例（Pure） · 115.3 · 6-high，贴线。二维格点 O(3) 精确质量渐近 · 114.2 · 6-high，贴线。光滑真空初值产生的裸奇点（Pure） · 110.1 · 6-medium。蜂窝格自避游走端距指数 · 109.3 · 6-medium，贴线。稀薄玻色气体凝聚 B13 · 107.1 · 6-low，贴线。三维 Heisenberg 铁磁体磁化的 Dyson T⁴ 项 · 105.5 · 6-low。三维拟正则映射锐可积指数 · 103.8 · 6-low。Pólya–Szegő 屈曲 · 94.8 · 5-high，贴线。Levin–Luczak–Peres 猜想 1（Pure） · 92.1 · 5-medium，贴线。四面体最密平移堆积 · 90.2 · 5-medium。Rayleigh 夹持板 · 89.2 · 5-medium，贴线。LPW §26.1 问题 4（Pure） · 87.7 · 5-low，贴线。Ball 最大 9-弧 · 76 · 4-high。Kourovka 17.78 · 72 · 4-medium。Kourovka 11.63 · 66 · 4-low。Kourovka 9.71 · 66 · 4-low。22 阶极大正交拉丁方对 · 64 · 4-low。孙智伟 4.8(i) · 错排积和 · 60 · 3-high。Chen–Lin 6.2 · 路径翻转 · 58 · 3-high。Kourovka 8.23 · 58 · 3-high。Kourovka 18.105 · 55 · 3-high。孙智伟 5.1 · Jacobi 行列式 · 55 · 3-high。Elizalde 6.2 · Dyck 路径 · 52 · 3-medium。</desc>
+<title id="title">第三至第六层的 24 道题</title>
+<desc id="desc">第六、五层用 v2，空心点表示贴线。第四、三层保留 v1 原分。渐近平坦真空极大切片长期存在猜想的反例（Pure） · 115.3 · 6-high，贴线。紧致真空宇宙的 CMC 叶状化猜想的光滑反例（Pure） · 114.3 · 6-high，贴线。二维格点 O(3) 精确质量渐近 · 114.2 · 6-high，贴线。光滑真空初值产生的裸奇点（Pure） · 110.1 · 6-medium。蜂窝格自避游走端距指数 · 109.3 · 6-medium，贴线。稀薄玻色气体凝聚 B13 · 107.1 · 6-low，贴线。三维 Heisenberg 铁磁体磁化的 Dyson T⁴ 项 · 105.5 · 6-low。三维拟正则映射锐可积指数 · 103.8 · 6-low。Pólya–Szegő 屈曲 · 94.8 · 5-high，贴线。Levin–Luczak–Peres 猜想 1（Pure） · 92.1 · 5-medium，贴线。四面体最密平移堆积 · 90.2 · 5-medium。Rayleigh 夹持板 · 89.2 · 5-medium，贴线。LPW §26.1 问题 4（Pure） · 87.7 · 5-low，贴线。Ball 最大 9-弧 · 76 · 4-high。Kourovka 17.78 · 72 · 4-medium。Kourovka 11.63 · 66 · 4-low。Kourovka 9.71 · 66 · 4-low。22 阶极大正交拉丁方对 · 64 · 4-low。孙智伟 4.8(i) · 错排积和 · 60 · 3-high。Chen–Lin 6.2 · 路径翻转 · 58 · 3-high。Kourovka 8.23 · 58 · 3-high。Kourovka 18.105 · 55 · 3-high。孙智伟 5.1 · Jacobi 行列式 · 55 · 3-high。Elizalde 6.2 · Dyck 路径 · 52 · 3-medium。</desc>
 <style>
 text{font-family:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#152939;font-variant-numeric:tabular-nums}
 .page{fill:#f6f8fb}.axis{stroke:#b4c4cf}.tick{stroke:#778f9e}.reference,.count,.value{fill:#526677}
@@ -18,7 +18,7 @@ text{fill:#eef3fa}.page{fill:#151c25}.axis{stroke:#455363}.tick{stroke:#8293a8}
 <g class="six" transform="translate(0 0)">
 <rect class="page" width="444" height="488" rx="16"/>
 <text class="layer" x="22" y="38.00" text-anchor="start">Layer 6</text>
-<text class="count" x="421" y="37.00" text-anchor="end">v2 · 收藏 7 道 · 4 道贴线</text>
+<text class="count" x="421" y="37.00" text-anchor="end">v2 · 收藏 8 道 · 5 道贴线</text>
 <path class="axis" d="M22 55.00 L422 55.00" fill="none"/>
 <rect class="band" x="154" y="158.84" width="16" height="80.84" rx="8"/>
 <path class="border" d="M162 199.26 L421 199.26" fill="none"/>
@@ -40,13 +40,21 @@ text{fill:#eef3fa}.page{fill:#151c25}.axis{stroke:#455363}.tick{stroke:#8293a8}
 <text class="reference" x="22" y="276.89" text-anchor="start">费马、庞加莱 111</text>
 <text class="tier" x="22" y="385.26" text-anchor="start">6-low</text>
 <text class="reference" x="22" y="408.26" text-anchor="start">Mordell 猜想 104</text>
-<path class="tick" d="M162 172.99 L179 155.20" fill="none"/>
+<path class="tick" d="M162 172.99 L179 129.50" fill="none"/>
 <g>
 <title>渐近平坦真空极大切片长期存在猜想的反例（Pure） · 115.3 · 6-high，贴线</title>
 <circle class="mark" cx="162" cy="172.99" r="5.1"/>
 <circle class="page" cx="162" cy="172.99" r="2.5"/>
-<text class="problem" x="188" y="160.70" text-anchor="start">极大切片反例<tspan class="accent" font-size="14" font-weight="650">（Pure）</tspan></text>
-<text class="number" x="418" y="160.70" text-anchor="end">115.3</text>
+<text class="problem" x="188" y="134.70" text-anchor="start">极大切片反例<tspan class="accent" font-size="14" font-weight="650">（Pure）</tspan></text>
+<text class="number" x="418" y="134.70" text-anchor="end">115.3</text>
+</g>
+<path class="tick" d="M162 193.20 L179 156.50" fill="none"/>
+<g>
+<title>紧致真空宇宙的 CMC 叶状化猜想的光滑反例（Pure） · 114.3 · 6-high，贴线</title>
+<circle class="mark" cx="162" cy="193.20" r="5.1"/>
+<circle class="page" cx="162" cy="193.20" r="2.5"/>
+<text class="problem" x="188" y="161.70" text-anchor="start">CMC 叶状化反例<tspan class="accent" font-size="14" font-weight="650">（Pure）</tspan></text>
+<text class="number" x="418" y="161.70" text-anchor="end">114.3</text>
 </g>
 <path class="tick" d="M162 195.22 L179 183.26" fill="none"/>
 <g>

@@ -2,13 +2,13 @@
 
 [返回收藏册](../README.md) · [第六层](#第六层) · [第五层](#第五层) · [第四层](#第四层) · [第三层](#第三层) · [逐题形式化情况](../problems/claude-round10/solved-table.md)
 
-截至 2026 年 12 月 31 日，共 **23 道**。每道题只计一次，包含独立重新发现。100% 表示项目内部验收通过。外部评审、优先权、预印本依赖和 Lean 覆盖范围逐题列出。
+截至 2026 年 12 月 31 日，共 **24 道**。每道题只计一次，包含独立重新发现。100% 表示项目内部验收通过。外部评审、优先权、预印本依赖和 Lean 覆盖范围逐题列出。
 
 **Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
 
-**按题名找证明**　[第五、六层的 12 道题](../README.md#难度尺子与进度刻度)用[新标尺 v2](scoring-v2.md)，第三、四层的 11 道沿用 v1。题目下的数字表示难度。论文版号与评分版本各自独立。
+**按题名找证明**　[第五、六层的 13 道题](../README.md#难度尺子与进度刻度)用[新标尺 v2](scoring-v2.md)，第三、四层的 11 道沿用 v1。题目下的数字表示难度。论文版号与评分版本各自独立。
 
-**按日期查进展**　12 月 31 日，[光滑真空裸奇点](https://doi.org/10.5281/zenodo.25821021)和[极大切片反例](https://github.com/SRestia/maximal-slicing-counterexample)首次公开。12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
+**按日期查进展**　12 月 31 日，[光滑真空裸奇点](https://doi.org/10.5281/zenodo.25821021)、[极大切片反例](https://doi.org/10.5281/zenodo.25822113)和 [CMC 叶状化反例](https://github.com/SRestia/cmc-foliation-counterexample)首次公开。12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
 
 ## 第六层
 
@@ -40,7 +40,19 @@
 
 证明以[光滑真空裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)为前提，那篇论文若有错，这里随之失效。GPT 先给出极大时间上界与参考极大图的条件归约，Claude 提出扫掠论证、接好 Schwarzschild 外端并整稿，GPT 分段审稿。此前用有限可微初值和弱衰减初值得到的否定结果没有收录。
 
-[论文](https://github.com/SRestia/maximal-slicing-counterexample/blob/main/paper/maximal-slicing-counterexample.pdf) · [核验](https://github.com/SRestia/maximal-slicing-counterexample/blob/main/verification/README.md)
+[论文](https://github.com/SRestia/maximal-slicing-counterexample/blob/main/paper/maximal-slicing-counterexample.pdf) · [核验](https://github.com/SRestia/maximal-slicing-counterexample/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25822113)
+
+### [紧致真空宇宙的 CMC 叶状化猜想的光滑反例](https://github.com/SRestia/cmc-foliation-counterexample)（Pure）
+
+[v2 · S24](scoring-v2.md#收藏册怎样读)　**114.3** · 6-high（贴 114 线）　·　100%，依赖未评审预印本，未同行评审，无 Lean
+
+[Rendall 1996](https://arxiv.org/abs/gr-qc/9606049) 猜想 1 和 [Andersson](https://arxiv.org/abs/gr-qc/9911032) 猜想 3：紧三维流形上平均曲率为常数的真空初值，其最大整体双曲发展有一族紧的常平均曲率叶，流形容许正标量曲率时，叶的平均曲率取遍全体实数。论文在 ℝP³#ℝP³ 上给出光滑、平均曲率为零的真空初值，其发展里没有平均曲率处处低于某个负数的紧类空超曲面，所以取不遍。推论 1.2 又证明这个时空没有能覆盖全体的紧 CMC 叶状化，否定 Rendall 猜想 2 中 Yamabe 正型的部分。它和主定理共用一套论证，合计一道题。
+
+只给出一种拓扑上的特殊初值，不涉及通有初值，也不涉及另外两种 Yamabe 型。Rendall 在原文中已提到真空裸奇点可能破坏该猜想。30 日得到的低正则反例没有收录，这里的初值是光滑的。
+
+证明以[极大切片反例](https://github.com/SRestia/maximal-slicing-counterexample)和[光滑真空裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)为前提，任一篇有错，这里的证明随之失效。GPT 写出保持紧部不变的封闭化定理，并指出论证对猜想 2 也有用，Claude 设计证明并整稿，GPT 另开窗口审全文。
+
+[论文](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/paper/cmc-foliation-counterexample.pdf) · [核验](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/verification/README.md)
 
 ### [光滑真空初值产生的裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)（Pure）
 
