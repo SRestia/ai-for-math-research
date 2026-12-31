@@ -1,12 +1,12 @@
 # 已完成题目总表与难度尺子
 
-截至 2026 年 12 月 30 日，[收藏册](../../README.md)收录 21 道有评分、通过项目验收的题目。前 11 道于 12 月 6 日前后完成，第 12–21 行为此后补入的第五、六层结果。项目 100% 指内部验收通过。外部同行评审、形式化覆盖和优先权各自单列。
+截至 2026 年 12 月 31 日，[收藏册](../../README.md)收录 22 道有评分、通过项目验收的题目。前 11 道于 12 月 6 日前后完成，第 12–22 行为此后补入的第五、六层结果。项目 100% 指内部验收通过。外部同行评审、形式化覆盖和优先权各自单列。
 
 ## 一、已完成（项目 100%）
 
 **Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
 
-第 12–21 行对应收藏卡 S12–S21，按 2026 年 12 月 30 日的[标尺 v2](../../docs/scoring-v2.md)重评，贴线题的分数写在相邻两档之间，下一行注明正式归档。括号内保留旧标尺 v1 的分。第 1–11 行仍是 v1 分。两套分数不能直接比较。
+第 12–22 行对应收藏卡 S12–S22，采用[标尺 v2](../../docs/scoring-v2.md)。贴线题的分数写在相邻两档之间，下一行注明正式归档。有 v1 旧分的题保留旧分。第 1–11 行仍用 v1，两套分数不能直接比较。
 
 | # | 题 | 领域 | 难度 | 结论 | Lean | 对外状态 |
 |---|---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | 19 | [三维拟正则映射](https://github.com/SRestia/quasiregular-sharp-integrability-3d)：锐高阶可积指数 | 几何函数论 / 偏微分方程 | **103.8** · 6-low（v1：105） | f∈W^{1,3}_loc 且外伸缩不超过 K 时，对每个 p<3K/(K−1) 有 f∈W^{1,p}_loc，指数最优。方法承自 arXiv:2609.28311 | 没有 | [GitHub](https://github.com/SRestia/quasiregular-sharp-integrability-3d) · [Zenodo](https://doi.org/10.5281/zenodo.25665910) |
 | 20 | [四面体与立方八面体的最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing) | 离散几何 | **90.2** · 5-medium（v1：90） | 任意平移堆积的最大密度为 18/49 与 45/49。420 个有理系数的证书，两个精确整数程序验证 | 没有 | [GitHub](https://github.com/SRestia/translative-tetrahedron-packing) · [Zenodo](https://doi.org/10.5281/zenodo.25513164) |
 | 21 | [三维稀薄玻色气体](https://github.com/SRestia/bose-condensation-singular-potentials)：固定密度基态凝聚（B13） | 数学物理 | 6-low ─ **107.1** ─ 6-medium<br>贴线，归 6-low（v1：109.3） | 对全部非负径向有限程势（含不可积奇异势、硬核加尾），稀薄时凝聚比有正下界。方法承自 OpenAI 两份未经同行评审的预印本，各步重证 | 没有 | [GitHub](https://github.com/SRestia/bose-condensation-singular-potentials) · [Zenodo](https://doi.org/10.5281/zenodo.25665909) |
+| 22 | [光滑真空初值产生的裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)（Pure） | 数学相对论 | **110.1** · 6-medium | 构造光滑、完备、强渐近平坦的真空初值，使最大整体双曲发展的未来零无穷不完备 | 没有 | [GitHub](https://github.com/SRestia/smooth-vacuum-naked-singularity) · [Zenodo](https://doi.org/10.5281/zenodo.25821021) |
 
 [按分界线查看贴线题](../../README.md#难度尺子与进度刻度) · [同题多卡](../../docs/scoring-v2.md#同题多卡)
 

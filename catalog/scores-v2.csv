@@ -359,6 +359,7 @@ AT-PHYSICS-007,三维稀薄玻色气体固定密度热力学极限中的基态�
 Q0505,圆周上不可积非线性 Schrödinger 方程的 Gibbs 测度是否遍历,v3.2,v2,110.2,6-medium,false,false,109.8,110.6,
 OP56-118,无穷排斥 Hubbard 模型在有限空穴密度下是否铁磁,旧题库,v2,110.1,6-medium,false,false,107.6,112.6,OP56-118
 CB-08,六状态忙海狸的最大停机步数,旧题库,v2,110.1,6-medium,false,false,116.6,103.5,CB-08
+S22,光滑真空初值产生的裸奇点,收藏册,v2,110.1,6-medium,false,false,109.2,111.0,
 OP56-047,PD₃ 群是否都是闭非球面三维流形的基本群,旧题库,v2,110.0,6-medium,true,false,108.5,111.4,OP56-047
 OP56-068,由牛顿粒子系统弱耦合极限严格推导非线性 Landau 方程,旧题库,v2,110.0,6-medium,true,false,108.7,111.3,OP56-068
 Q0214,黎曼 ζ 函数的比值猜想（ratios conjecture; autocorrelation of ratios of zeta-functions）,v3.2,v2,110.0,6-medium,true,false,117.6,102.4,

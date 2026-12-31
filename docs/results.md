@@ -2,13 +2,13 @@
 
 [返回收藏册](../README.md) · [第六层](#第六层) · [第五层](#第五层) · [第四层](#第四层) · [第三层](#第三层) · [逐题形式化情况](../problems/claude-round10/solved-table.md)
 
-截至 2026 年 12 月 30 日，共 **21 道**。每道题只计一次，包含独立重新发现。100% 表示项目内部验收通过。外部评审、优先权、预印本依赖和 Lean 覆盖范围逐题列出。
+截至 2026 年 12 月 31 日，共 **22 道**。每道题只计一次，包含独立重新发现。100% 表示项目内部验收通过。外部评审、优先权、预印本依赖和 Lean 覆盖范围逐题列出。
 
 **Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
 
-**按题名找证明**　[第五、六层的 10 道题](../README.md#难度尺子与进度刻度)用[新标尺 v2](scoring-v2.md)，第三、四层的 11 道沿用 v1。题目下的数字表示难度。论文版号与评分版本各自独立。
+**按题名找证明**　[第五、六层的 11 道题](../README.md#难度尺子与进度刻度)用[新标尺 v2](scoring-v2.md)，第三、四层的 11 道沿用 v1。题目下的数字表示难度。论文版号与评分版本各自独立。
 
-**按日期查进展**　12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
+**按日期查进展**　12 月 31 日，[光滑真空裸奇点](https://doi.org/10.5281/zenodo.25821021)首次公开。12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
 
 ## 第六层
 
@@ -29,6 +29,16 @@
 发布前 Claude、Astra、Neon 三家背靠背查新，均未见在先工作。v1.1 补齐了 11 份附录的英译，正文与附录均为英文。
 
 [论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文稿（Markdown）](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main.md) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665905) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
+
+### [光滑真空初值产生的裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)（Pure）
+
+[v2 · S22](scoring-v2.md#收藏册怎样读)　**110.1** · 6-medium　·　100%，未同行评审，无 Lean
+
+[Shlapentokh-Rothman 综述](https://doi.org/10.5802/crmeca.284) §4.5 问题 (2) 的光滑情形。论文给出 ℝ³ 上光滑、完备、单端、强渐近平坦的真空初值。其最大整体双曲发展中，沿同一条完整出射母线向无穷远移动发射点，按平行搬运的横向零方向发出的光线，其最大未来仿射长度一致有界。按定义 1.2，未来零无穷不完备。单个例子不判定弱宇宙监督的泛性命题。
+
+[Wen 的预印本](https://doi.org/10.5281/zenodo.25726432) 讨论在固定邻域内用一列真空解逼近无质量 Einstein–Vlasov 度规。本项目用稀疏波束构造一个跨无穷多个尺度的真空解，再得到光滑初值。GPT 首审指出传播估计与波束分组两处缺口，另有两处局部错误。Claude 修订后，两方复核，GPT 六份分段复审均判小修后通过。原文和核验记录列出仍值得独立检查的估计。
+
+[论文](https://github.com/SRestia/smooth-vacuum-naked-singularity/blob/main/paper/smooth-vacuum-naked-singularity.pdf) · [核验](https://github.com/SRestia/smooth-vacuum-naked-singularity/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25821021) · [中文稿](https://github.com/SRestia/smooth-vacuum-naked-singularity/tree/main/manuscript/zh)
 
 ### [蜂窝格自避游走端距 · 全部长度的 3/4 指数](https://github.com/SRestia/honeycomb-endpoint)
 

@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="2000" viewBox="0 0 444 2000" role="img" aria-labelledby="title desc" lang="zh-CN">
+<title id="title">第三至第六层的 22 道题</title>
+<desc id="desc">第六、五层用 v2，空心点表示贴线。第四、三层保留 v1 原分。二维格点 O(3) 精确质量渐近 · 114.2 · 6-high，贴线。光滑真空初值产生的裸奇点（Pure） · 110.1 · 6-medium。蜂窝格自避游走端距指数 · 109.3 · 6-medium，贴线。稀薄玻色气体凝聚 B13 · 107.1 · 6-low，贴线。三维 Heisenberg 铁磁体磁化的 Dyson T⁴ 项 · 105.5 · 6-low。三维拟正则映射锐可积指数 · 103.8 · 6-low。Pólya–Szegő 屈曲 · 94.8 · 5-high，贴线。Levin–Luczak–Peres 猜想 1（Pure） · 92.1 · 5-medium，贴线。四面体最密平移堆积 · 90.2 · 5-medium。Rayleigh 夹持板 · 89.2 · 5-medium，贴线。LPW §26.1 问题 4（Pure） · 87.7 · 5-low，贴线。Ball 最大 9-弧 · 76 · 4-high。Kourovka 17.78 · 72 · 4-medium。Kourovka 11.63 · 66 · 4-low。Kourovka 9.71 · 66 · 4-low。22 阶极大正交拉丁方对 · 64 · 4-low。孙智伟 4.8(i) · 错排积和 · 60 · 3-high。Chen–Lin 6.2 · 路径翻转 · 58 · 3-high。Kourovka 8.23 · 58 · 3-high。Kourovka 18.105 · 55 · 3-high。孙智伟 5.1 · Jacobi 行列式 · 55 · 3-high。Elizalde 6.2 · Dyck 路径 · 52 · 3-medium。</desc>
+<style>
+text{font-family:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#152939;font-variant-numeric:tabular-nums}
+.page{fill:#f6f8fb}.axis{stroke:#b4c4cf}.tick{stroke:#778f9e}.reference,.count,.value{fill:#526677}
+.six{color:#006d63}.five{color:#4954ae}.four{color:#955109}.three{color:#1767a3}
+.band{fill:currentColor;opacity:.115}.border{stroke:currentColor;stroke-opacity:.53;stroke-dasharray:3 4}
+.mark,.number,.layer,.accent{fill:currentColor}
+.layer{font-size:24px;font-weight:700}.count{font-size:14px}
+.value{font-size:14px;font-weight:600}.tier{font-size:17px;font-weight:650}
+.reference{font-size:13px}.problem{font-size:16px;font-weight:500}.number{font-size:17px;font-weight:650}
+@media (prefers-color-scheme:dark){
+text{fill:#eef3fa}.page{fill:#151c25}.axis{stroke:#455363}.tick{stroke:#8293a8}
+.reference,.count,.value{fill:#aab9cb}.six{color:#62d5ba}.five{color:#b2b8ff}.four{color:#ffc27e}.three{color:#87c9ff}
+.band{opacity:.13}.border{stroke-opacity:.52}}
+</style>
+<g class="six" transform="translate(0 0)">
+<rect class="page" width="444" height="488" rx="16"/>
+<text class="layer" x="22" y="38.00" text-anchor="start">Layer 6</text>
+<text class="count" x="421" y="37.00" text-anchor="end">v2 · 收藏 6 道 · 3 道贴线</text>
+<path class="axis" d="M22 55.00 L422 55.00" fill="none"/>
+<rect class="band" x="154" y="158.84" width="16" height="80.84" rx="8"/>
+<path class="border" d="M162 199.26 L421 199.26" fill="none"/>
+<rect class="band" x="154" y="280.11" width="16" height="80.84" rx="8"/>
+<path class="border" d="M162 320.53 L421 320.53" fill="none"/>
+<path class="axis" d="M162 78.00 L162 462.00" fill="none"/>
+<path class="tick" d="M157 78.00 L167 78.00" fill="none"/>
+<text class="value" x="147" y="82.75" text-anchor="end">120</text>
+<path class="tick" d="M157 199.26 L167 199.26" fill="none"/>
+<text class="value" x="147" y="204.01" text-anchor="end">114</text>
+<path class="tick" d="M157 320.53 L167 320.53" fill="none"/>
+<text class="value" x="147" y="325.28" text-anchor="end">108</text>
+<path class="tick" d="M157 462.00 L167 462.00" fill="none"/>
+<text class="value" x="147" y="466.75" text-anchor="end">101</text>
+<text class="tier" x="22" y="121.63" text-anchor="start">6-high</text>
+<text class="reference" x="22" y="144.63" text-anchor="start">黎曼猜想 120</text>
+<text class="reference" x="22" y="164.63" text-anchor="start">Navier–Stokes 114</text>
+<text class="tier" x="22" y="253.89" text-anchor="start">6-medium</text>
+<text class="reference" x="22" y="276.89" text-anchor="start">费马、庞加莱 111</text>
+<text class="tier" x="22" y="385.26" text-anchor="start">6-low</text>
+<text class="reference" x="22" y="408.26" text-anchor="start">Mordell 猜想 104</text>
+<path class="tick" d="M162 195.22 L179 183.26" fill="none"/>
+<g>
+<title>二维格点 O(3) 精确质量渐近 · 114.2 · 6-high，贴线</title>
+<circle class="mark" cx="162" cy="195.22" r="5.1"/>
+<circle class="page" cx="162" cy="195.22" r="2.5"/>
+<text class="problem" x="188" y="188.76" text-anchor="start">O(3) 精确质量渐近</text>
+<text class="number" x="418" y="188.76" text-anchor="end">114.2</text>
+</g>
+<path class="tick" d="M162 278.08 L179 267.00" fill="none"/>
+<g>
+<title>光滑真空初值产生的裸奇点（Pure） · 110.1 · 6-medium</title>
+<circle class="mark" cx="162" cy="278.08" r="5.1"/>
+<text class="problem" x="188" y="272.50" text-anchor="start">光滑真空裸奇点<tspan class="accent" font-size="14" font-weight="650">（Pure）</tspan></text>
+<text class="number" x="418" y="272.50" text-anchor="end">110.1</text>
+</g>
+<g>
+<title>蜂窝格自避游走端距指数 · 109.3 · 6-medium，贴线</title>
+<circle class="mark" cx="162" cy="294.25" r="5.1"/>
+<circle class="page" cx="162" cy="294.25" r="2.5"/>
+<text class="problem" x="188" y="299.75" text-anchor="start">蜂窝格端距指数</text>
+<text class="number" x="418" y="299.75" text-anchor="end">109.3</text>
+</g>
+<g>
+<title>稀薄玻色气体凝聚 B13 · 107.1 · 6-low，贴线</title>
+<circle class="mark" cx="162" cy="338.72" r="5.1"/>
+<circle class="page" cx="162" cy="338.72" r="2.5"/>
+<text class="problem" x="188" y="344.22" text-anchor="start">玻色气体凝聚 B13</text>
+<text class="number" x="418" y="344.22" text-anchor="end">107.1</text>
+</g>
+<g>
+<title>三维 Heisenberg 铁磁体磁化的 Dyson T⁴ 项 · 105.5 · 6-low</title>
+<circle class="mark" cx="162" cy="371.05" r="5.1"/>
+<text class="problem" x="188" y="376.55" text-anchor="start">Dyson 磁化 T⁴ 项</text>
+<text class="number" x="418" y="376.55" text-anchor="end">105.5</text>
+</g>
+<g>
+<title>三维拟正则映射锐可积指数 · 103.8 · 6-low</title>
+<circle class="mark" cx="162" cy="405.41" r="5.1"/>
+<text class="problem" x="188" y="410.91" text-anchor="start">三维拟正则映射</text>
+<text class="number" x="418" y="410.91" text-anchor="end">103.8</text>
+</g>
+</g>
+<g class="five" transform="translate(0 504)">
+<rect class="page" width="444" height="488" rx="16"/>
+<text class="layer" x="22" y="38.00" text-anchor="start">Layer 5</text>
+<text class="count" x="421" y="37.00" text-anchor="end">v2 · 收藏 5 道 · 4 道贴线</text>
+<path class="axis" d="M22 55.00 L422 55.00" fill="none"/>
+<rect class="band" x="154" y="174.00" width="16" height="76.80" rx="8"/>
+<path class="border" d="M162 212.40 L421 212.40" fill="none"/>
+<rect class="band" x="154" y="289.20" width="16" height="76.80" rx="8"/>
+<path class="border" d="M162 327.60 L421 327.60" fill="none"/>
+<path class="axis" d="M162 78.00 L162 462.00" fill="none"/>
+<path class="tick" d="M157 78.00 L167 78.00" fill="none"/>
+<text class="value" x="147" y="82.75" text-anchor="end">101</text>
+<path class="tick" d="M157 212.40 L167 212.40" fill="none"/>
+<text class="value" x="147" y="217.15" text-anchor="end">94</text>
+<path class="tick" d="M157 327.60 L167 327.60" fill="none"/>
+<text class="value" x="147" y="332.35" text-anchor="end">88</text>
+<path class="tick" d="M157 462.00 L167 462.00" fill="none"/>
+<text class="value" x="147" y="466.75" text-anchor="end">81</text>
+<text class="tier" x="22" y="139.20" text-anchor="start">5-high</text>
+<text class="reference" x="22" y="162.20" text-anchor="start">有界素数间隔 97</text>
+<text class="tier" x="22" y="264.00" text-anchor="start">5-medium</text>
+<text class="reference" x="22" y="287.00" text-anchor="start">四色定理 90</text>
+<text class="tier" x="22" y="388.80" text-anchor="start">5-low</text>
+<text class="reference" x="22" y="411.80" text-anchor="start">Ringel 猜想 85</text>
+<path class="tick" d="M162 197.04 L179 191.04" fill="none"/>
+<g>
+<title>Pólya–Szegő 屈曲 · 94.8 · 5-high，贴线</title>
+<circle class="mark" cx="162" cy="197.04" r="5.1"/>
+<circle class="page" cx="162" cy="197.04" r="2.5"/>
+<text class="problem" x="188" y="196.54" text-anchor="start">Pólya–Szegő 屈曲</text>
+<text class="number" x="418" y="196.54" text-anchor="end">94.8</text>
+</g>
+<path class="tick" d="M162 248.88 L179 239.88" fill="none"/>
+<g>
+<title>Levin–Luczak–Peres 猜想 1（Pure） · 92.1 · 5-medium，贴线</title>
+<circle class="mark" cx="162" cy="248.88" r="5.1"/>
+<circle class="page" cx="162" cy="248.88" r="2.5"/>
+<text class="problem" x="188" y="245.38" text-anchor="start">Ising 的 cutoff<tspan class="accent" font-size="14" font-weight="650">（Pure）</tspan></text>
+<text class="number" x="418" y="245.38" text-anchor="end">92.1</text>
+</g>
+<path class="tick" d="M162 285.36 L179 273.36" fill="none"/>
+<g>
+<title>四面体最密平移堆积 · 90.2 · 5-medium</title>
+<circle class="mark" cx="162" cy="285.36" r="5.1"/>
+<text class="problem" x="188" y="278.86" text-anchor="start">四面体平移堆积</text>
+<text class="number" x="418" y="278.86" text-anchor="end">90.2</text>
+</g>
+<path class="tick" d="M162 304.56 L179 305.56" fill="none"/>
+<g>
+<title>Rayleigh 夹持板 · 89.2 · 5-medium，贴线</title>
+<circle class="mark" cx="162" cy="304.56" r="5.1"/>
+<circle class="page" cx="162" cy="304.56" r="2.5"/>
+<text class="problem" x="188" y="311.06" text-anchor="start">Rayleigh 夹持板</text>
+<text class="number" x="418" y="311.06" text-anchor="end">89.2</text>
+</g>
+<path class="tick" d="M162 333.36 L179 347.36" fill="none"/>
+<g>
+<title>LPW §26.1 问题 4（Pure） · 87.7 · 5-low，贴线</title>
+<circle class="mark" cx="162" cy="333.36" r="5.1"/>
+<circle class="page" cx="162" cy="333.36" r="2.5"/>
+<text class="problem" x="188" y="352.86" text-anchor="start">LPW 混合问题<tspan class="accent" font-size="14" font-weight="650">（Pure）</tspan></text>
+<text class="number" x="418" y="352.86" text-anchor="end">87.7</text>
+</g>
+</g>
+<g class="four" transform="translate(0 1008)">
+<rect class="page" width="444" height="488" rx="16"/>
+<text class="layer" x="22" y="38.00" text-anchor="start">Layer 4</text>
+<text class="count" x="421" y="37.00" text-anchor="end">v1 · 收藏 5 道</text>
+<path class="axis" d="M22 55.00 L422 55.00" fill="none"/>
+<path class="axis" d="M162 78.00 L162 462.00" fill="none"/>
+<path class="tick" d="M157 78.00 L167 78.00" fill="none"/>
+<text class="value" x="147" y="82.75" text-anchor="end">81</text>
+<path class="border" d="M162 212.40 L421 212.40" fill="none"/>
+<path class="tick" d="M157 212.40 L167 212.40" fill="none"/>
+<text class="value" x="147" y="217.15" text-anchor="end">74</text>
+<path class="border" d="M162 327.60 L421 327.60" fill="none"/>
+<path class="tick" d="M157 327.60 L167 327.60" fill="none"/>
+<text class="value" x="147" y="332.35" text-anchor="end">68</text>
+<path class="tick" d="M157 462.00 L167 462.00" fill="none"/>
+<text class="value" x="147" y="466.75" text-anchor="end">61</text>
+<text class="tier" x="22" y="139.20" text-anchor="start">4-high</text>
+<text class="reference" x="22" y="162.20" text-anchor="start">10 阶射影平面</text>
+<text class="tier" x="22" y="264.00" text-anchor="start">4-medium</text>
+<text class="reference" x="22" y="287.00" text-anchor="start">Ramsey R(4,5)</text>
+<text class="tier" x="22" y="388.80" text-anchor="start">4-low</text>
+<text class="reference" x="22" y="411.80" text-anchor="start">36 军官问题</text>
+<circle class="mark" cx="162" cy="174.00" r="5.1"/>
+<g>
+<title>Ball 最大 9-弧 · 76 · 4-high</title>
+<text class="problem" x="188" y="179.50" text-anchor="start">Ball 最大 9-弧</text>
+<text class="number" x="418" y="179.50" text-anchor="end">76</text>
+</g>
+<circle class="mark" cx="162" cy="250.80" r="5.1"/>
+<g>
+<title>Kourovka 17.78 · 72 · 4-medium</title>
+<text class="problem" x="188" y="256.30" text-anchor="start">Kourovka 17.78</text>
+<text class="number" x="418" y="256.30" text-anchor="end">72</text>
+</g>
+<path class="tick" d="M162 366.00 L179 349.50" fill="none"/>
+<path class="tick" d="M162 366.00 L179 378.50" fill="none"/>
+<circle class="mark" cx="162" cy="366.00" r="5.1"/>
+<g>
+<title>Kourovka 11.63 · 66 · 4-low</title>
+<text class="problem" x="188" y="355.00" text-anchor="start">Kourovka 11.63</text>
+<text class="number" x="418" y="355.00" text-anchor="end">66</text>
+</g>
+<g>
+<title>Kourovka 9.71 · 66 · 4-low</title>
+<text class="problem" x="188" y="384.00" text-anchor="start">Kourovka 9.71</text>
+<text class="number" x="418" y="384.00" text-anchor="end">66</text>
+</g>
+<path class="tick" d="M162 404.40 L179 407.50" fill="none"/>
+<circle class="mark" cx="162" cy="404.40" r="5.1"/>
+<g>
+<title>22 阶极大正交拉丁方对 · 64 · 4-low</title>
+<text class="problem" x="188" y="413.00" text-anchor="start">22 阶极大正交拉丁方对</text>
+<text class="number" x="418" y="413.00" text-anchor="end">64</text>
+</g>
+</g>
+<g class="three" transform="translate(0 1512)">
+<rect class="page" width="444" height="488" rx="16"/>
+<text class="layer" x="22" y="38.00" text-anchor="start">Layer 3</text>
+<text class="count" x="421" y="37.00" text-anchor="end">v1 · 收藏 6 道</text>
+<path class="axis" d="M22 55.00 L422 55.00" fill="none"/>
+<path class="axis" d="M162 78.00 L162 462.00" fill="none"/>
+<path class="tick" d="M157 78.00 L167 78.00" fill="none"/>
+<text class="value" x="147" y="82.75" text-anchor="end">61</text>
+<path class="border" d="M162 212.40 L421 212.40" fill="none"/>
+<path class="tick" d="M157 212.40 L167 212.40" fill="none"/>
+<text class="value" x="147" y="217.15" text-anchor="end">54</text>
+<path class="border" d="M162 327.60 L421 327.60" fill="none"/>
+<path class="tick" d="M157 327.60 L167 327.60" fill="none"/>
+<text class="value" x="147" y="332.35" text-anchor="end">48</text>
+<path class="tick" d="M157 462.00 L167 462.00" fill="none"/>
+<text class="value" x="147" y="466.75" text-anchor="end">41</text>
+<text class="tier" x="22" y="139.20" text-anchor="start">3-high</text>
+<text class="reference" x="22" y="162.20" text-anchor="start">Kourovka 问题</text>
+<text class="tier" x="22" y="264.00" text-anchor="start">3-medium</text>
+<text class="reference" x="22" y="287.00" text-anchor="start">期刊问题栏</text>
+<text class="tier" x="22" y="388.80" text-anchor="start">3-low</text>
+<text class="reference" x="22" y="411.80" text-anchor="start">论文附题</text>
+<path class="tick" d="M162 97.20 L179 90.50" fill="none"/>
+<circle class="mark" cx="162" cy="97.20" r="5.1"/>
+<g>
+<title>孙智伟 4.8(i) · 错排积和 · 60 · 3-high</title>
+<text class="problem" x="188" y="96.00" text-anchor="start">孙智伟 4.8(i) · 错排积和</text>
+<text class="number" x="418" y="96.00" text-anchor="end">60</text>
+</g>
+<path class="tick" d="M162 135.60 L179 118.50" fill="none"/>
+<path class="tick" d="M162 135.60 L179 145.50" fill="none"/>
+<circle class="mark" cx="162" cy="135.60" r="5.1"/>
+<g>
+<title>Chen–Lin 6.2 · 路径翻转 · 58 · 3-high</title>
+<text class="problem" x="188" y="124.00" text-anchor="start">Chen–Lin 6.2 · 路径翻转</text>
+<text class="number" x="418" y="124.00" text-anchor="end">58</text>
+</g>
+<g>
+<title>Kourovka 8.23 · 58 · 3-high</title>
+<text class="problem" x="188" y="151.00" text-anchor="start">Kourovka 8.23</text>
+<text class="number" x="418" y="151.00" text-anchor="end">58</text>
+</g>
+<path class="tick" d="M162 193.20 L179 172.50" fill="none"/>
+<path class="tick" d="M162 193.20 L179 198.50" fill="none"/>
+<circle class="mark" cx="162" cy="193.20" r="5.1"/>
+<g>
+<title>Kourovka 18.105 · 55 · 3-high</title>
+<text class="problem" x="188" y="178.00" text-anchor="start">Kourovka 18.105</text>
+<text class="number" x="418" y="178.00" text-anchor="end">55</text>
+</g>
+<g>
+<title>孙智伟 5.1 · Jacobi 行列式 · 55 · 3-high</title>
+<text class="problem" x="188" y="204.00" text-anchor="start">孙智伟 5.1 · Jacobi 行列式</text>
+<text class="number" x="418" y="204.00" text-anchor="end">55</text>
+</g>
+<circle class="mark" cx="162" cy="250.80" r="5.1"/>
+<g>
+<title>Elizalde 6.2 · Dyck 路径 · 52 · 3-medium</title>
+<text class="problem" x="188" y="256.30" text-anchor="start">Elizalde 6.2 · Dyck 路径</text>
+<text class="number" x="418" y="256.30" text-anchor="end">52</text>
+</g>
+</g>
+</svg>

@@ -4,6 +4,8 @@
 
 2026 年 12 月 30 日，按[难度标尺 v2](docs/scoring-v2.md)重新看已有的 21 道收藏，第五、六层各 5 道。[二维格点 O(3)](https://github.com/SRestia/o3-lattice-mass) 的收藏卡为 114.2，贴在 6-high 和 6-medium 的分界上，同题另一次评分为 113.2。它此前已通过项目内部审阅。换标尺不增加解答，也不替代外部同行评审。
 
+12 月 31 日，[光滑真空初值产生的裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity) 成为第 22 道收藏，也是第六层第一道标为 [Pure](README.md#难度尺子与进度刻度) 的成果。它在 v2 下评为 **110.1 · 6-medium**。
+
 现阶段先核清高档候选里有哪些由作者明确提出、仍然开放的原题，再根据可检验的数学进展决定投入方向。
 
 [收藏册](docs/results.md) · [怎样核对原题](docs/v3-high.md) · [框架复盘](docs/what-the-framework-optimizes.md) · [未解案例](docs/archive.md#强宇宙监督猜想)
@@ -168,3 +170,4 @@ v1 和 v3 看起来都在同时做很多题。区别在于，v1 的几道题已�
 | 12 月 18 日起 | 启用 [v3-anti-layer6](docs/v3-anti-layer6.md)，争取第一张 6-medium | 从第六层题库并行试攻，按实际突破决定集中方向。12 月 21 日第一张 6-medium：[二维格点 O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass)（110），首攻 41 分钟出候选，经 Claude 三轮审稿和 GPT 两轮整稿重写、小修后约 9 小时发布。12 月 22 日 [Dyson T⁴ 磁化项](https://github.com/SRestia/heisenberg-dyson-t4)（104.7，6-low），首攻 35 分钟出候选，两家独立终审后约 15 小时发布。同日还发布了[稀薄玻色气体凝聚 B13](https://github.com/SRestia/bose-condensation-singular-potentials)（109.3，6-medium）、[三维拟正则映射锐可积指数](https://github.com/SRestia/quasiregular-sharp-integrability-3d)（105，6-low）和[四面体最密平移堆积](https://github.com/SRestia/translative-tetrahedron-packing)（90，5-medium），Claude 主攻，GPT 终审并修订 |
 | 12 月 24–26 日 | 试行 6-high 专项，再按完整原题复评 | 52 题中 28 道保留在 6-high。首批 10 题保留旧记录，后 42 题按 GPT 标准轮实交 33 份，其中 23 份仍在高档。 |
 | 12 月 27–30 日 | 更新公开稿与未解档案，核查高档题源 | 4 份第六层论文发布英文 v1.1。强宇宙监督保留条件结果和撤回记录。v3.2 开始从原始出处核对新题，分别记录两方判断。 |
+| 12 月 31 日 | 跨模型接力完成光滑真空裸奇点证明 | [公开稿](https://doi.org/10.5281/zenodo.25821021)给出光滑初值的一个例子。GPT 和 Claude 分工推导与复核，论文尚未经过外部同行评审。 |

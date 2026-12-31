@@ -26,29 +26,31 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 ## 难度尺子与进度刻度
 
-原题难度分六层，层数越高，题目越难。第五层从 81 分起，第六层从 101 分起。图中是按 v2 重评的 10 道收藏。虚线分档，空心圆表示距分界线不超过 2 分。
+12 月 2 日，我们收录了第三层的 Dyck 路径问题。12 月 31 日，光滑真空裸奇点成为第六层第一道标为 **Pure** 的题。图中是这一路收录的全部 22 道题。
+
+第三、四层保留最初的 **v1** 分数，第五、六层按 **v2** 评分，两版分数不能直接比较。虚线划分档位，空心圆表示 v2 分数距分界线不超过 2 分。
 
 **Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
 
 <p>
 <picture>
-  <source media="(max-width: 700px)" srcset="docs/ratings-v2-pure-mobile.svg">
-  <img width="100%" src="docs/ratings-v2-pure.svg" alt="第五、六层各 5 道。Ising 的 cutoff 和 LPW 混合问题标为 Pure。贴线的 7 道中，O(3) 靠近 114，蜂窝格和 B13 靠近 108，屈曲与 cutoff 靠近 94，夹持板与 LPW 靠近 88。">
+  <source media="(max-width: 700px)" srcset="docs/ratings-3-6-mobile.svg">
+  <img width="100%" src="docs/ratings-3-6.svg" alt="第三至第六层共 22 道，依次为 6、5、5、6 道。第六层的光滑真空裸奇点为 110.1 分，和第五层的 Ising cutoff、LPW 混合问题同标 Pure。">
 </picture>
 </p>
 
-[为什么换评分标准？](#为什么换评分标准)　·　[难度和进度怎么分？](#难度和进度怎么分)　·　[查看十道题的分数](docs/scoring-v2.md#收藏册怎样读)
+[为什么换评分标准？](#为什么换评分标准)　·　[难度和进度怎么分？](#难度和进度怎么分)　·　[查看全部 22 道题](problems/claude-round10/solved-table.md)
 
 ## 已完成的证明
 
-截至 2026 年 12 月 30 日，**收藏册收录 21 道题**。第三层 6 道，第四、五、六层各 5 道。每道题通过项目内部审阅后计一次，包含独立重新发现。外部同行评审、优先权和证明依赖逐题注明。
+截至 2026 年 12 月 31 日，**第三、六层各 6 道，第四、五层各 5 道**。每道题通过项目内部审阅后计一次，包含独立重新发现。外部同行评审、优先权和证明依赖逐题注明。
 
 [逐题核验](docs/results.md)　·　[用时记录](docs/archive.md#用时与开放时长)　·　[发表与形式化记录](problems/claude-round10/solved-table.md)　·　[研究目标](GOAL.md)
 
 用时按北京时间粗计。首稿指第一份候选证明，后续从交稿算到验收或首次公开，含审阅、补证和等待。早期只记了总用时的题，标为“合计”。
 
 <details>
-<summary><strong>Layer 6　·　5 道</strong>　O(3)、蜂窝格、玻色气体、铁磁体、拟正则映射</summary>
+<summary><strong>Layer 6　·　6 道</strong>　O(3)、光滑真空裸奇点（Pure）、蜂窝格、玻色气体、铁磁体、拟正则映射</summary>
 
 **[二维正方格 O(3) 模型 · 精确低温质量渐近](https://github.com/SRestia/o3-lattice-mass)**　[论文](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [核验](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25665905)
 
@@ -56,6 +58,13 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 GPT-6.3 主笔并两次重写，Claude Opus 5.5 三轮审阅。
 
 指数质量衡量相隔很远的自旋之间的相关性衰减得有多快。1990 年，Hasenfratz、Maggiore 和 Niedermayer 预言了质量公式中的常数。我们在原格点模型上推导出低温下轴向指数质量的完整首项，确定了前因子，相对误差趋于零。证明引用了 OpenAI 的 O3、Pole 和 Sharp 三份未经同行评审的预印本。
+
+**[光滑真空初值产生的裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)（Pure）**　[论文](https://github.com/SRestia/smooth-vacuum-naked-singularity/blob/main/paper/smooth-vacuum-naked-singularity.pdf) · [核验](https://github.com/SRestia/smooth-vacuum-naked-singularity/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25821021)
+
+**12 月 31 日完成并公开**　·　开题到稀疏波束路线完整初稿约 14 小时半 · 审阅、修订和发布约 1 小时 40 分钟<br>
+GPT-6.3 提出稀疏波束构造并起草前半部分和几何证明。Claude Opus 5.6 补全跨尺度估计、修订几何证明并整稿。两方均参与复核。
+
+从光滑、完备、远处趋近平坦的真空初值出发，能否形成裸奇点？我们构造了一个例子。关键是让同一个真空解在趋近奇点的无穷多个尺度上都满足所需的估计。论文回答了[综述 §4.5 问题 (2)](https://doi.org/10.5802/crmeca.284) 的光滑情形，奇点是否普遍出现仍是另一个问题。
 
 **[蜂窝格自避游走 · 全部长度的 3/4 指数](https://github.com/SRestia/honeycomb-endpoint)**　[论文](https://github.com/SRestia/honeycomb-endpoint/blob/main/endpoint.pdf) · [核验](https://github.com/SRestia/honeycomb-endpoint/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25332946)
 
@@ -85,7 +94,7 @@ Claude Opus 5.6 写出原证明，GPT-6.3 终审并修订。
 
 若一个三维映射的外伸缩不超过 K，它的导数能有多高的可积性？我们证明对每个 **p < 3K/(K−1)** 都成立，这个上界不能再改进，也不要求映射是单射。二维情形由 Astala 在 1994 年证明，这里解决的是三维、从自然指数 3 出发的外伸缩猜想。Gehring 1973 年用最大伸缩表述的版本不在范围内。
 
-以上五份稿件各自发布前的独立检索均未发现更早的同范围证明。查新范围和外部依赖见各自的核验记录。
+以上六份稿件各自发布前的独立检索均未发现更早的同范围证明。查新范围和外部依赖见各自的核验记录。
 
 </details>
 
@@ -170,11 +179,11 @@ GPT-6.3 写证明和证书，Claude Opus 5.5 两路复核。后补的等号证�
 
 早期，我们让几道题各自推进。后来，大家花几小时一起攻一条引理。到了第六层，我们又让多道题同时起步。
 
-| 研究框架 | 当时最重要的决定 | 收录 |
+| 研究框架 | 当时最重要的决定 | 期间收录 |
 |:---|:---|---:|
 | **[v1](docs/ai-for-math-pipeline.png)**　12 月 2–6 日 | 多题并行，推导和核验分开做 | 11 道 |
 | **[v2](docs/ai-for-math-pipeline-v2.md)**　12 月 7–17 日 | 选定一道题，把几条思路集中到关键引理 | 5 道 |
-| **[v3](docs/v3-anti-layer6.md)**　12 月 18 日起 | 多题各试一小时，再按实际进展决定主攻哪道 | 5 道 |
+| **[v3](docs/v3-anti-layer6.md)**　12 月 18 日起 | 多题各试一小时，再按实际进展决定主攻哪道 | 6 道 |
 
 [为什么更新框架？](#为什么更新框架)　·　[历版流程图](docs/README.md)　·　[分期记录](docs/weekly/README.md)
 
@@ -208,7 +217,7 @@ GPT-6.3 写证明和证书，Claude Opus 5.5 两路复核。后补的等号证�
 
 以 [O(3) 精确质量渐近](https://github.com/SRestia/o3-lattice-mass) 为例，收藏册取 **114.2**，刚过 114 线。同一道题在旧题库中[另有一张卡](docs/scoring-v2.md#同题多卡)，按新标准评为 **113.2**。两次只差 1 分，恰好落在两档。稿件此前已内部审阅，仍依赖三份未经同行评审的预印本。本次只重评难度，没有重新终审。
 
-[十道题的分数和链接](docs/scoring-v2.md#收藏册怎样读)　·　[评分办法与局限](docs/scoring-v2.md#怎样复评)　·　[493 张评分卡](catalog/scores-v2.md)　·　[3,933 条新旧对照](catalog/)
+[11 道 v2 收藏的分数和链接](docs/scoring-v2.md#收藏册怎样读)　·　[评分办法与局限](docs/scoring-v2.md#怎样复评)　·　[494 张评分卡](catalog/scores-v2.md)　·　[3,933 条新旧对照](catalog/)
 
 [↑ 回到分层图](#难度尺子与进度刻度)
 
@@ -216,7 +225,7 @@ GPT-6.3 写证明和证书，Claude Opus 5.5 两路复核。后补的等号证�
 
 **难度**评完整原题在解决前有多难。经典黎曼猜想定在 120，超过它的估计经双方直接比较后[另列](docs/scoring-v2.md#刻度与精度)。前人已经做了多少、我们还差几步、最后用了多久，都单独记录。第三、四层沿用旧评。
 
-**进度**看原题的结论证到了哪里。只有附加条件下的结果，就把条件写清楚。尚未验收的候选、局部结果和撤回的推论都单列。21 道收藏中，6 道有完整 Lean 证明，2 道的 Lean 证明带显式前提，13 道未形式化。[查看进度标准](problems/claude-round10/solved-table.md#四进度刻度)
+**进度**看原题的结论证到了哪里。只有附加条件下的结果，就把条件写清楚。尚未验收的候选、局部结果和撤回的推论都单列。22 道收藏中，6 道有完整 Lean 证明，2 道的 Lean 证明带显式前提，14 道未形式化。[查看进度标准](problems/claude-round10/solved-table.md#四进度刻度)
 
 [↑ 回到分层图](#难度尺子与进度刻度)　·　[回到证明收藏册](#已完成的证明)
 
