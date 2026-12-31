@@ -10,7 +10,7 @@
 
 第 24 道是 [CMC 叶状化猜想的光滑反例](https://github.com/SRestia/cmc-foliation-counterexample)，也在同日完成，以前两篇论文为前提，在 v2 下评为 **114.3 · 6-high**，贴 114 线。
 
-现阶段先核清高档候选里有哪些由作者明确提出、仍然开放的原题，再根据可检验的数学进展决定投入方向。
+12 月 31 日起项目进入半暂停阶段。后续研究可沿用 [v3.2](docs/v3-high.md) 核对原题，用 [v3.3](docs/v3.3.md) 组织两组集中研究。
 
 [收藏册](docs/results.md) · [怎样核对原题](docs/v3-high.md) · [框架复盘](docs/what-the-framework-optimizes.md) · [未解案例](docs/archive.md#强宇宙监督猜想)
 
@@ -158,6 +158,16 @@ v1 和 v3 看起来都在同时做很多题。区别在于，v1 的几道题已�
 [强宇宙监督猜想](https://github.com/SRestia/strong-cosmic-censorship)就碰到了两种不同的限制。原文没有固定泛型所用的拓扑，研究稿需要明说采用的约定。即使按这份约定，近 Kerr 的局部条件结论也还不能推出一般初值的结论。前一项靠核对题面澄清，后一项需要新的数学论证。
 
 因此我们分别记录完整原题的历史难度、依据现有文献还剩下的障碍和项目自己的贡献。只有第一项决定 Layer。后两项用来判断下一步是否值得做，以及最后能对外声明什么。
+
+### v3.3 · 让两组各自推导，再换手写完证明
+
+**12 月 30–31 日**　[双组进攻轮与光滑真空裸奇点复盘](docs/v3.3.md)
+
+两道切片问题都需要光滑初值。我们把共同缺少的构造单独拿出来，给 GPT 和 Claude 各一位负责人和多个子代理。两组只在下一轮开始时互读上一轮的定稿。这样，一方找到有希望的路线，另一方能从同一个起点独立推导。
+
+第五轮两组都报未解。对照后发现，旧稿中一节需要在每一点控制一个量，前文却只给出了平方积分的界。单独重算这一节的指数时，这个未经证明的条件已经被当成了已知输入。
+
+第五轮后暂停分轮探索，改由一方沿同一份初值连续推导，另一方接写并检查此前章节。英文整稿完成后，跨模型审阅又找到了两处影响结论的缺口。修订和复审经过见[核验记录](https://github.com/SRestia/smooth-vacuum-naked-singularity/blob/main/verification/README.md)。
 
 [研究方法与图稿](docs/README.md) · [难度分档](README.md#难度尺子与进度刻度) · [分期记录](docs/weekly/README.md) · [换版前的任务表与优先权记录](https://github.com/SRestia/ai-for-math-research/blob/a7b74b73acec7db3f8f78db0638ec25ae2fb6aa9/GOAL.md)
 

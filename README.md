@@ -28,7 +28,7 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 </details>
 
-[![图书馆里共同研究几何手稿的 GPT 与 Claude。点击查看 v3 完整框架图。](docs/layer6-library.png)](docs/v3-anti-layer6-full.svg)
+[![图书馆里共同研究几何手稿的 GPT 与 Claude。点击查看 v3.3 双组进攻与接力。](docs/layer6-library.png)](docs/v3.3.md)
 
 ## 难度尺子与进度刻度
 
@@ -761,6 +761,8 @@ GPT 证明及 Lean，Claude 独立复算。
 </picture>
 </p>
 
+**[最新框架 v3.3 · 两家怎样一起攻一道题](docs/v3.3.md)**　光滑真空裸奇点研究中，GPT 和 Claude 各带一组。每轮先用 15 分钟复盘、互读上轮定稿，再独立研究 75 分钟。第五轮后，两组转为接力写稿、交叉复核。
+
 [为什么更新框架？](#为什么更新框架)　·　[历版流程图](docs/README.md)　·　[分期记录](docs/weekly/README.md)
 
 ## 研究档案
@@ -890,7 +892,18 @@ GPT 证明及 Lean，Claude 独立复算。
 
 只读题面和文献，很难预判哪条路线能走通。于是我们把第一小时也用来选题。几道题各试一小时，再请没写稿的人指出哪一步有了实质进展。值得继续的题，再集中力量攻关键引理。
 
-[v3 试攻规则](docs/v3-anti-layer6.md)　·　[高档题的试攻与复评](docs/v3-high.md)
+[v3 试攻规则](docs/v3-anti-layer6.md)　·　[高档题的试攻与复评](docs/v3-high.md)　·　[原始 v3 完整图](docs/v3-anti-layer6-full.svg)
+
+</details>
+
+<details>
+<summary><strong>v3.3 · 集中攻一道题</strong>　　两组什么时候该看对方的稿子？</summary>
+
+极大切片和 CMC 叶状化两道题都遇到了同一个困难。已有构造的初值不够光滑。我们先放下两道应用，集中研究能否从光滑真空初值构造裸奇点。
+
+第四轮，Claude 交出了一份带缺口的完整思路。第五轮，两组读同一版旧稿，分别推导，直到都停笔才交换结果。GPT 找到了 Claude 组内漏掉的两个问题。接下来，GPT 换用稀疏波束写出前半段，Claude 接写、修订，完整英文稿再交回 GPT 找错。
+
+[每轮分工、集中条件与审稿经过](docs/v3.3.md)　·　[论文核验记录](https://github.com/SRestia/smooth-vacuum-naked-singularity/blob/main/verification/README.md)
 
 </details>
 
