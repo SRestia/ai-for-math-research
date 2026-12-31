@@ -2,13 +2,13 @@
 
 [返回收藏册](../README.md) · [第六层](#第六层) · [第五层](#第五层) · [第四层](#第四层) · [第三层](#第三层) · [逐题形式化情况](../problems/claude-round10/solved-table.md)
 
-截至 2026 年 12 月 31 日，共 **22 道**。每道题只计一次，包含独立重新发现。100% 表示项目内部验收通过。外部评审、优先权、预印本依赖和 Lean 覆盖范围逐题列出。
+截至 2026 年 12 月 31 日，共 **23 道**。每道题只计一次，包含独立重新发现。100% 表示项目内部验收通过。外部评审、优先权、预印本依赖和 Lean 覆盖范围逐题列出。
 
 **Pure** 表示我们用实质性的原创论证独立攻克了核心难点，完整回答了原题，查新时未见同等范围的在先解答。
 
-**按题名找证明**　[第五、六层的 11 道题](../README.md#难度尺子与进度刻度)用[新标尺 v2](scoring-v2.md)，第三、四层的 11 道沿用 v1。题目下的数字表示难度。论文版号与评分版本各自独立。
+**按题名找证明**　[第五、六层的 12 道题](../README.md#难度尺子与进度刻度)用[新标尺 v2](scoring-v2.md)，第三、四层的 11 道沿用 v1。题目下的数字表示难度。论文版号与评分版本各自独立。
 
-**按日期查进展**　12 月 31 日，[光滑真空裸奇点](https://doi.org/10.5281/zenodo.25821021)首次公开。12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
+**按日期查进展**　12 月 31 日，[光滑真空裸奇点](https://doi.org/10.5281/zenodo.25821021)和[极大切片反例](https://github.com/SRestia/maximal-slicing-counterexample)首次公开。12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
 
 ## 第六层
 
@@ -29,6 +29,18 @@
 发布前 Claude、Astra、Neon 三家背靠背查新，均未见在先工作。v1.1 补齐了 11 份附录的英译，正文与附录均为英文。
 
 [论文 PDF](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [英文稿（Markdown）](https://github.com/SRestia/o3-lattice-mass/blob/main/manuscript/main.md) · [Zenodo v1.1](https://doi.org/10.5281/zenodo.25665905) · [核验记录](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md)
+
+### [渐近平坦真空极大切片 · 长期存在猜想的反例](https://github.com/SRestia/maximal-slicing-counterexample)（Pure）
+
+[v2 · S23](scoring-v2.md#收藏册怎样读)　**115.3** · 6-high（贴 114 线）　·　100%，依赖未评审预印本，未同行评审，无 Lean
+
+[Moncrief 和 Eardley 1981 年的猜想](https://doi.org/10.1007/BF00764275)：渐近平坦、平均曲率为零的真空初值，在极大切片规范下（每片平均曲率为零，lapse 在无穷远趋于 1）总能演化到任意大的无穷远时间，不论是否形成奇点。论文给出 ℝ³ 上光滑、完备、单端的反例，无穷远处恰为 Schwarzschild 时空中一张超曲面的数据。任何极大切片演化的长度都不超过一个只依赖初值的有限数。
+
+猜想的表述取自 [Beig–Ó Murchadha 的引言](https://arxiv.org/abs/gr-qc/9706046)，1981 年原文只读到摘要和后人的转引。反例光滑且各阶渐近平坦，所以不依赖正则性或衰减的取法。结论只针对单个初值，不涉及通有初值，也不涉及宇宙学版本。
+
+证明以[光滑真空裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)为前提，那篇论文若有错，这里随之失效。GPT 先给出极大时间上界与参考极大图的条件归约，Claude 提出扫掠论证、接好 Schwarzschild 外端并整稿，GPT 分段审稿。此前用有限可微初值和弱衰减初值得到的否定结果没有收录。
+
+[论文](https://github.com/SRestia/maximal-slicing-counterexample/blob/main/paper/maximal-slicing-counterexample.pdf) · [核验](https://github.com/SRestia/maximal-slicing-counterexample/blob/main/verification/README.md)
 
 ### [光滑真空初值产生的裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)（Pure）
 

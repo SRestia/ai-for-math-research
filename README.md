@@ -26,7 +26,7 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 
 ## 难度尺子与进度刻度
 
-12 月 2 日，我们收录了第三层的 Dyck 路径问题。12 月 31 日，光滑真空裸奇点成为第六层第一道标为 **Pure** 的题。图中是这一路收录的全部 22 道题。
+12 月 2 日，我们收录了第三层的 Dyck 路径问题。12 月 31 日，光滑真空裸奇点成为第六层第一道标为 **Pure** 的题，同一天用它造出的极大切片反例是第二道。图中是这一路收录的全部 23 道题。
 
 第三、四层保留最初的 **v1** 分数，第五、六层按 **v2** 评分，两版分数不能直接比较。虚线划分档位，空心圆表示 v2 分数距分界线不超过 2 分。
 
@@ -35,22 +35,29 @@ We use the [v2 difficulty scale from AI for Math Research](https://github.com/SR
 <p>
 <picture>
   <source media="(max-width: 700px)" srcset="docs/ratings-3-6-mobile.svg">
-  <img width="100%" src="docs/ratings-3-6.svg" alt="第三至第六层共 22 道，依次为 6、5、5、6 道。第六层的光滑真空裸奇点为 110.1 分，和第五层的 Ising cutoff、LPW 混合问题同标 Pure。">
+  <img width="100%" src="docs/ratings-3-6.svg" alt="第三至第六层共 23 道，依次为 6、5、5、7 道。第六层的极大切片反例为 115.3 分，光滑真空裸奇点为 110.1 分，和第五层的 Ising cutoff、LPW 混合问题同标 Pure。">
 </picture>
 </p>
 
-[为什么换评分标准？](#为什么换评分标准)　·　[难度和进度怎么分？](#难度和进度怎么分)　·　[查看全部 22 道题](problems/claude-round10/solved-table.md)
+[为什么换评分标准？](#为什么换评分标准)　·　[难度和进度怎么分？](#难度和进度怎么分)　·　[查看全部 23 道题](problems/claude-round10/solved-table.md)
 
 ## 已完成的证明
 
-截至 2026 年 12 月 31 日，**第三、六层各 6 道，第四、五层各 5 道**。每道题通过项目内部审阅后计一次，包含独立重新发现。外部同行评审、优先权和证明依赖逐题注明。
+截至 2026 年 12 月 31 日，**第三层 6 道，第四、五层各 5 道，第六层 7 道**。每道题通过项目内部审阅后计一次，包含独立重新发现。外部同行评审、优先权和证明依赖逐题注明。
 
 [逐题核验](docs/results.md)　·　[用时记录](docs/archive.md#用时与开放时长)　·　[发表与形式化记录](problems/claude-round10/solved-table.md)　·　[研究目标](GOAL.md)
 
 用时按北京时间粗计。首稿指第一份候选证明，后续从交稿算到验收或首次公开，含审阅、补证和等待。早期只记了总用时的题，标为“合计”。
 
 <details>
-<summary><strong>Layer 6　·　6 道</strong>　O(3)、光滑真空裸奇点（Pure）、蜂窝格、玻色气体、铁磁体、拟正则映射</summary>
+<summary><strong>Layer 6　·　7 道</strong>　极大切片反例（Pure）、O(3)、光滑真空裸奇点（Pure）、蜂窝格、玻色气体、铁磁体、拟正则映射</summary>
+
+**[渐近平坦真空极大切片 · 长期存在猜想的反例](https://github.com/SRestia/maximal-slicing-counterexample)（Pure）**　[论文](https://github.com/SRestia/maximal-slicing-counterexample/blob/main/paper/maximal-slicing-counterexample.pdf) · [核验](https://github.com/SRestia/maximal-slicing-counterexample/blob/main/verification/README.md)
+
+**12 月 30 日试攻，31 日完成并公开**　·　30 日两组分别用 43 分钟和约 2 小时，得到部分结果 · 31 日 12:13 接续，约 30 分钟成稿、审阅并公开<br>
+GPT-6.3 先给出极大时间上界和参考极大图的条件归约，Claude Opus 5.6 提出扫掠论证、接好外端并整稿，GPT 审稿。
+
+极大切片是一种选时间的办法，要求每一时刻的空间在四维时空里体积极大。1981 年，Moncrief 和 Eardley 猜想，从远处趋近平坦的真空初值出发，不论是否形成奇点，这样的切片总能延续到任意晚。我们用同日完成的真空裸奇点造出光滑初值，它的切片只能走有限长的时间。证明依赖[裸奇点论文](https://github.com/SRestia/smooth-vacuum-naked-singularity)，两篇都未经同行评审。
 
 **[二维正方格 O(3) 模型 · 精确低温质量渐近](https://github.com/SRestia/o3-lattice-mass)**　[论文](https://github.com/SRestia/o3-lattice-mass/blob/main/paper/o3-lattice-mass.pdf) · [核验](https://github.com/SRestia/o3-lattice-mass/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25665905)
 
@@ -182,7 +189,7 @@ GPT-6.3 写证明和证书，Claude Opus 5.5 两路复核。后补的等号证�
 <p>
 <picture>
   <source media="(max-width: 760px)" srcset="docs/methods-december-mobile.svg">
-  <img width="100%" src="docs/methods-december.svg" alt="12 月 2–6 日，v1 多题并行、独立核查，收录 11 道。7–17 日，v2 集中攻一道题的关键引理，收录 5 道。18 日起，v3 多题各试一小时，独立评阅后再选主攻题，收录 6 道。">
+  <img width="100%" src="docs/methods-december.svg" alt="12 月 2–6 日，v1 多题并行、独立核查，收录 11 道。7–17 日，v2 集中攻一道题的关键引理，收录 5 道。18 日起，v3 多题各试一小时，独立评阅后再选主攻题，收录 7 道。">
 </picture>
 </p>
 
@@ -234,7 +241,7 @@ GPT-6.3 写证明和证书，Claude Opus 5.5 两路复核。后补的等号证�
 
 </details>
 
-[收藏分数](docs/scoring-v2.md#收藏册怎样读) · [复评方法](docs/scoring-v2.md#怎样复评) · [494 张评分卡](catalog/scores-v2.md) · [题库](catalog/)
+[收藏分数](docs/scoring-v2.md#收藏册怎样读) · [复评方法](docs/scoring-v2.md#怎样复评) · [495 张评分卡](catalog/scores-v2.md) · [题库](catalog/)
 
 ### 难度和进度怎么分
 
@@ -242,7 +249,7 @@ GPT-6.3 写证明和证书，Claude Opus 5.5 两路复核。后补的等号证�
 
 **进度**　看原题的结论证到了哪里。候选稿、附加条件下的结果和撤回的推论分别记录。[进度标准](problems/claude-round10/solved-table.md#四进度刻度)
 
-**形式化**　22 道收藏中，6 道有完整 Lean 证明，2 道带显式前提，14 道未形式化。[逐题核验](problems/claude-round10/solved-table.md)
+**形式化**　23 道收藏中，6 道有完整 Lean 证明，2 道带显式前提，15 道未形式化。[逐题核验](problems/claude-round10/solved-table.md)
 
 [↑ 回到分层图](#难度尺子与进度刻度)　·　[回到证明收藏册](#已完成的证明)
 
