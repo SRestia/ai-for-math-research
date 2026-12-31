@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="904" height="340" viewBox="0 0 904 340" lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">v3.3 · 何时集中攻一条路线？</title>
+<desc id="desc">GPT 和 Claude 各自收卷。新一轮先用 15 分钟复盘互读。若任一组的路线很有希望解出原题，两组用后 75 分钟独立攻同一缺口，否则各自选路。集中一轮后若继续分轮研究，恢复自由选路。需要连续推导时可暂停轮次，换手成稿、交叉复核。</desc>
+<style>
+text{font-family:"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#152939;font-size:15px}
+.panel{fill:#f6f8fb}.surface{fill:#fff;stroke:#b8c8d7}.rule{stroke:#d2dce5}
+.flow,.green,.orange{fill:none;stroke:#71859a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.green{stroke:#128171}.orange{stroke:#c2602a}
+.meta,.small{fill:#526677;font-size:14px}.meta,.team,.strong,.title,.decision{font-weight:650}
+.team{font-size:17px}.strong{font-size:18px}.title{font-size:22px}.decision{font-size:19px}
+.mint{fill:#006e61}.peach{fill:#ab4818}.blue{fill:#245fa5}.bg{opacity:.083}
+@media(prefers-color-scheme:dark){
+text{fill:#eef3fa}.panel{fill:#151c25}.surface{fill:#1d2836;stroke:#465a70}.rule{stroke:#354251}
+.meta,.small{fill:#adbed0}.mint{fill:#61d6b9}.peach{fill:#ffa372}.blue{fill:#91c5ff}
+.flow{stroke:#90a4b9}.green{stroke:#61d6b9}.orange{stroke:#ffa372}.bg{opacity:.11}
+}
+</style>
+<rect class="panel" x="0" y="0" width="904" height="340" rx="16"/>
+<text x="24" y="38" class="mint title" text-anchor="start">v3.3</text>
+<text x="92" y="38" class="title" text-anchor="start">何时集中攻一条路线？</text>
+<text x="880" y="37" class="meta" text-anchor="end">标准进攻轮   /   90 分钟</text>
+<path class="rule" d="M24 56H880"/>
+<text x="24" y="86" class="meta" text-anchor="start">上轮  ·  各自交卷</text>
+<text x="366" y="86" class="meta" text-anchor="middle">前 15 分钟  ·  复盘互读</text>
+<text x="598" y="86" class="meta" text-anchor="start">后 75 分钟  ·  两组独立推导</text>
+<rect class="mint bg" x="24" y="116" width="156" height="44" rx="10"/>
+<circle class="mint" cx="43" cy="138" r="5"/>
+<text x="57" y="144" class="mint team" text-anchor="start">GPT 定稿</text>
+<rect class="peach bg" x="24" y="196" width="156" height="44" rx="10"/>
+<circle class="peach" cx="43" cy="218" r="5"/>
+<text x="57" y="224" class="peach team" text-anchor="start">Claude 定稿</text>
+<path class="green" d="M180 138h13c20 0 7 40 28 40"/>
+<path class="orange" d="M180 218h13c20 0 7-40 28-40"/>
+<path class="flow" d="M221 178h26m-6-5 6 5-6 5"/>
+<rect class="surface" x="252" y="123" width="228" height="110" rx="10"/>
+<text x="366" y="161" class="decision" text-anchor="middle">有没有一条路线</text>
+<text x="366" y="190" class="decision" text-anchor="middle">很有希望解出原题？</text>
+<text x="366" y="216" class="small" text-anchor="middle">对照已证步骤与关键缺口</text>
+<path class="flow" d="M480 178h26q12 0 12-12v-16q0-12 12-12h60m-6-5 6 5-6 5M506 178q12 0 12 12v16q0 12 12 12h60m-6-5 6 5-6 5"/>
+<text x="553" y="127" class="mint meta" text-anchor="middle">有</text>
+<text x="553" y="207" class="blue meta" text-anchor="middle">暂无</text>
+<rect class="mint bg" x="598" y="105" width="282" height="66" rx="10"/>
+<rect class="mint" x="598" y="117" width="4" height="42" rx="2"/>
+<text x="614" y="132" class="mint strong" text-anchor="start">集中一轮</text>
+<text x="614" y="155" class="body" text-anchor="start">两组各自攻同一条路线的关键缺口</text>
+<rect class="blue bg" x="598" y="185" width="282" height="66" rx="10"/>
+<rect class="blue" x="598" y="197" width="4" height="42" rx="2"/>
+<text x="614" y="212" class="blue strong" text-anchor="start">各自选路</text>
+<text x="614" y="235" class="body" text-anchor="start">两组各自决定研究方向与方法</text>
+<path class="rule" d="M24 268H880"/>
+<text x="24" y="309" class="strong" text-anchor="start">集中一轮后</text>
+<path class="rule" d="M153 287V319"/>
+<text x="182" y="308" class="meta" text-anchor="start">继续按轮研究</text>
+<path class="flow" d="M280 303h22m-5-4 5 4-5 4"/>
+<text x="316" y="309" class="body" text-anchor="start">恢复自由选路</text>
+<text x="469" y="308" class="meta" text-anchor="start">需要连续推导</text>
+<path class="flow" d="M567 303h22m-5-4 5 4-5 4"/>
+<text x="603" y="309" class="body" text-anchor="start">暂停轮次，接力写稿与复核</text>
+</svg>

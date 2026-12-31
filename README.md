@@ -761,7 +761,14 @@ GPT 证明及 Lean，Claude 独立复算。
 </picture>
 </p>
 
-**[最新框架 v3.3 · 两家怎样一起攻一道题](docs/v3.3.md)**　光滑真空裸奇点研究中，GPT 和 Claude 各带一组。每轮先用 15 分钟复盘、互读上轮定稿，再独立研究 75 分钟。第五轮后，两组转为接力写稿、交叉复核。
+**[最新框架 v3.3 · 两家怎样一起攻一道题](docs/v3.3.md)**
+
+GPT 和 Claude 各带一组，自主选路。每轮先用 15 分钟复盘，互读上一轮定稿。**一旦发现任一方的路线很有希望解出原题，两组就集中一轮**，用后 75 分钟各自攻同一个关键缺口，收卷后再对照推导。
+
+<picture>
+  <source media="(max-width: 760px)" srcset="docs/v3.3-mobile.svg">
+  <img width="100%" src="docs/v3.3.svg" alt="v3.3 进攻轮。GPT 与 Claude 复盘后，若任一方的路线很有希望解出原题，两组集中一轮，各自攻同一缺口。否则各自选路。">
+</picture>
 
 [为什么更新框架？](#为什么更新框架)　·　[历版流程图](docs/README.md)　·　[分期记录](docs/weekly/README.md)
 
@@ -901,7 +908,7 @@ GPT 证明及 Lean，Claude 独立复算。
 
 极大切片和 CMC 叶状化两道题都遇到了同一个困难。已有构造的初值不够光滑。我们先放下两道应用，集中研究能否从光滑真空初值构造裸奇点。
 
-第四轮，Claude 交出了一份带缺口的完整思路。第五轮，两组读同一版旧稿，分别推导，直到都停笔才交换结果。GPT 找到了 Claude 组内漏掉的两个问题。接下来，GPT 换用稀疏波束写出前半段，Claude 接写、修订，完整英文稿再交回 GPT 找错。
+第四轮，Claude 的候选稿已经从初值构造写到原题的全局判据，留下一个已知的关键缺口。正因为这条路线有望走通，两组才在第五轮集中检查它。双方分别推导，直到都停笔才交换结果。GPT 找到了 Claude 组内漏掉的两个问题。此后我们暂停分轮探索，由 GPT 换用稀疏波束写出初稿，Claude 接写、修订，完整英文稿再交回 GPT 找错。
 
 [每轮分工、集中条件与审稿经过](docs/v3.3.md)　·　[论文核验记录](https://github.com/SRestia/smooth-vacuum-naked-singularity/blob/main/verification/README.md)
 
