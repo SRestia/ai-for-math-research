@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58 22" role="img" aria-label="Pure">
+  <rect width="58" height="22" rx="11" fill="#ffdf91"/>
+  <path d="M12 4Q13 10 19 11Q13 12 12 18Q11 12 5 11Q11 10 12 4" fill="#8b5100"/>
+  <text x="21" y="15.5" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#593500">Pure</text>
+</svg>
