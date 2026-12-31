@@ -8,7 +8,7 @@
 
 **按题名找证明**　[第五、六层的 13 道题](../README.md#难度尺子与进度刻度)用[新标尺 v2](scoring-v2.md)，第三、四层的 11 道沿用 v1。题目下的数字表示难度。论文版号与评分版本各自独立。
 
-**按日期查进展**　12 月 31 日，[光滑真空裸奇点](https://doi.org/10.5281/zenodo.25821021)、[极大切片反例](https://doi.org/10.5281/zenodo.25822113)和 [CMC 叶状化反例](https://github.com/SRestia/cmc-foliation-counterexample)首次公开。12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
+**按日期查进展**　12 月 31 日，[光滑真空裸奇点](https://doi.org/10.5281/zenodo.25821021)、[极大切片反例](https://doi.org/10.5281/zenodo.25822113)和 [CMC 叶状化反例](https://doi.org/10.5281/zenodo.25824022)首次公开。12 月 27 日，O(3)、B13、三维拟正则映射和 Dyson 四篇论文发布英文 v1.1，数学内容不变。[分批记录](weekly/2026-12-08_12-30.md)保留候选阶段的判断和用时。[研究档案](archive.md)收录尚无完整解答的题目。
 
 ## 第六层
 
@@ -52,7 +52,7 @@
 
 证明以[极大切片反例](https://github.com/SRestia/maximal-slicing-counterexample)和[光滑真空裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)为前提，任一篇有错，这里的证明随之失效。GPT 写出保持紧部不变的封闭化定理，并指出论证对猜想 2 也有用，Claude 设计证明并整稿，GPT 另开窗口审全文。
 
-[论文](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/paper/cmc-foliation-counterexample.pdf) · [核验](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/verification/README.md)
+[论文](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/paper/cmc-foliation-counterexample.pdf) · [核验](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25824022)
 
 ### [光滑真空初值产生的裸奇点](https://github.com/SRestia/smooth-vacuum-naked-singularity)（Pure）
 

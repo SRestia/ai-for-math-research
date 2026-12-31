@@ -59,7 +59,7 @@ GPT-6.3 先给出极大时间上界和参考极大图的条件归约，Claude Op
 
 极大切片是一种选时间的办法，要求每一时刻的空间在四维时空里体积极大。1981 年，Moncrief 和 Eardley 猜想，从远处趋近平坦的真空初值出发，不论是否形成奇点，这样的切片总能延续到任意晚。我们用同日完成的真空裸奇点造出光滑初值，它的切片只能走有限长的时间。证明依赖[裸奇点论文](https://github.com/SRestia/smooth-vacuum-naked-singularity)，两篇都未经同行评审。
 
-**[紧致真空宇宙的 CMC 叶状化猜想的光滑反例](https://github.com/SRestia/cmc-foliation-counterexample)（Pure）**　[论文](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/paper/cmc-foliation-counterexample.pdf) · [核验](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/verification/README.md)
+**[紧致真空宇宙的 CMC 叶状化猜想的光滑反例](https://github.com/SRestia/cmc-foliation-counterexample)（Pure）**　[论文](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/paper/cmc-foliation-counterexample.pdf) · [核验](https://github.com/SRestia/cmc-foliation-counterexample/blob/main/verification/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.25824022)
 
 **12 月 30 日试攻，31 日完成并公开**　·　30 日两组试攻，得到低正则反例和对称情形的部分结果 · 31 日 14:14 接续，约 16 分钟成稿、审阅并公开<br>
 GPT-6.3 提议接续这道题，写出把开放空间接成封闭宇宙的定理。Claude Opus 5.6 设计整条证明并整稿，GPT 审稿。
